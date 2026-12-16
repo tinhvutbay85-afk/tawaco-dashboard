@@ -1,6 +1,6 @@
-// TAWACO â€“ 0mÂ³ >= 2 ká»³ 2026 DSD â€“ 11:57:13 16/12/2026
+// TAWACO â€“ 0mÂ³ >= 2 ká»³ 2026 DSD â€“ 13:20:14 16/12/2026
 const TAWACO_0M3_DSD = {
-  "lastUpdated": "11:57:13 16/12/2026",
+  "lastUpdated": "13:20:14 16/12/2026",
   "kyRange": "Rolling 0mÂ³: K9 + K10 + K11 + K12 (Bao gá»“m dá»¯ liá»‡u K12 Live)",
   "ghiChu": "TINHTRANG=DSD | ÄÃ£ cÃ³ SL>0 trong quÃ¡ khá»© | Sáº¯p xáº¿p theo ÄMA",
   "kyLabels": [
@@ -10,246 +10,194 @@ const TAWACO_0M3_DSD = {
     "K12"
   ],
   "endIdx": 24324,
-  "tongKH": 7087,
+  "tongKH": 5203,
   "phanBoDMA": [
     {
       "dma": "null",
-      "soKH": 1575
+      "soKH": 1135
     },
     {
       "dma": "HT-TTH.1",
-      "soKH": 469
+      "soKH": 325
     },
     {
       "dma": "12.1",
-      "soKH": 242
+      "soKH": 201
     },
     {
       "dma": "DHT.1",
-      "soKH": 231
+      "soKH": 167
     },
     {
       "dma": "APD.1",
-      "soKH": 226
-    },
-    {
-      "dma": "TL.2",
       "soKH": 159
     },
     {
       "dma": "8.1",
-      "soKH": 158
+      "soKH": 122
     },
     {
-      "dma": "TMT.2",
-      "soKH": 136
-    },
-    {
-      "dma": "8.2",
-      "soKH": 133
-    },
-    {
-      "dma": "9.1.2",
-      "soKH": 131
+      "dma": "TL.2",
+      "soKH": 107
     },
     {
       "dma": "TA.1.1",
-      "soKH": 127
-    },
-    {
-      "dma": "TMT.1",
-      "soKH": 125
-    },
-    {
-      "dma": "3.1.1",
-      "soKH": 112
-    },
-    {
-      "dma": "TA.1",
-      "soKH": 109
-    },
-    {
-      "dma": "TTN.2",
-      "soKH": 109
-    },
-    {
-      "dma": "10.1.1",
       "soKH": 104
     },
     {
-      "dma": "10.2",
+      "dma": "8.2",
       "soKH": 103
     },
     {
-      "dma": "DHT.6",
-      "soKH": 100
+      "dma": "TMT.1",
+      "soKH": 97
     },
     {
-      "dma": "TCH.1",
-      "soKH": 98
+      "dma": "TMT.2",
+      "soKH": 95
+    },
+    {
+      "dma": "9.1.2",
+      "soKH": 90
+    },
+    {
+      "dma": "3.1.1",
+      "soKH": 87
+    },
+    {
+      "dma": "10.1.1",
+      "soKH": 76
+    },
+    {
+      "dma": "DHT.6",
+      "soKH": 74
+    },
+    {
+      "dma": "TTN.2",
+      "soKH": 74
     },
     {
       "dma": "13.2",
-      "soKH": 96
-    },
-    {
-      "dma": "14.1",
-      "soKH": 94
-    },
-    {
-      "dma": "9.1.1",
-      "soKH": 89
-    },
-    {
-      "dma": "HT.2",
-      "soKH": 89
-    },
-    {
-      "dma": "6.7.1",
-      "soKH": 88
-    },
-    {
-      "dma": "10.1.2",
-      "soKH": 82
-    },
-    {
-      "dma": "TTN.1_MR",
       "soKH": 73
     },
     {
-      "dma": "15.2",
-      "soKH": 72
+      "dma": "10.2",
+      "soKH": 71
     },
     {
       "dma": "11.1",
+      "soKH": 71
+    },
+    {
+      "dma": "TA.1",
       "soKH": 70
     },
     {
-      "dma": "15.1",
+      "dma": "TCH.1",
       "soKH": 70
     },
     {
-      "dma": "APD.2",
+      "dma": "6.7.1",
       "soKH": 68
     },
     {
-      "dma": "4.1",
+      "dma": "9.1.1",
+      "soKH": 68
+    },
+    {
+      "dma": "HT.2",
       "soKH": 64
     },
     {
-      "dma": "TCH.2",
+      "dma": "10.1.2",
       "soKH": 63
     },
     {
-      "dma": "14.2",
+      "dma": "TTN.1_MR",
+      "soKH": 63
+    },
+    {
+      "dma": "14.1",
       "soKH": 62
     },
     {
-      "dma": "9.1.3",
-      "soKH": 62
-    },
-    {
-      "dma": "5.1",
-      "soKH": 61
-    },
-    {
-      "dma": "HT.3_1",
-      "soKH": 61
-    },
-    {
-      "dma": "HT.1_MR1",
-      "soKH": 60
-    },
-    {
-      "dma": "TCH.5",
-      "soKH": 60
-    },
-    {
-      "dma": "HT.1",
-      "soKH": 59
-    },
-    {
-      "dma": "HT.2_1",
-      "soKH": 54
-    },
-    {
-      "dma": "TA.2",
-      "soKH": 54
-    },
-    {
-      "dma": "TA.1.2",
+      "dma": "APD.2",
       "soKH": 53
     },
     {
-      "dma": "7.1.1",
+      "dma": "15.1",
       "soKH": 52
     },
     {
-      "dma": "TX-TL.2",
+      "dma": "15.2",
+      "soKH": 49
+    },
+    {
+      "dma": "5.1",
+      "soKH": 49
+    },
+    {
+      "dma": "9.1.3",
+      "soKH": 49
+    },
+    {
+      "dma": "HT.3_1",
+      "soKH": 47
+    },
+    {
+      "dma": "TCH.2",
+      "soKH": 47
+    },
+    {
+      "dma": "TCH.5",
+      "soKH": 47
+    },
+    {
+      "dma": "4.1",
       "soKH": 46
     },
     {
-      "dma": "5.2",
-      "soKH": 45
-    },
-    {
-      "dma": "HT.1_MR3",
-      "soKH": 45
-    },
-    {
-      "dma": "TCH.3",
+      "dma": "TA.2",
       "soKH": 44
     },
     {
-      "dma": "TL_1",
-      "soKH": 44
-    },
-    {
-      "dma": "TTN.4",
-      "soKH": 42
-    },
-    {
-      "dma": "TMT.3",
-      "soKH": 41
-    },
-    {
-      "dma": "TTN.3",
-      "soKH": 41
-    },
-    {
-      "dma": "13.1",
+      "dma": "14.2",
       "soKH": 40
     },
     {
-      "dma": "HT.3",
-      "soKH": 39
+      "dma": "HT.1_MR1",
+      "soKH": 40
     },
     {
-      "dma": "HT.2_2",
+      "dma": "HT.1",
       "soKH": 38
     },
     {
-      "dma": "7.1.2",
-      "soKH": 37
+      "dma": "HT.3",
+      "soKH": 36
     },
     {
-      "dma": "17.7.1",
-      "soKH": 33
+      "dma": "TL_1",
+      "soKH": 36
     },
     {
-      "dma": "3.1.2",
-      "soKH": 33
+      "dma": "7.1.1",
+      "soKH": 34
+    },
+    {
+      "dma": "TTN.4",
+      "soKH": 34
     },
     {
       "dma": "6.1.1",
       "soKH": 33
     },
     {
-      "dma": "4.7.1a",
-      "soKH": 32
+      "dma": "HT.2_1",
+      "soKH": 33
     },
     {
-      "dma": "4.7.1b",
+      "dma": "5.2",
       "soKH": 32
     },
     {
@@ -257,23 +205,55 @@ const TAWACO_0M3_DSD = {
       "soKH": 32
     },
     {
-      "dma": "DHT.4",
+      "dma": "TCH.3",
+      "soKH": 31
+    },
+    {
+      "dma": "TTN.3",
+      "soKH": 31
+    },
+    {
+      "dma": "HT.2_2",
       "soKH": 30
     },
     {
-      "dma": "TA.2.1",
-      "soKH": 30
-    },
-    {
-      "dma": "TX.1",
+      "dma": "13.1",
       "soKH": 29
     },
     {
-      "dma": "TL_1_1",
+      "dma": "7.1.2",
+      "soKH": 29
+    },
+    {
+      "dma": "TX-TL.2",
+      "soKH": 29
+    },
+    {
+      "dma": "HT.1_MR3",
       "soKH": 28
     },
     {
-      "dma": "DHT.2",
+      "dma": "TMT.3",
+      "soKH": 28
+    },
+    {
+      "dma": "3.1.2",
+      "soKH": 27
+    },
+    {
+      "dma": "TA.1.2",
+      "soKH": 27
+    },
+    {
+      "dma": "17.7.1",
+      "soKH": 24
+    },
+    {
+      "dma": "4.7.1b",
+      "soKH": 23
+    },
+    {
+      "dma": "TX.1",
       "soKH": 23
     },
     {
@@ -281,36 +261,56 @@ const TAWACO_0M3_DSD = {
       "soKH": 22
     },
     {
-      "dma": "DHT.5",
-      "soKH": 22
+      "dma": "TA.2.1",
+      "soKH": 21
     },
     {
-      "dma": "10.3",
-      "soKH": 21
+      "dma": "DHT.2",
+      "soKH": 20
+    },
+    {
+      "dma": "DHT.4",
+      "soKH": 20
+    },
+    {
+      "dma": "4.7.1a",
+      "soKH": 19
+    },
+    {
+      "dma": "DHT.5",
+      "soKH": 19
+    },
+    {
+      "dma": "TL_1_1",
+      "soKH": 19
     },
     {
       "dma": "3.3",
-      "soKH": 21
+      "soKH": 15
     },
     {
       "dma": "TCH.4_1",
-      "soKH": 18
+      "soKH": 15
+    },
+    {
+      "dma": "10.3",
+      "soKH": 12
     },
     {
       "dma": "TCH.4_2",
-      "soKH": 16
+      "soKH": 12
     },
     {
       "dma": "TA.3",
-      "soKH": 11
+      "soKH": 8
     },
     {
       "dma": "TTH.1",
-      "soKH": 10
+      "soKH": 7
     },
     {
       "dma": "DHT.2_1",
-      "soKH": 6
+      "soKH": 5
     }
   ],
   "danhSach": [
@@ -318,11 +318,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031705178",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031705202",
@@ -348,11 +348,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031710284",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031710306",
@@ -475,16 +475,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15031720918",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15031721279",
       "MaDMA": "",
       "Roll1": 0,
@@ -493,16 +483,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 74,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "15031721332",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031721334",
@@ -518,11 +498,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031721519",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031721588",
@@ -533,16 +513,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 7,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15031722975",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15031722992",
@@ -575,24 +545,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15031728717",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031746119",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031746139",
@@ -645,36 +605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15042006137",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15042006356",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15042006357",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15042006621",
       "MaDMA": "",
       "Roll1": 0,
@@ -698,11 +628,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15042007266",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15042007506",
@@ -745,26 +675,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15102740381",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15103421645",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15112820236",
       "MaDMA": "",
       "Roll1": 0,
@@ -783,16 +693,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 7,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "15112820421",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112820796",
@@ -855,26 +755,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15112821339",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112821351",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112821369",
       "MaDMA": "",
       "Roll1": 0,
@@ -898,21 +778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112821533",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112821581",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112821694",
@@ -938,11 +808,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112821763",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K9"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112821809",
@@ -953,16 +823,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15112821831",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2025/K7"
     },
     {
       "Danhba": "15112821845",
@@ -1025,16 +885,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "15112822363",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112822421",
       "MaDMA": "",
       "Roll1": 0,
@@ -1043,26 +893,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15112822455",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112822543",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "15112822545",
@@ -1095,16 +925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15112822639",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112822647",
       "MaDMA": "",
       "Roll1": 0,
@@ -1113,16 +933,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 46,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15112822653",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112822663",
@@ -1165,16 +975,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15112822884",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112822897",
       "MaDMA": "",
       "Roll1": 0,
@@ -1183,16 +983,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "15112822956",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112823023",
@@ -1218,11 +1008,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112823111",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112823187",
@@ -1235,34 +1025,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15112823188",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15112823236",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15112823260",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112823316",
@@ -1325,34 +1095,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15112823591",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112823592",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15112823626",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112823636",
@@ -1373,26 +1123,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15112823665",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112823750",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112823826",
@@ -1418,11 +1148,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112823867",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 8,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 8,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112823900",
@@ -1433,16 +1163,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "15112823987",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112823992",
@@ -1465,46 +1185,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15112824018",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112824023",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15112824381",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15112824386",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112824390",
       "MaDMA": "",
       "Roll1": 0,
@@ -1515,16 +1195,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15112824451",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112824515",
       "MaDMA": "",
       "Roll1": 0,
@@ -1533,16 +1203,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112824590",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "15112824633",
@@ -1565,6 +1225,16 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
+      "Danhba": "15112824769",
+      "MaDMA": "",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
+    },
+    {
       "Danhba": "15112824810",
       "MaDMA": "",
       "Roll1": 0,
@@ -1573,16 +1243,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112824825",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15112824848",
@@ -1598,11 +1258,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112824857",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112824865",
@@ -1708,11 +1368,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112825378",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112825435",
@@ -1725,64 +1385,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15112825467",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15112825593",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112825601",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112825697",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112825794",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15112825841",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112825883",
@@ -1795,34 +1425,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "15112825888",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112825899",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112825908",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112826000",
@@ -1908,11 +1528,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112826280",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112826282",
@@ -1935,16 +1555,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15112826312",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15112826319",
       "MaDMA": "",
       "Roll1": 0,
@@ -1958,11 +1568,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112826329",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112826379",
@@ -1975,16 +1585,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "15112826410",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112826431",
       "MaDMA": "",
       "Roll1": 0,
@@ -1993,16 +1593,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112826551",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112826613",
@@ -2018,31 +1608,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112826726",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112826782",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112826823",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112826851",
@@ -2065,16 +1655,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15112827043",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15112827054",
       "MaDMA": "",
       "Roll1": 0,
@@ -2093,16 +1673,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112827092",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15112827101",
@@ -2165,16 +1735,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15112827340",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112827423",
       "MaDMA": "",
       "Roll1": 0,
@@ -2198,11 +1758,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112827487",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112827643",
@@ -2225,24 +1785,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15112827753",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "15112827786",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112827799",
@@ -2255,54 +1805,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15112827804",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112827900",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112828230",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112828253",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112828298",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112828301",
@@ -2313,16 +1843,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15112828307",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15112828365",
@@ -2338,11 +1858,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112828513",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112828518",
@@ -2355,26 +1875,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15112828540",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112828598",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15112828602",
       "MaDMA": "",
       "Roll1": 0,
@@ -2383,16 +1883,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15112828639",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15112828651",
@@ -2418,11 +1908,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112828696",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2025/K12"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112828705",
@@ -2463,16 +1953,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 55,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15112828896",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112828980",
@@ -2518,11 +1998,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112829088",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112829093",
@@ -2553,26 +2033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 7,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15112829130",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112829136",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15112829190",
@@ -2635,16 +2095,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15112829378",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112829385",
       "MaDMA": "",
       "Roll1": 0,
@@ -2675,16 +2125,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15112829432",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112829433",
       "MaDMA": "",
       "Roll1": 0,
@@ -2705,26 +2145,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15112840160",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112840250",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112840391",
       "MaDMA": "",
       "Roll1": 0,
@@ -2742,16 +2162,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112860050",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -2825,26 +2235,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15112860635",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112860639",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112860775",
       "MaDMA": "",
       "Roll1": 0,
@@ -2875,26 +2265,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15112861053",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112861057",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112861113",
       "MaDMA": "",
       "Roll1": 0,
@@ -2918,21 +2288,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112861221",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112861230",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112861313",
@@ -2975,16 +2335,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "15112861739",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112861761",
       "MaDMA": "",
       "Roll1": 0,
@@ -2998,11 +2348,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112861765",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112861815",
@@ -3038,21 +2388,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112862181",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112862245",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112862261",
@@ -3063,16 +2413,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "15112862801",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112865474",
@@ -3095,16 +2435,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "15112865522",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112865612",
       "MaDMA": "",
       "Roll1": 0,
@@ -3113,16 +2443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "15112865793",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112865796",
@@ -3138,24 +2458,14 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112865862",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112866019",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112866071",
       "MaDMA": "",
       "Roll1": 0,
       "Roll2": 0,
@@ -3172,16 +2482,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112866133",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
       "KyCoSL": "2026/K8"
     },
     {
@@ -3205,16 +2505,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15112866361",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15112866377",
       "MaDMA": "",
       "Roll1": 0,
@@ -3233,26 +2523,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112866429",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112866432",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112866525",
@@ -3275,34 +2545,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15112866752",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112866782",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112866785",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112866796",
@@ -3338,21 +2588,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112866907",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112866910",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112866985",
@@ -3363,26 +2603,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 16,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15112866997",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112867082",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15112867085",
@@ -3425,16 +2645,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15112867151",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112867153",
       "MaDMA": "",
       "Roll1": 0,
@@ -3465,16 +2675,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15112867299",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112867317",
       "MaDMA": "",
       "Roll1": 0,
@@ -3482,46 +2682,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112867324",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112867370",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112867378",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 333,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112867382",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
       "KyCoSL": "2026/K8"
     },
     {
@@ -3533,16 +2693,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "15112867406",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15112867414",
@@ -3565,16 +2715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "15112867466",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "15112867475",
       "MaDMA": "",
       "Roll1": 0,
@@ -3588,11 +2728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112867504",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112867507",
@@ -3625,16 +2765,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15112868234",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "15112868270",
       "MaDMA": "",
       "Roll1": 0,
@@ -3648,41 +2778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112868276",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15112868325",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112868326",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112868427",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112868470",
@@ -3693,16 +2793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15112868476",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112868492",
@@ -3725,16 +2815,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15112868534",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112868644",
       "MaDMA": "",
       "Roll1": 0,
@@ -3753,6 +2833,16 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
+    },
+    {
+      "Danhba": "15112868671",
+      "MaDMA": "",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112868692",
@@ -3845,16 +2935,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15112869036",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 91,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15112869077",
       "MaDMA": "",
       "Roll1": 0,
@@ -3915,24 +2995,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15112869150",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2025/K11"
-    },
-    {
       "Danhba": "15112869159",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122841902",
@@ -3952,16 +3022,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122848322",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 41,
       "KyCoSL": "2026/K8"
     },
     {
@@ -3995,26 +3055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15122860658",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122860713",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122860725",
       "MaDMA": "",
       "Roll1": 0,
@@ -4022,26 +3062,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122860752",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122860754",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
       "KyCoSL": "2026/K8"
     },
     {
@@ -4098,21 +3118,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122860963",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122861562",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122861698",
@@ -4128,31 +3138,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122861728",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122861802",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122861940",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122861944",
@@ -4182,36 +3172,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122862203",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15122862204",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122862307",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
       "KyCoSL": "2026/K8"
     },
     {
@@ -4248,11 +3208,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122862419",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122862452",
@@ -4288,24 +3248,14 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122862487",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122862520",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122862627",
       "MaDMA": "",
       "Roll1": 0,
       "Roll2": 0,
@@ -4328,11 +3278,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122862720",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122862806",
@@ -4385,44 +3335,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "15122866332",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 32,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122868195",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15122868221",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122868302",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122880063",
@@ -4445,16 +3365,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "15122880089",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15122880211",
       "MaDMA": "",
       "Roll1": 0,
@@ -4473,16 +3383,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15122880248",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122880284",
@@ -4538,21 +3438,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122880444",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122880632",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122880657",
@@ -4598,11 +3498,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122880755",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 47,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122880846",
@@ -4618,11 +3518,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122881008",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122881293",
@@ -4653,16 +3553,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15122881677",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15122881749",
@@ -4705,16 +3595,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15122881922",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122881983",
       "MaDMA": "",
       "Roll1": 0,
@@ -4723,16 +3603,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15122882031",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122882206",
@@ -4775,26 +3645,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15122882259",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15122882345",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122882378",
       "MaDMA": "",
       "Roll1": 0,
@@ -4803,16 +3653,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15122882403",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122882412",
@@ -4865,26 +3705,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15122884337",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122884460",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15122884490",
       "MaDMA": "",
       "Roll1": 0,
@@ -4893,16 +3713,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122884536",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15122884594",
@@ -4935,34 +3745,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15122885249",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122885291",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 50,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122885425",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122885441",
@@ -5015,36 +3805,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "15122885953",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15122886028",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15122886029",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "15122886253",
       "MaDMA": "",
       "Roll1": 0,
@@ -5058,41 +3818,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122886355",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122886367",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15122886890",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 46,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122888321",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888392",
@@ -5113,16 +3843,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K4"
-    },
-    {
-      "Danhba": "15122889177",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122889208",
@@ -5158,11 +3878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122889303",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122889342",
@@ -5185,44 +3905,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15122889450",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122889475",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122889557",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122889673",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122889679",
@@ -5235,26 +3925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "15122889705",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122889717",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122889760",
       "MaDMA": "",
       "Roll1": 0,
@@ -5262,16 +3932,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122889806",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
       "KyCoSL": "2026/K8"
     },
     {
@@ -5288,11 +3948,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122889947",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122889952",
@@ -5308,11 +3968,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122889965",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122889988",
@@ -5348,21 +4008,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122890096",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122890097",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122890136",
@@ -5395,16 +4055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15122890179",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15122890192",
       "MaDMA": "",
       "Roll1": 0,
@@ -5415,24 +4065,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15122890296",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K6"
-    },
-    {
       "Danhba": "15122890353",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122890465",
@@ -5443,26 +4083,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 5,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122890474",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122890491",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
     },
     {
       "Danhba": "15122890582",
@@ -5538,11 +4158,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122890851",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122890860",
@@ -5585,26 +4205,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15122891223",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122891224",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122891236",
       "MaDMA": "",
       "Roll1": 0,
@@ -5613,16 +4213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122891287",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122891318",
@@ -5643,16 +4233,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15132028880",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15132028935",
@@ -5708,11 +4288,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132045205",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132045227",
@@ -5785,54 +4365,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15132048205",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132048211",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 35,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132048283",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132048302",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 390,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132048313",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132048333",
@@ -5843,16 +4383,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141930144",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15141930313",
@@ -5875,16 +4405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15141930337",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "15141930460",
       "MaDMA": "",
       "Roll1": 0,
@@ -5898,21 +4418,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141930467",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141930545",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141930662",
@@ -5993,16 +4503,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 5,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141933711",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141934691",
@@ -6105,16 +4605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15141935979",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15141936011",
       "MaDMA": "",
       "Roll1": 0,
@@ -6165,16 +4655,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15141936132",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "15141936134",
       "MaDMA": "",
       "Roll1": 0,
@@ -6183,26 +4663,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "15141936139",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141936164",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141936258",
@@ -6225,24 +4685,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15141936291",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141936294",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141936330",
@@ -6265,26 +4715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15141936866",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141936923",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141936992",
       "MaDMA": "",
       "Roll1": 0,
@@ -6303,16 +4733,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "15141937071",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141937072",
@@ -6335,16 +4755,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "15141937138",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141937206",
       "MaDMA": "",
       "Roll1": 0,
@@ -6358,11 +4768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141937809",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141937813",
@@ -6398,11 +4808,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141938246",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141938266",
@@ -6413,16 +4823,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15141938274",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 36,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141938294",
@@ -6438,21 +4838,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141938325",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141938357",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141938368",
@@ -6465,34 +4865,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15141938377",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141938394",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15141938441",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141939205",
@@ -6508,11 +4888,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141939241",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141939337",
@@ -6523,26 +4903,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "15141939382",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141939383",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15141939495",
@@ -6565,26 +4925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15141939851",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 64,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141939911",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15141940024",
       "MaDMA": "",
       "Roll1": 0,
@@ -6593,16 +4933,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15141941949",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141941983",
@@ -6625,26 +4955,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15141942228",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141942748",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 34,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141942880",
       "MaDMA": "",
       "Roll1": 0,
@@ -6653,26 +4963,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15141943120",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141943140",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15141943151",
@@ -6708,41 +4998,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141943243",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15141943247",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141943259",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141943333",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141943480",
@@ -6758,11 +5018,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141943580",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141943824",
@@ -6773,16 +5033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15141943901",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141944016",
@@ -6805,16 +5055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15141944122",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141944201",
       "MaDMA": "",
       "Roll1": 0,
@@ -6823,16 +5063,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15141944206",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141944214",
@@ -6845,16 +5075,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15141944223",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141944224",
       "MaDMA": "",
       "Roll1": 0,
@@ -6863,16 +5083,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15141945454",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141945462",
@@ -6885,16 +5095,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "15141945487",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15141945556",
       "MaDMA": "",
       "Roll1": 0,
@@ -6903,16 +5103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15141945571",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141945576",
@@ -6965,26 +5155,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15141945859",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 66,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141945910",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141945930",
       "MaDMA": "",
       "Roll1": 0,
@@ -6998,51 +5168,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141945961",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141946033",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141946035",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141946042",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141946050",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141946068",
@@ -7075,16 +5225,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15141946157",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141946201",
       "MaDMA": "",
       "Roll1": 0,
@@ -7093,16 +5233,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 27,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141946998",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15141947003",
@@ -7168,21 +5298,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141947363",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141947574",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141947697",
@@ -7198,41 +5328,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141947729",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141947787",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141947983",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141948029",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141948081",
@@ -7263,16 +5373,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 14,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141948223",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141948231",
@@ -7315,16 +5415,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15141948496",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15141948607",
       "MaDMA": "",
       "Roll1": 0,
@@ -7333,16 +5423,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141948610",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141948628",
@@ -7373,16 +5453,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 5,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141948674",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141948844",
@@ -7448,41 +5518,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141949128",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141949146",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141949162",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141949163",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141949173",
@@ -7518,31 +5568,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141949197",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141949275",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15141949350",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141949404",
@@ -7575,16 +5605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15141949769",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141949847",
       "MaDMA": "",
       "Roll1": 0,
@@ -7598,11 +5618,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141949887",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141949924",
@@ -7635,26 +5655,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15141950115",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141950117",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141950127",
       "MaDMA": "",
       "Roll1": 0,
@@ -7665,36 +5665,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15141950212",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141950256",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141950282",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15141950291",
       "MaDMA": "",
       "Roll1": 0,
@@ -7703,16 +5673,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141950328",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15151899762",
@@ -7755,26 +5715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "15161900084",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15161901615",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161901642",
       "MaDMA": "",
       "Roll1": 0,
@@ -7783,16 +5723,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 5,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161901644",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15161901720",
@@ -7815,16 +5745,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15161901978",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161905414",
       "MaDMA": "",
       "Roll1": 0,
@@ -7838,21 +5758,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161905704",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161905718",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 118,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 118,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161905721",
@@ -7888,11 +5808,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161906663",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161906665",
@@ -7908,21 +5828,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161906695",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15161906737",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161906942",
@@ -7938,11 +5848,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161906990",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161907027",
@@ -7968,11 +5878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161907135",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161907141",
@@ -8008,11 +5918,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161907921",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161908236",
@@ -8095,16 +6005,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15161910030",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161910061",
       "MaDMA": "",
       "Roll1": 0,
@@ -8158,21 +6058,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161910191",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161910342",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161910466",
@@ -8208,31 +6108,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161920034",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161920071",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161920107",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161920155",
@@ -8315,24 +6205,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15161920823",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161920937",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161920945",
@@ -8363,46 +6243,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 12,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15161921063",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161921101",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161921629",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 63,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161921631",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15161921657",
@@ -8448,11 +6288,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161923203",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161923299",
@@ -8463,16 +6303,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161923431",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "15161923567",
@@ -8505,16 +6335,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15161923883",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15161923889",
       "MaDMA": "",
       "Roll1": 0,
@@ -8542,16 +6362,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161924063",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -8618,11 +6428,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161924606",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161924613",
@@ -8648,11 +6458,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161924695",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161924715",
@@ -8678,11 +6488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161924762",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161924942",
@@ -8698,11 +6508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161925141",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161925297",
@@ -8755,26 +6565,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15161925673",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161925966",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15161926045",
       "MaDMA": "",
       "Roll1": 0,
@@ -8783,16 +6573,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161926150",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15161926198",
@@ -8805,16 +6585,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15161926200",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161926231",
       "MaDMA": "",
       "Roll1": 0,
@@ -8823,16 +6593,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "15161926233",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15161926234",
@@ -8855,44 +6615,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15161926447",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15161926527",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15161926584",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15161926614",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161926707",
@@ -8908,21 +6638,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161926710",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15161926711",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161926762",
@@ -8938,11 +6658,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161926800",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161926830",
@@ -8988,31 +6708,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161926938",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161926945",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15161926974",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161926981",
@@ -9028,51 +6728,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161926994",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15161927182",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161927195",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15161927202",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161927215",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161927222",
@@ -9088,11 +6768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161927236",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161927364",
@@ -9205,54 +6885,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15161927664",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15161927743",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161927760",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161927919",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161927920",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161927993",
@@ -9268,11 +6928,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161928111",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161928115",
@@ -9298,11 +6958,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161928208",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161928236",
@@ -9315,34 +6975,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15161928305",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161928307",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161928368",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161928400",
@@ -9353,16 +7003,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15161928421",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15161928455",
@@ -9378,11 +7018,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161928482",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161928526",
@@ -9408,41 +7048,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161928560",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 9,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15161928583",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15161928592",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161928741",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 9,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161928751",
@@ -9465,16 +7075,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15161928837",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15161928845",
       "MaDMA": "",
       "Roll1": 0,
@@ -9483,16 +7083,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15161928901",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15161928903",
@@ -9508,11 +7098,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161929002",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161929003",
@@ -9523,26 +7113,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 27,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15161929022",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161929068",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15161929104",
@@ -9558,11 +7128,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161929177",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K11"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161929250",
@@ -9598,31 +7168,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161929542",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161929610",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161929628",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 7,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 7,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161929634",
@@ -9678,11 +7238,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161929797",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161929815",
@@ -9705,24 +7265,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "15161929835",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161929845",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161929880",
@@ -9733,16 +7283,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15161929886",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15161929929",
@@ -9758,21 +7298,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15161929944",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161968259",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161968269",
@@ -9785,24 +7315,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15161970031",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161970032",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15161970086",
@@ -9815,64 +7335,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15161970100",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161970202",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15161970291",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161970329",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15161970378",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15161970455",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173420428",
@@ -9928,41 +7398,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173420853",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173421051",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173421104",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173421135",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173425234",
@@ -9982,36 +7422,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173428227",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173428538",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15173428572",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
       "KyCoSL": "2026/K8"
     },
     {
@@ -10045,16 +7455,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15173434079",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173434101",
       "MaDMA": "",
       "Roll1": 0,
@@ -10075,54 +7475,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15173434135",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173434150",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173434175",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15173434186",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15173434188",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173434304",
@@ -10185,16 +7555,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15173434916",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173434938",
       "MaDMA": "",
       "Roll1": 0,
@@ -10203,16 +7563,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "15173434939",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
     },
     {
       "Danhba": "15173434972",
@@ -10225,16 +7575,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15173435004",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173435046",
       "MaDMA": "",
       "Roll1": 0,
@@ -10243,16 +7583,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 15,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15173435059",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15173435130",
@@ -10275,16 +7605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15173435545",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173435677",
       "MaDMA": "",
       "Roll1": 0,
@@ -10298,11 +7618,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173435804",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173436002",
@@ -10348,51 +7668,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173436261",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173436271",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173436295",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15173436463",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173436464",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173436572",
@@ -10445,16 +7745,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15173436719",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173436781",
       "MaDMA": "",
       "Roll1": 0,
@@ -10475,24 +7765,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15173436862",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173436902",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173436961",
@@ -10513,26 +7793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "15173437082",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173437350",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15173437455",
@@ -10568,11 +7828,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173437811",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173437896",
@@ -10588,11 +7848,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173437926",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173437936",
@@ -10635,16 +7895,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15173438310",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173438380",
       "MaDMA": "",
       "Roll1": 0,
@@ -10665,16 +7915,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15173438505",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173438520",
       "MaDMA": "",
       "Roll1": 0,
@@ -10683,26 +7923,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15173438528",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 99,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173438577",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15173441811",
@@ -10718,21 +7938,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023241287",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023241609",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023252258",
@@ -10752,16 +7972,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033250638",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
       "KyCoSL": "2026/K8"
     },
     {
@@ -10795,36 +8005,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033252814",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033252913",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22033253070",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033253349",
       "MaDMA": "",
       "Roll1": 0,
@@ -10855,16 +8035,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22033272352",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22033272392",
       "MaDMA": "",
       "Roll1": 0,
@@ -10873,16 +8043,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22033272430",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033272657",
@@ -10898,11 +8058,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033272688",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033272697",
@@ -10915,16 +8075,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22033272814",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033272874",
       "MaDMA": "",
       "Roll1": 0,
@@ -10933,26 +8083,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22033272884",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033273105",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033273110",
@@ -11025,16 +8155,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22033273416",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22033273438",
       "MaDMA": "",
       "Roll1": 0,
@@ -11043,16 +8163,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "22033274090",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033274144",
@@ -11078,11 +8188,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033274340",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033274356",
@@ -11095,16 +8205,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033274367",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033274379",
       "MaDMA": "",
       "Roll1": 0,
@@ -11113,16 +8213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 29,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22033274388",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033274389",
@@ -11152,16 +8242,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 80,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033274622",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K6"
     },
     {
@@ -11205,16 +8285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22033275332",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22033276096",
       "MaDMA": "",
       "Roll1": 0,
@@ -11248,41 +8318,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033276490",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 115,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22033276493",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033276517",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 115,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276524",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276549",
@@ -11298,41 +8348,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033276572",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276587",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276708",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033276709",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276765",
@@ -11343,16 +8383,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22033276881",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033277161",
@@ -11368,21 +8398,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033277163",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033277203",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033277335",
@@ -11405,24 +8425,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "22033277496",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "22033277571",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033277680",
@@ -11433,16 +8443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "22033277753",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033277770",
@@ -11468,21 +8468,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033278128",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033278387",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033278434",
@@ -11535,26 +8525,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22033278792",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033278874",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033278880",
       "MaDMA": "",
       "Roll1": 0,
@@ -11578,11 +8548,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033278892",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033278910",
@@ -11635,66 +8605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22033279251",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033279293",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033279564",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033279566",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033279631",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033279632",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033279675",
       "MaDMA": "",
       "Roll1": 0,
@@ -11715,16 +8625,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033279751",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033279962",
       "MaDMA": "",
       "Roll1": 0,
@@ -11733,16 +8633,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033328220",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22033328755",
@@ -11772,16 +8662,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033329079",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -11825,26 +8705,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22033330708",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033330975",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033331325",
       "MaDMA": "",
       "Roll1": 0,
@@ -11868,11 +8728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033331327",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033331342",
@@ -11888,31 +8748,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033331355",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033331533",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033331549",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033332048",
@@ -11928,21 +8778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033332512",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033332790",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033332872",
@@ -11963,16 +8803,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033333005",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22033333232",
@@ -12003,16 +8833,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033333547",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22033333604",
@@ -12055,54 +8875,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "22033333856",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033333889",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033333981",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033334063",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033334131",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033334170",
@@ -12135,46 +8915,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22043270417",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043270468",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043270502",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043270503",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043270519",
       "MaDMA": "",
       "Roll1": 0,
@@ -12183,26 +8923,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22043270708",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043270731",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22043270734",
@@ -12255,16 +8975,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22043272088",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043272657",
       "MaDMA": "",
       "Roll1": 0,
@@ -12295,26 +9005,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22043272895",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043273380",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043273630",
       "MaDMA": "",
       "Roll1": 0,
@@ -12328,11 +9018,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043273933",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 39,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K2"
+      "SLTruoc": 39,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043274318",
@@ -12345,16 +9035,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22043274723",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043274842",
       "MaDMA": "",
       "Roll1": 0,
@@ -12365,16 +9045,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22043274846",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043274859",
       "MaDMA": "",
       "Roll1": 0,
@@ -12382,16 +9052,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043275085",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
       "KyCoSL": "2026/K8"
     },
     {
@@ -12413,16 +9073,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043275351",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22043275389",
@@ -12478,11 +9128,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043277000",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043277143",
@@ -12515,16 +9165,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22043290842",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043298204",
       "MaDMA": "",
       "Roll1": 0,
@@ -12545,16 +9185,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22043298516",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22043300016",
       "MaDMA": "",
       "Roll1": 0,
@@ -12563,26 +9193,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "22043300102",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043300116",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043300297",
@@ -12603,16 +9213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22043300449",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K6"
     },
     {
       "Danhba": "22043300487",
@@ -12655,16 +9255,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22043300762",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043300936",
       "MaDMA": "",
       "Roll1": 0,
@@ -12695,36 +9285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "22043301066",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043301074",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 52,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043301078",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043301135",
       "MaDMA": "",
       "Roll1": 0,
@@ -12748,11 +9308,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043301425",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043301438",
@@ -12768,31 +9328,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043301450",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2025/K12"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043301492",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K1"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043301642",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 40,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2025/K10"
+      "SLTruoc": 40,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043301652",
@@ -12808,11 +9368,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043301658",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043301674",
@@ -12845,16 +9405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043301891",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22043301911",
       "MaDMA": "",
       "Roll1": 0,
@@ -12863,16 +9413,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K4"
-    },
-    {
-      "Danhba": "22043301947",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043302046",
@@ -12888,11 +9428,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043302047",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043302060",
@@ -12913,16 +9453,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 18,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22043302090",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043302116",
@@ -13005,16 +9535,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22043302765",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 29,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043302806",
       "MaDMA": "",
       "Roll1": 0,
@@ -13035,44 +9555,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22043302894",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043302902",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 13,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043302929",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043302945",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 13,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043302954",
@@ -13083,16 +9573,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22043302955",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22043302960",
@@ -13135,16 +9615,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22043303167",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043303200",
       "MaDMA": "",
       "Roll1": 0,
@@ -13173,16 +9643,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 11,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "22043303358",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043303370",
@@ -13228,11 +9688,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043303554",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043303584",
@@ -13245,16 +9705,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043303590",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043303595",
       "MaDMA": "",
       "Roll1": 0,
@@ -13263,26 +9713,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22043303710",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043303711",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043303761",
@@ -13303,26 +9733,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 21,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22043303959",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22043303968",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043304133",
@@ -13348,11 +9758,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043304391",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043304420",
@@ -13363,16 +9773,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22043304465",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043304470",
@@ -13448,11 +9848,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043304805",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043304827",
@@ -13473,66 +9873,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22043304983",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043305017",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043305031",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043305072",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 36,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043305109",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043305219",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043305221",
@@ -13565,24 +9905,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043305345",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
       "Danhba": "22043305489",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043305504",
@@ -13593,16 +9923,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 11,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22043305514",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043305540",
@@ -13655,26 +9975,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043305680",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043305698",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22043305758",
       "MaDMA": "",
       "Roll1": 0,
@@ -13695,16 +9995,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22043305830",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043306052",
       "MaDMA": "",
       "Roll1": 0,
@@ -13715,24 +10005,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22043306073",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 91,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043306081",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043306094",
@@ -13775,16 +10055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22043306430",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
-    },
-    {
       "Danhba": "22043306501",
       "MaDMA": "",
       "Roll1": 0,
@@ -13808,11 +10078,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043306917",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043306979",
@@ -13855,16 +10125,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22043307237",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043307254",
       "MaDMA": "",
       "Roll1": 0,
@@ -13873,16 +10133,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22043307363",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22043307481",
@@ -13938,11 +10188,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043307832",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043307918",
@@ -13985,16 +10235,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22043308249",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "22043308280",
       "MaDMA": "",
       "Roll1": 0,
@@ -14013,16 +10253,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22043308434",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043308437",
@@ -14098,31 +10328,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043308687",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043308704",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043308724",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043308914",
@@ -14138,31 +10358,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043308925",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043309104",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043309123",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043309124",
@@ -14215,16 +10425,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22043309397",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22043309430",
       "MaDMA": "",
       "Roll1": 0,
@@ -14233,16 +10433,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22043309463",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 45,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22043309502",
@@ -14255,46 +10445,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043309553",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043309663",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22043309891",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043309911",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043309912",
       "MaDMA": "",
       "Roll1": 0,
@@ -14303,16 +10453,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22043309945",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22043310048",
@@ -14328,21 +10468,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043310233",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043310307",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043310370",
@@ -14378,11 +10508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043310619",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043310663",
@@ -14455,36 +10585,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22043310941",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043311007",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22043311061",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043311110",
       "MaDMA": "",
       "Roll1": 0,
@@ -14498,11 +10598,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043311121",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 24,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 24,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043311130",
@@ -14565,16 +10665,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22043311388",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22043311399",
       "MaDMA": "",
       "Roll1": 0,
@@ -14582,16 +10672,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043311400",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
       "KyCoSL": "2026/K8"
     },
     {
@@ -14665,44 +10745,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043311860",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22043311887",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043311897",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 21,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22043311911",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 21,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043311948",
@@ -14712,16 +10762,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043311963",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
       "KyCoSL": "2026/K8"
     },
     {
@@ -14735,26 +10775,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043312048",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043312093",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043312141",
       "MaDMA": "",
       "Roll1": 0,
@@ -14763,26 +10783,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22043312158",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043312175",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043312279",
@@ -14795,24 +10795,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043312297",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "22043312328",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043312342",
@@ -14822,36 +10812,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043312364",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22043312417",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043312434",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
       "KyCoSL": "2026/K8"
     },
     {
@@ -14895,6 +10855,16 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
+      "Danhba": "22043312499",
+      "MaDMA": "",
+      "Roll1": 0,
+      "Roll2": 19,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 19,
+      "KyCoSL": "2026/K10"
+    },
+    {
       "Danhba": "22043312519",
       "MaDMA": "",
       "Roll1": 0,
@@ -14933,26 +10903,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "22043312551",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22043312568",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22043312670",
@@ -15008,21 +10958,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043312752",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 7,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043312786",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "SLTruoc": 7,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043312798",
@@ -15085,16 +11025,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22043312965",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "22043312975",
       "MaDMA": "",
       "Roll1": 0,
@@ -15103,16 +11033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 37,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22043312996",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043312998",
@@ -15138,11 +11058,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043313098",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043313116",
@@ -15185,26 +11105,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22043313581",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22043313654",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043313670",
       "MaDMA": "",
       "Roll1": 0,
@@ -15213,16 +11113,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043313678",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043313705",
@@ -15265,16 +11155,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22043313850",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043313864",
       "MaDMA": "",
       "Roll1": 0,
@@ -15283,66 +11163,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22043313919",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043313947",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043313953",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043313965",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043313968",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043313986",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043313993",
@@ -15355,24 +11175,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043314036",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22043314039",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043314109",
@@ -15393,16 +11203,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22043314216",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 52,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043314231",
@@ -15435,16 +11235,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043314281",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043314288",
       "MaDMA": "",
       "Roll1": 0,
@@ -15465,16 +11255,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22043314475",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22043314486",
       "MaDMA": "",
       "Roll1": 0,
@@ -15488,21 +11268,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043314509",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043320063",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043320076",
@@ -15523,16 +11293,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "22043320115",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043320118",
@@ -15565,24 +11325,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22043320198",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043334276",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043334281",
@@ -15595,54 +11345,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22043334385",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043334408",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043334414",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053290781",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 26,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 42,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 26,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053295270",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053295558",
@@ -15655,16 +11375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22053295566",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053295646",
       "MaDMA": "",
       "Roll1": 0,
@@ -15675,54 +11385,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22053295699",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053295750",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22053295937",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 19,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 57,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 19,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053296150",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053296181",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053297212",
@@ -15753,16 +11443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "22053320075",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053320116",
@@ -15838,11 +11518,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053320997",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053321013",
@@ -15863,36 +11543,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K4"
-    },
-    {
-      "Danhba": "22053322240",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22053322964",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053323835",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22053324293",
@@ -15948,11 +11598,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053328149",
       "MaDMA": "",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053328305",
@@ -15985,16 +11635,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "22053328465",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22053328695",
       "MaDMA": "",
       "Roll1": 0,
@@ -16003,16 +11643,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 31,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22053329117",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22053329180",
@@ -16035,44 +11665,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22053329680",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053329965",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053397104",
-      "MaDMA": "",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092620018",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092620070",
@@ -16083,16 +11683,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "15092620118",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15092620126",
@@ -16115,16 +11705,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15092620167",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 67,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092620210",
       "MaDMA": "10.1.1",
       "Roll1": 0,
@@ -16143,36 +11723,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15092620248",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092620263",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092620267",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15092620281",
@@ -16218,11 +11768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092620368",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092620369",
@@ -16238,11 +11788,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092620377",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092620585",
@@ -16252,26 +11802,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092620587",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092620598",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
       "KyCoSL": "2026/K7"
     },
     {
@@ -16305,34 +11835,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15092620759",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092620766",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092620772",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092620799",
@@ -16358,21 +11868,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092620888",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092620890",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092620901",
@@ -16388,21 +11888,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092620962",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 51,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092621245",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092621385",
@@ -16488,11 +11978,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092621685",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092621733",
@@ -16535,46 +12025,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "15092622206",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092622211",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092622231",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092622238",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092622386",
       "MaDMA": "10.1.1",
       "Roll1": 0,
@@ -16585,24 +12035,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15092622396",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092622533",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 9,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 9,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092622658",
@@ -16615,16 +12055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15092622881",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092622940",
       "MaDMA": "10.1.1",
       "Roll1": 0,
@@ -16635,24 +12065,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15092622984",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15092623038",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092623043",
@@ -16678,11 +12098,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092623124",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092623146",
@@ -16825,16 +12245,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15092624643",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102720118",
       "MaDMA": "10.1.1",
       "Roll1": 0,
@@ -16858,11 +12268,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102720242",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102720274",
@@ -16873,26 +12283,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15102720485",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15102720799",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15102723583",
@@ -16906,16 +12296,6 @@ const TAWACO_0M3_DSD = {
     },
     {
       "Danhba": "15102728208",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15102728260",
       "MaDMA": "10.1.1",
       "Roll1": 0,
       "Roll2": 0,
@@ -16945,16 +12325,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15102728499",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15102728508",
       "MaDMA": "10.1.1",
       "Roll1": 0,
@@ -16978,11 +12348,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102728695",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102728711",
@@ -16995,24 +12365,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15102728872",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102728909",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102729003",
@@ -17035,54 +12395,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15102729026",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "15102729033",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15102729035",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102729094",
       "MaDMA": "10.1.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "15102729106",
-      "MaDMA": "10.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 8,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102729175",
@@ -17115,24 +12435,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15092621806",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092622251",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092623969",
@@ -17178,11 +12488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102720169",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102720275",
@@ -17195,16 +12505,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15102720307",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102720324",
       "MaDMA": "10.1.2",
       "Roll1": 0,
@@ -17215,16 +12515,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "15102720748",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102720757",
       "MaDMA": "10.1.2",
       "Roll1": 0,
@@ -17232,16 +12522,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102720841",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
       "KyCoSL": "2026/K8"
     },
     {
@@ -17278,21 +12558,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102720956",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102721162",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K2"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102721216",
@@ -17308,11 +12578,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102721254",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102721257",
@@ -17325,26 +12595,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15102721299",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15102721305",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "15102721397",
       "MaDMA": "10.1.2",
       "Roll1": 0,
@@ -17353,16 +12603,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "15102721399",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K1"
     },
     {
       "Danhba": "15102721409",
@@ -17395,16 +12635,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15102721574",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102721591",
       "MaDMA": "10.1.2",
       "Roll1": 0,
@@ -17415,24 +12645,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15102721641",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15102721721",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102721763",
@@ -17465,16 +12685,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15102723066",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102723110",
       "MaDMA": "10.1.2",
       "Roll1": 0,
@@ -17498,11 +12708,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102723174",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102723218",
@@ -17513,16 +12723,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 133,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102723303",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "15102723384",
@@ -17565,16 +12765,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15102723553",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 30,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102723565",
       "MaDMA": "10.1.2",
       "Roll1": 0,
@@ -17588,21 +12778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102723683",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15102723837",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102723898",
@@ -17615,16 +12795,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15102723906",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102723936",
       "MaDMA": "10.1.2",
       "Roll1": 0,
@@ -17633,16 +12803,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15102724005",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15102724023",
@@ -17663,16 +12823,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15102725224",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15102725387",
@@ -17713,16 +12863,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "15102728363",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15102728386",
@@ -17775,24 +12915,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15102728516",
-      "MaDMA": "10.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15102728537",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102728664",
@@ -17868,11 +12998,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102729177",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102729200",
@@ -17918,11 +13048,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102745610",
       "MaDMA": "10.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092621003",
@@ -17938,21 +13068,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092621051",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092621069",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092621075",
@@ -17983,26 +13103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15092627329",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15102720008",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15102720067",
@@ -18038,11 +13138,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102720360",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102720400",
@@ -18085,24 +13185,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15102720454",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102720464",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102720633",
@@ -18115,24 +13205,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15102720638",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15102720658",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102720854",
@@ -18145,44 +13225,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "15102720970",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102721083",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102721200",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102721340",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102721450",
@@ -18208,21 +13258,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102721905",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102722037",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102722249",
@@ -18245,24 +13285,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15102722394",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102722418",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102722433",
@@ -18313,26 +13343,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "15102722795",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102722800",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15102722867",
@@ -18398,21 +13408,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102728296",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102728309",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102728443",
@@ -18425,26 +13425,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15102728646",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15102728837",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2025/K11"
-    },
-    {
       "Danhba": "15102729023",
       "MaDMA": "10.2",
       "Roll1": 0,
@@ -18453,16 +13433,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 107,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "15102729050",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15102729119",
@@ -18488,11 +13458,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102729199",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102740041",
@@ -18535,44 +13505,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15102742052",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102742149",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102742231",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102742254",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102742368",
@@ -18582,16 +13532,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102742485",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
       "KyCoSL": "2026/K8"
     },
     {
@@ -18608,71 +13548,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102742826",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102742923",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15102743027",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102743133",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15102743146",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102743159",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15102743403",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102743408",
@@ -18715,26 +13615,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15102743820",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102743847",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15102743895",
       "MaDMA": "10.2",
       "Roll1": 0,
@@ -18745,6 +13625,16 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
+      "Danhba": "15102744563",
+      "MaDMA": "10.2",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
+    },
+    {
       "Danhba": "15102744610",
       "MaDMA": "10.2",
       "Roll1": 0,
@@ -18752,26 +13642,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102745053",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102745084",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
       "KyCoSL": "2026/K8"
     },
     {
@@ -18835,44 +13705,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15102745448",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 59,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102748193",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102748378",
       "MaDMA": "10.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15102748402",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15103421293",
@@ -18915,76 +13765,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15103428196",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15103428206",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15103428209",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15112840469",
-      "MaDMA": "10.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102740425",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15102740525",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102740783",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15102740909",
       "MaDMA": "10.3",
       "Roll1": 0,
@@ -19005,24 +13785,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15102741446",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15102744783",
       "MaDMA": "10.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15102744793",
@@ -19043,26 +13813,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15102748202",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2025/K4"
-    },
-    {
-      "Danhba": "15102748210",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15102748212",
@@ -19108,41 +13858,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15102748469",
       "MaDMA": "10.3",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102748487",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 111,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15103421799",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15103421801",
       "MaDMA": "10.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15103422058",
@@ -19153,16 +13883,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15103422195",
-      "MaDMA": "10.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112820162",
@@ -19255,14 +13975,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15112840257",
+      "Danhba": "15112829408",
       "MaDMA": "11.1",
       "Roll1": 0,
       "Roll2": 0,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2025/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K8"
+    },
+    {
+      "Danhba": "15112840257",
+      "MaDMA": "11.1",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112840451",
@@ -19318,11 +14048,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112840769",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112840911",
@@ -19348,11 +14078,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112841395",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112841435",
@@ -19408,11 +14138,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112841795",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112841839",
@@ -19528,11 +14258,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112843741",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112844123",
@@ -19598,11 +14328,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112846039",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112846075",
@@ -19638,21 +14368,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112846170",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112846218",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112846235",
@@ -19738,31 +14468,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112846390",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 16,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 16,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112846415",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112846575",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112846729",
@@ -19778,11 +14508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112846794",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112846802",
@@ -19818,11 +14548,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112846929",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112848020",
@@ -19848,11 +14578,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112883160",
       "MaDMA": "11.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122846386",
@@ -19905,16 +14635,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15122840577",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15122840633",
       "MaDMA": "12.1",
       "Roll1": 0,
@@ -19933,16 +14653,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 14,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15122840677",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122840682",
@@ -19975,16 +14685,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15122840872",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15122840886",
       "MaDMA": "12.1",
       "Roll1": 0,
@@ -19993,16 +14693,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15122840930",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122840974",
@@ -20038,11 +14728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122841067",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122841222",
@@ -20058,21 +14748,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122841287",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15122841316",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122841351",
@@ -20083,26 +14763,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "15122841410",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15122841497",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122841509",
@@ -20118,11 +14778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122841514",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122841518",
@@ -20168,31 +14828,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122841799",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122841800",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122841825",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122841843",
@@ -20258,51 +14908,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122842416",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122842645",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15122842775",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122842776",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122842874",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122842877",
@@ -20328,11 +14948,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122843168",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122843183",
@@ -20353,16 +14973,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15122843318",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122843350",
@@ -20393,36 +15003,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "15122843595",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122843705",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122843707",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 71,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122843884",
@@ -20505,16 +15085,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15122844552",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15122844569",
       "MaDMA": "12.1",
       "Roll1": 0,
@@ -20533,16 +15103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15122844587",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122844609",
@@ -20588,11 +15148,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122845255",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122845289",
@@ -20623,16 +15183,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15122845397",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122845460",
@@ -20718,11 +15268,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122848204",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122848206",
@@ -20753,16 +15303,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15122848261",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15122848271",
@@ -20855,44 +15395,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15122848603",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15122868244",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122880244",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 37,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122880530",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122880536",
@@ -20955,44 +15465,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15122881283",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122881348",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15122881486",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122881505",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122881597",
@@ -21038,11 +15528,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122882823",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122882919",
@@ -21085,16 +15575,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "15122883041",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15122883103",
       "MaDMA": "12.1",
       "Roll1": 0,
@@ -21118,31 +15598,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122883109",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122883176",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122883231",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122883264",
@@ -21163,16 +15633,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122883360",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15122883366",
@@ -21225,34 +15685,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "15122883517",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122883536",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122883603",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122883876",
@@ -21278,11 +15718,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122884075",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122884206",
@@ -21308,11 +15748,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122884723",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 7,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 7,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122884737",
@@ -21328,11 +15768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122884860",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122884872",
@@ -21395,14 +15835,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "15122885176",
+      "Danhba": "15122885167",
       "MaDMA": "12.1",
       "Roll1": 0,
       "Roll2": 0,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
+      "SLTruoc": 8,
       "KyCoSL": "2026/K8"
+    },
+    {
+      "Danhba": "15122885176",
+      "MaDMA": "12.1",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122885209",
@@ -21428,11 +15878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122885670",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122885679",
@@ -21515,16 +15965,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15122886616",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15122886623",
       "MaDMA": "12.1",
       "Roll1": 0,
@@ -21538,11 +15978,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122886659",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122886700",
@@ -21558,31 +15998,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122886757",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "15122886810",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15122886822",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122886848",
@@ -21598,11 +16018,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122886914",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122886952",
@@ -21638,11 +16058,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122887488",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122887770",
@@ -21718,31 +16138,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122888339",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888344",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122888357",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888369",
@@ -21758,41 +16168,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122888423",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888443",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15122888452",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122888453",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888463",
@@ -21868,21 +16258,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122888666",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888688",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888712",
@@ -21895,24 +16285,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15122888718",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15122888740",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888750",
@@ -21938,21 +16318,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122888813",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888841",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122888888",
@@ -22018,41 +16398,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122889163",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122889166",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122890106",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122890131",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122890151",
@@ -22075,44 +16435,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15122890270",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15122890342",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15122890471",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 32,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15122890526",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122890535",
@@ -22138,11 +16468,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122890772",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122890847",
@@ -22178,11 +16508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122890883",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122891019",
@@ -22268,31 +16598,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122891297",
       "MaDMA": "12.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15122891303",
-      "MaDMA": "12.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "15132024058",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132024176",
@@ -22345,24 +16655,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "15132024830",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132025006",
       "MaDMA": "13.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132025019",
@@ -22415,16 +16715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "15132025276",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132025319",
       "MaDMA": "13.1",
       "Roll1": 0,
@@ -22433,16 +16723,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 25,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "15132025351",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 37,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15132028283",
@@ -22485,34 +16765,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15132028731",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132028823",
       "MaDMA": "13.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132028884",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132028916",
@@ -22528,11 +16788,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132028927",
       "MaDMA": "13.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132028974",
@@ -22558,21 +16818,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132029130",
       "MaDMA": "13.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15132029143",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132029144",
@@ -22583,46 +16833,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 18,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132046058",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132046125",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 80,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132046339",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141949433",
-      "MaDMA": "13.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15141949753",
@@ -22688,11 +16898,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132020010",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132020062",
@@ -22725,26 +16935,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15132021105",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132021115",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132021119",
       "MaDMA": "13.2",
       "Roll1": 0,
@@ -22753,16 +16943,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15132021190",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15132021612",
@@ -22798,31 +16978,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132021964",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15132022029",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132022862",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132023063",
@@ -22895,36 +17055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15132023766",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132028215",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132028238",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132028245",
       "MaDMA": "13.2",
       "Roll1": 0,
@@ -22975,16 +17105,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "15132028426",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132028440",
       "MaDMA": "13.2",
       "Roll1": 0,
@@ -23018,31 +17138,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132028601",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132028628",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132028747",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132028766",
@@ -23063,26 +17173,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15132028837",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15132028895",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15132028933",
@@ -23155,34 +17245,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15132029148",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
-    },
-    {
       "Danhba": "15132029161",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15132029162",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132029210",
@@ -23245,34 +17315,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "15132040167",
+      "Danhba": "15132040293",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15132040203",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132040399",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132040605",
@@ -23308,11 +17358,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132040850",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 55,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 55,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132040912",
@@ -23338,21 +17388,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132040977",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15132040982",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132041140",
@@ -23368,21 +17408,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132041273",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132041299",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132041560",
@@ -23413,16 +17453,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 45,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15132041851",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15132042370",
@@ -23458,11 +17488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15132042871",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15132042930",
@@ -23505,16 +17535,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15132048376",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15132048377",
       "MaDMA": "13.2",
       "Roll1": 0,
@@ -23533,26 +17553,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 13,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15132048418",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132048437",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15132048460",
@@ -23605,26 +17605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15132048497",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15132048503",
-      "MaDMA": "13.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15151900801",
       "MaDMA": "13.2",
       "Roll1": 0,
@@ -23638,41 +17618,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151900825",
       "MaDMA": "13.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141930017",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141930107",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141930138",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141930143",
@@ -23715,54 +17685,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15141931247",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141931248",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141931266",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141931294",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141931337",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141931453",
@@ -23772,26 +17702,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141931475",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141931511",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
       "KyCoSL": "2026/K8"
     },
     {
@@ -23808,11 +17718,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141931684",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141931698",
@@ -23823,16 +17733,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141931705",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141931713",
@@ -23858,11 +17758,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141931749",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141931790",
@@ -23875,26 +17775,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15141931814",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141931817",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15141931851",
       "MaDMA": "14.1",
       "Roll1": 0,
@@ -23903,16 +17783,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141931859",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141931863",
@@ -23925,16 +17795,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15141931875",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141932083",
       "MaDMA": "14.1",
       "Roll1": 0,
@@ -23942,16 +17802,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141932322",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
       "KyCoSL": "2026/K8"
     },
     {
@@ -23988,21 +17838,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141932580",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141932596",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141932598",
@@ -24015,44 +17865,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15141932610",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141932742",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141932967",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141933130",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141933241",
@@ -24073,16 +17893,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15141933379",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141933456",
@@ -24135,34 +17945,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15141933607",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2025/K7"
-    },
-    {
       "Danhba": "15141933820",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141933892",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141933901",
@@ -24175,16 +17965,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15141934014",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141934097",
       "MaDMA": "14.1",
       "Roll1": 0,
@@ -24195,27 +17975,7 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15141934133",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15141934140",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141934171",
       "MaDMA": "14.1",
       "Roll1": 0,
       "Roll2": 0,
@@ -24245,16 +18005,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15141935906",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141935933",
       "MaDMA": "14.1",
       "Roll1": 0,
@@ -24265,16 +18015,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15141936354",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15141936380",
       "MaDMA": "14.1",
       "Roll1": 0,
@@ -24283,16 +18023,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15141936658",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141936762",
@@ -24308,31 +18038,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141936767",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141936817",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141938416",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141938424",
@@ -24353,26 +18063,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 112,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141939163",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 32,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141939283",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "15141939401",
@@ -24398,11 +18088,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141939503",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141939604",
@@ -24412,16 +18102,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141939651",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
       "KyCoSL": "2026/K8"
     },
     {
@@ -24458,11 +18138,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141939832",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141939836",
@@ -24483,16 +18163,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 23,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15141939973",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K2"
     },
     {
       "Danhba": "15141949467",
@@ -24548,21 +18218,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141950076",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15141950096",
-      "MaDMA": "14.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 102,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141950307",
@@ -24578,31 +18238,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141950308",
       "MaDMA": "14.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15141930137",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141934819",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141934871",
@@ -24612,16 +18252,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141934879",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K8"
     },
     {
@@ -24655,16 +18285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15141937491",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141937498",
       "MaDMA": "14.2",
       "Roll1": 0,
@@ -24678,11 +18298,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141937518",
       "MaDMA": "14.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141937533",
@@ -24693,16 +18313,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141937644",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15141937779",
@@ -24723,26 +18333,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "15141937867",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141937895",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141937901",
@@ -24785,16 +18375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15141938365",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141938406",
       "MaDMA": "14.2",
       "Roll1": 0,
@@ -24825,46 +18405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15141939483",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15141940005",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141940064",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141940087",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141940118",
       "MaDMA": "14.2",
       "Roll1": 0,
@@ -24892,16 +18432,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141940218",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
       "KyCoSL": "2026/K8"
     },
     {
@@ -24955,24 +18485,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15141940529",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 28,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141940556",
       "MaDMA": "14.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K2"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141940756",
@@ -24993,26 +18513,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 12,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141940810",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141940825",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15141940907",
@@ -25048,11 +18548,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15141941166",
       "MaDMA": "14.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141941183",
@@ -25065,16 +18565,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15141941259",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15141941261",
       "MaDMA": "14.2",
       "Roll1": 0,
@@ -25082,16 +18572,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141941297",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 30,
       "KyCoSL": "2026/K8"
     },
     {
@@ -25103,26 +18583,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15141941610",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141941760",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15141942393",
@@ -25165,64 +18625,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15141949403",
+      "Danhba": "15141960019",
       "MaDMA": "14.2",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15141949572",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "15141960067",
-      "MaDMA": "14.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15141960080",
       "MaDMA": "14.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151890013",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15151890035",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151890542",
@@ -25275,14 +18705,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15151890576",
+      "Danhba": "15151890611",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151894217",
@@ -25295,34 +18725,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15151894353",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151894406",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15151894485",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151894503",
@@ -25355,16 +18765,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15151894554",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15151894568",
       "MaDMA": "15.1",
       "Roll1": 0,
@@ -25373,16 +18773,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 38,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15151894653",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15151894813",
@@ -25403,16 +18793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 30,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15151895195",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15151896020",
@@ -25438,21 +18818,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151896118",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2025/K9"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151896125",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151896129",
@@ -25498,11 +18878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151896457",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151896550",
@@ -25525,16 +18905,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15151896712",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15151897335",
       "MaDMA": "15.1",
       "Roll1": 0,
@@ -25543,16 +18913,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 11,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15151897379",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15151897416",
@@ -25568,31 +18928,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151897424",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15151897439",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151897440",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151897453",
@@ -25603,36 +18943,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "15151898077",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151898082",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151898120",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15151898310",
@@ -25678,11 +18988,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151898497",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151898619",
@@ -25715,37 +19025,7 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15151898721",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15151898858",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151898860",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151898971",
       "MaDMA": "15.1",
       "Roll1": 0,
       "Roll2": 0,
@@ -25768,11 +19048,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151899287",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K2"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151899721",
@@ -25785,24 +19065,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15151899873",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15151900077",
       "MaDMA": "15.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151900078",
@@ -25853,16 +19123,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15151900409",
-      "MaDMA": "15.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15151900419",
@@ -25925,26 +19185,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15151890199",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15151890237",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "15151890296",
       "MaDMA": "15.2",
       "Roll1": 0,
@@ -25988,51 +19228,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151890679",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151890818",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151890891",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15151890917",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15151891059",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151891131",
@@ -26043,26 +19253,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15151891132",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15151891207",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15151891446",
@@ -26092,36 +19282,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151891656",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151891709",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151891721",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K8"
     },
     {
@@ -26158,21 +19318,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151892122",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15151892132",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151892175",
@@ -26195,24 +19345,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15151892270",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
       "Danhba": "15151892328",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151892348",
@@ -26235,26 +19375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15151892383",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15151892384",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K3"
-    },
-    {
       "Danhba": "15151892414",
       "MaDMA": "15.2",
       "Roll1": 0,
@@ -26268,41 +19388,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151892423",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
-      "Danhba": "15151892427",
+      "Danhba": "15151892443",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151892438",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151892449",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151892456",
@@ -26318,11 +19418,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151892490",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151892503",
@@ -26365,26 +19465,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15151892917",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151892972",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15151893041",
       "MaDMA": "15.2",
       "Roll1": 0,
@@ -26408,41 +19488,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151893177",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
-      "Danhba": "15151893867",
+      "Danhba": "15151893905",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 8,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15151893952",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151894053",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 8,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151895307",
@@ -26505,16 +19565,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15151897910",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15151897966",
       "MaDMA": "15.2",
       "Roll1": 0,
@@ -26528,34 +19578,14 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151899545",
       "MaDMA": "15.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151899818",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15151899946",
-      "MaDMA": "15.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15151900460",
       "MaDMA": "15.2",
       "Roll1": 0,
       "Roll2": 0,
@@ -26638,31 +19668,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173420708",
       "MaDMA": "17.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15173420729",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15173422691",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173423954",
@@ -26725,16 +19735,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15173424414",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15173424430",
       "MaDMA": "17.7.1",
       "Roll1": 0,
@@ -26753,16 +19753,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15173424456",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K2"
     },
     {
       "Danhba": "15173424525",
@@ -26795,16 +19785,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15173424613",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173424692",
       "MaDMA": "17.7.1",
       "Roll1": 0,
@@ -26813,6 +19793,16 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 20,
       "KyCoSL": "2026/K3"
+    },
+    {
+      "Danhba": "15173424705",
+      "MaDMA": "17.7.1",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173424714",
@@ -26855,26 +19845,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "15173424938",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173424945",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "15173424952",
       "MaDMA": "17.7.1",
       "Roll1": 0,
@@ -26888,41 +19858,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173424957",
       "MaDMA": "17.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173424983",
       "MaDMA": "17.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15173425176",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15173425371",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173428348",
@@ -26935,24 +19885,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15173428675",
-      "MaDMA": "17.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173428682",
       "MaDMA": "17.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031700035",
@@ -26975,16 +19915,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15031700071",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "15031700124",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -26993,16 +19923,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15031700129",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031700185",
@@ -27015,16 +19935,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15031700420",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031700458",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27032,16 +19942,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031700463",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
       "KyCoSL": "2026/K8"
     },
     {
@@ -27075,16 +19975,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15031700614",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031700670",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27098,21 +19988,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031700759",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15031700796",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031700905",
@@ -27125,6 +20005,16 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
+      "Danhba": "15031700997",
+      "MaDMA": "3.1.1",
+      "Roll1": 0,
+      "Roll2": 16,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 16,
+      "KyCoSL": "2026/K10"
+    },
+    {
       "Danhba": "15031701000",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27133,16 +20023,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "15031701003",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031701007",
@@ -27175,16 +20055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15031701527",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031701795",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27193,26 +20063,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 15,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15031701819",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031701922",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031702001",
@@ -27255,26 +20105,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15031702617",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15031702933",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031703017",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27305,16 +20135,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15031703184",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
-    },
-    {
       "Danhba": "15031703253",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27333,26 +20153,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15031703459",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15031703745",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031703817",
@@ -27378,21 +20178,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031703877",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031704376",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031704541",
@@ -27416,16 +20206,6 @@ const TAWACO_0M3_DSD = {
     },
     {
       "Danhba": "15031704699",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031704770",
       "MaDMA": "3.1.1",
       "Roll1": 0,
       "Roll2": 0,
@@ -27475,16 +20255,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15031707349",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 63,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031707439",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27512,16 +20282,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 54,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031707533",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 106,
       "KyCoSL": "2026/K8"
     },
     {
@@ -27595,16 +20355,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15031709089",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031709221",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27675,26 +20425,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15031710143",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031710178",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15031710207",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27718,11 +20448,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031710428",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031710436",
@@ -27785,6 +20515,16 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
+      "Danhba": "15031740406",
+      "MaDMA": "3.1.1",
+      "Roll1": 0,
+      "Roll2": 5,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
+    },
+    {
       "Danhba": "15031740466",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27805,24 +20545,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15031740580",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031740595",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031741133",
@@ -27833,16 +20563,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15031741151",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031741182",
@@ -27918,21 +20638,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031741859",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031741860",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031742061",
@@ -27943,16 +20663,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15031742091",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15031743541",
@@ -27975,16 +20685,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15031744073",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15031744125",
       "MaDMA": "3.1.1",
       "Roll1": 0,
@@ -27998,11 +20698,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031744359",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031744819",
@@ -28058,21 +20758,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031745823",
       "MaDMA": "3.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031745983",
-      "MaDMA": "3.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031700095",
@@ -28083,26 +20773,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "15031700100",
-      "MaDMA": "3.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031700470",
-      "MaDMA": "3.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15031700506",
@@ -28168,11 +20838,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031706423",
       "MaDMA": "3.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031706525",
@@ -28195,16 +20865,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15031708232",
-      "MaDMA": "3.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15031710133",
       "MaDMA": "3.1.2",
       "Roll1": 0,
@@ -28218,21 +20878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031710230",
       "MaDMA": "3.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15031710248",
-      "MaDMA": "3.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031710416",
@@ -28315,16 +20965,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "15041908205",
-      "MaDMA": "3.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15041908213",
       "MaDMA": "3.1.2",
       "Roll1": 0,
@@ -28363,16 +21003,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041908293",
-      "MaDMA": "3.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "15041908347",
@@ -28433,16 +21063,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15031705382",
-      "MaDMA": "3.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031705455",
@@ -28545,16 +21165,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "15031742747",
-      "MaDMA": "3.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15031742755",
       "MaDMA": "3.3",
       "Roll1": 0,
@@ -28563,46 +21173,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 8,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15031742833",
-      "MaDMA": "3.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031743259",
-      "MaDMA": "3.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041908971",
-      "MaDMA": "3.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 50,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041909705",
-      "MaDMA": "3.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15041909746",
@@ -28643,16 +21213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "15031720128",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15031720140",
@@ -28698,24 +21258,14 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15031720311",
       "MaDMA": "4.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15031720316",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15031720439",
       "MaDMA": "4.1",
       "Roll1": 0,
       "Roll2": 0,
@@ -28755,16 +21305,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "15031728213",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15031728693",
       "MaDMA": "4.1",
       "Roll1": 0,
@@ -28788,31 +21328,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15041900008",
       "MaDMA": "4.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15041905113",
       "MaDMA": "4.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041905217",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15041905335",
@@ -28828,31 +21358,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15041905559",
       "MaDMA": "4.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15041905560",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041905601",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15041905609",
@@ -28868,11 +21378,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15041905662",
       "MaDMA": "4.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15041905785",
@@ -28885,16 +21395,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15041905830",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15041905898",
       "MaDMA": "4.1",
       "Roll1": 0,
@@ -28905,16 +21405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15041905899",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15041906116",
       "MaDMA": "4.1",
       "Roll1": 0,
@@ -28923,16 +21413,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 22,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15041906264",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "15041906465",
@@ -28963,26 +21443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 58,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15041980200",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15041988243",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15042000003",
@@ -29035,16 +21495,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15042000126",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15042000128",
       "MaDMA": "4.1",
       "Roll1": 0,
@@ -29058,11 +21508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15042000178",
       "MaDMA": "4.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15042000328",
@@ -29145,24 +21595,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15042005225",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15042005303",
       "MaDMA": "4.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15042005312",
@@ -29185,36 +21625,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "15042005490",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15042005542",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15042005824",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15042006209",
       "MaDMA": "4.1",
       "Roll1": 0,
@@ -29225,16 +21635,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15042006261",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15042008256",
       "MaDMA": "4.1",
       "Roll1": 0,
@@ -29243,16 +21643,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "15042008288",
-      "MaDMA": "4.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15041900026",
@@ -29278,11 +21668,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15041900170",
       "MaDMA": "4.7.1a",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15041900190",
@@ -29293,16 +21683,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15041900290",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15041900363",
@@ -29318,51 +21698,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15041900432",
       "MaDMA": "4.7.1a",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 8,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15041900443",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041900536",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041902533",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041909765",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 8,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15041909807",
@@ -29385,16 +21725,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15041920072",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15041920110",
       "MaDMA": "4.7.1a",
       "Roll1": 0,
@@ -29402,16 +21732,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15041960150",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
       "KyCoSL": "2026/K8"
     },
     {
@@ -29435,16 +21755,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "15042020326",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15042020344",
       "MaDMA": "4.7.1a",
       "Roll1": 0,
@@ -29453,16 +21763,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 15,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "15042020450",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15042020643",
@@ -29488,11 +21788,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15042020734",
       "MaDMA": "4.7.1a",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15042021595",
@@ -29505,44 +21805,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15042028205",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15042028217",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15072460047",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "15072460087",
       "MaDMA": "4.7.1a",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072460474",
@@ -29558,21 +21828,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072460596",
       "MaDMA": "4.7.1a",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15072468218",
-      "MaDMA": "4.7.1a",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 57,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15041920554",
@@ -29615,16 +21875,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15041921097",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15041921470",
       "MaDMA": "4.7.1b",
       "Roll1": 0,
@@ -29643,16 +21893,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 13,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15041921496",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15041921585",
@@ -29685,16 +21925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15072420056",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15072424177",
       "MaDMA": "4.7.1b",
       "Roll1": 0,
@@ -29715,16 +21945,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15072424469",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15072425546",
       "MaDMA": "4.7.1b",
       "Roll1": 0,
@@ -29733,16 +21953,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 108,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15072425562",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15072425876",
@@ -29755,16 +21965,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "15072425887",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15072425929",
       "MaDMA": "4.7.1b",
       "Roll1": 0,
@@ -29775,24 +21975,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15072427830",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 58,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15072460350",
       "MaDMA": "4.7.1b",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072460599",
@@ -29848,31 +22038,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072461161",
       "MaDMA": "4.7.1b",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072461167",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072468219",
-      "MaDMA": "4.7.1b",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072468220",
@@ -29903,16 +22073,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "15011500325",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15011500371",
@@ -30105,16 +22265,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "15052120760",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15052120790",
       "MaDMA": "5.1",
       "Roll1": 0,
@@ -30123,16 +22273,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15052121120",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15052121250",
@@ -30148,31 +22288,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15052121782",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052121800",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15052121829",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052121954",
@@ -30195,24 +22325,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15052122341",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "15052122379",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 10,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K4"
+      "SLTruoc": 10,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052122780",
@@ -30225,24 +22345,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15052128202",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15052128250",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052140003",
@@ -30268,11 +22378,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15052140219",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052140411",
@@ -30283,16 +22393,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 25,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15052140480",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 67,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15052140650",
@@ -30335,24 +22435,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15052141805",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15052160091",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052160115",
@@ -30395,24 +22485,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15052168327",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15052170115",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K2"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052170372",
@@ -30455,36 +22535,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15052170982",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15052171087",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15052171404",
-      "MaDMA": "5.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15052180020",
       "MaDMA": "5.1",
       "Roll1": 0,
@@ -30498,21 +22548,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15052180151",
       "MaDMA": "5.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15052160149",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 213,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052161269",
@@ -30522,26 +22562,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15052161294",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15052161377",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
       "KyCoSL": "2026/K8"
     },
     {
@@ -30585,16 +22605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15052162754",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "15052162893",
       "MaDMA": "5.2",
       "Roll1": 0,
@@ -30603,26 +22613,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15052162919",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15052163012",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "15052163013",
@@ -30653,36 +22643,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 65,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "15052163374",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15052163402",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15052163432",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15052163466",
@@ -30765,16 +22725,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15052165136",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 61,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15052165740",
       "MaDMA": "5.2",
       "Roll1": 0,
@@ -30798,11 +22748,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15052169276",
       "MaDMA": "5.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 26,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 26,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052169321",
@@ -30813,16 +22763,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "15052169842",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15052169891",
@@ -30855,34 +22795,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15052170181",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 32,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15052170251",
-      "MaDMA": "5.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15052170715",
       "MaDMA": "5.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052170722",
@@ -30938,11 +22858,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15052171316",
       "MaDMA": "5.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15052171460",
@@ -30968,21 +22888,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062130045",
       "MaDMA": "6.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062130065",
       "MaDMA": "6.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062133987",
@@ -30998,11 +22918,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062134234",
       "MaDMA": "6.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062134426",
@@ -31178,21 +23098,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062139629",
       "MaDMA": "6.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062139644",
       "MaDMA": "6.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062139660",
@@ -31238,11 +23158,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062140651",
       "MaDMA": "6.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140831",
@@ -31348,11 +23268,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062138189",
       "MaDMA": "6.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062138210",
@@ -31418,11 +23338,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062138494",
       "MaDMA": "6.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140004",
@@ -31468,11 +23388,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062140465",
       "MaDMA": "6.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140964",
@@ -31513,16 +23433,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15062130370",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15062130381",
@@ -31625,26 +23535,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15062133369",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15062133403",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 46,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15062133407",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -31655,26 +23545,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15062133588",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15062133683",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 44,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15062133955",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -31683,16 +23553,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15062135624",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15062136488",
@@ -31725,26 +23585,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "15062137114",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15062137126",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15062137181",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -31765,16 +23605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "15062137296",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15062137345",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -31782,16 +23612,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15062137355",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
       "KyCoSL": "2026/K8"
     },
     {
@@ -31845,16 +23665,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15062138952",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15062138961",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -31873,16 +23683,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15062139067",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15062139116",
@@ -31918,11 +23718,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062140124",
       "MaDMA": "6.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140295",
@@ -31968,41 +23768,41 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15062140594",
       "MaDMA": "6.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140595",
       "MaDMA": "6.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140676",
       "MaDMA": "6.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140752",
       "MaDMA": "6.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15062140761",
@@ -32035,16 +23835,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15062140951",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 58,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15062141170",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -32073,16 +23863,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 20,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15072443083",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 103,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15072443113",
@@ -32115,16 +23895,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15072444168",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15072444172",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -32153,6 +23923,16 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 12,
       "KyCoSL": "2025/K12"
+    },
+    {
+      "Danhba": "15072444313",
+      "MaDMA": "6.7.1",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072444341",
@@ -32185,16 +23965,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "15072448572",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "15173420234",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -32218,11 +23988,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173420275",
       "MaDMA": "6.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173420295",
@@ -32245,16 +24015,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15173420337",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15173420405",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -32273,16 +24033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 5,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15173421742",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15173421771",
@@ -32305,16 +24055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15173422148",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15173422196",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -32328,21 +24068,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173422210",
       "MaDMA": "6.7.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15173426315",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173426413",
@@ -32365,16 +24095,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15173426677",
-      "MaDMA": "6.7.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15173428356",
       "MaDMA": "6.7.1",
       "Roll1": 0,
@@ -32395,34 +24115,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15072426431",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15072426467",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15072426492",
       "MaDMA": "7.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072426787",
@@ -32445,24 +24145,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "15072428627",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15072428742",
       "MaDMA": "7.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072428752",
@@ -32475,24 +24165,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15072428754",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15072440446",
       "MaDMA": "7.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072440580",
@@ -32515,26 +24195,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15072440843",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072440881",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15072441082",
       "MaDMA": "7.1.1",
       "Roll1": 0,
@@ -32543,16 +24203,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15072441142",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15072441144",
@@ -32578,11 +24228,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072441186",
       "MaDMA": "7.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072441192",
@@ -32598,11 +24248,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072441243",
       "MaDMA": "7.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072441275",
@@ -32613,36 +24263,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "15072441314",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072441541",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072441631",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15072441749",
@@ -32668,41 +24288,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072442033",
       "MaDMA": "7.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15072443543",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072443561",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072448282",
       "MaDMA": "7.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072448313",
@@ -32755,16 +24355,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15072448391",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15072448452",
       "MaDMA": "7.1.1",
       "Roll1": 0,
@@ -32785,16 +24375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15072480761",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K8"
-    },
-    {
       "Danhba": "15072480821",
       "MaDMA": "7.1.1",
       "Roll1": 0,
@@ -32803,36 +24383,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "15072481090",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072481131",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15102741711",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15102741727",
@@ -32893,16 +24443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 109,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15102742443",
-      "MaDMA": "7.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15072420256",
@@ -32968,11 +24508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072420759",
       "MaDMA": "7.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072420825",
@@ -33003,16 +24543,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 8,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15072426861",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15072427137",
@@ -33055,26 +24585,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "15072428171",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072428201",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15072428461",
       "MaDMA": "7.1.2",
       "Roll1": 0,
@@ -33093,16 +24603,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 48,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15072428507",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "15072428815",
@@ -33128,21 +24628,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072428846",
       "MaDMA": "7.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072428884",
       "MaDMA": "7.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072428886",
@@ -33153,16 +24653,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 7,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072480004",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15072480037",
@@ -33178,11 +24668,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15072480038",
       "MaDMA": "7.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15072480801",
@@ -33192,26 +24682,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15072480802",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 32,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173421196",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
       "KyCoSL": "2026/K8"
     },
     {
@@ -33238,21 +24708,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15173421249",
       "MaDMA": "7.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15173421261",
-      "MaDMA": "7.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15173421295",
@@ -33282,16 +24742,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082500067",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
       "KyCoSL": "2026/K8"
     },
     {
@@ -33328,11 +24778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082500406",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K4"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082500580",
@@ -33343,16 +24793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 61,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15082501212",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082501257",
@@ -33398,11 +24838,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082501574",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082501643",
@@ -33415,24 +24855,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15082501651",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15082501827",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082501960",
@@ -33443,16 +24873,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 14,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15082501977",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 29,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15082502026",
@@ -33485,24 +24905,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15082502175",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "15082502241",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 8,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 8,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082502270",
@@ -33528,21 +24938,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082502315",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082502316",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082502508",
@@ -33553,16 +24953,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 81,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "15082502534",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082502636",
@@ -33593,16 +24983,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "15082502794",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082502834",
@@ -33645,16 +25025,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15082502972",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082502974",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -33663,16 +25033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K4"
-    },
-    {
-      "Danhba": "15082502989",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082502991",
@@ -33698,51 +25058,41 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082503106",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082503172",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082503173",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15082503735",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082503930",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082503980",
@@ -33805,16 +25155,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15082504114",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082504178",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -33828,21 +25168,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082504329",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082504332",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082504480",
@@ -33875,16 +25205,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15082504691",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082504710",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -33905,16 +25225,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15082504745",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15082505104",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -33925,16 +25235,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15082505176",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "15082505224",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -33943,36 +25243,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "15082505250",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082505257",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082505509",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082505602",
@@ -33998,11 +25268,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082505663",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082505682",
@@ -34028,31 +25298,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082505740",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082505754",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15082505758",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082505968",
@@ -34068,11 +25328,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082505998",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082508219",
@@ -34148,31 +25408,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082510133",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15082510170",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082510187",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082510195",
@@ -34258,11 +25498,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082510637",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082510784",
@@ -34308,31 +25548,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082510973",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082510975",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082520006",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082520029",
@@ -34345,14 +25575,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "15082520042",
+      "Danhba": "15082520046",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082520047",
@@ -34385,34 +25615,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15082520913",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15082521017",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082521029",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082521074",
@@ -34428,11 +25638,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082521097",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082521109",
@@ -34458,11 +25668,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082521152",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082521153",
@@ -34505,46 +25715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15082521488",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082521501",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15082521615",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15082521664",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15082521695",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -34578,11 +25748,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082521821",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082521853",
@@ -34592,16 +25762,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082521891",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K8"
     },
     {
@@ -34665,26 +25825,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15082528202",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082528205",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 222,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082528208",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -34693,26 +25833,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15082528231",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15082528258",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15082528261",
@@ -34735,16 +25855,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15082528274",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082528358",
       "MaDMA": "8.1",
       "Roll1": 0,
@@ -34753,16 +25863,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15082528474",
-      "MaDMA": "8.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082528479",
@@ -34778,71 +25878,71 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082528480",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082528504",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082528511",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082528512",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082528513",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082528514",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122860120",
       "MaDMA": "8.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122860121",
@@ -34865,16 +25965,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "15082500035",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "15082500049",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -34885,16 +25975,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15082500085",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15082500119",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -34903,16 +25983,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 30,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15082500133",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082500145",
@@ -34945,16 +26015,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15082500188",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 47,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15082500840",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -34962,16 +26022,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 24,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082500870",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -35005,16 +26055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "15082503354",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082503811",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -35028,31 +26068,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082506032",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15082506110",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082506119",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082506221",
@@ -35068,11 +26098,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082506222",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082506236",
@@ -35085,34 +26115,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15082506254",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082506308",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15082506362",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 28,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082506521",
@@ -35122,16 +26132,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082506554",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
       "KyCoSL": "2026/K8"
     },
     {
@@ -35168,21 +26168,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082506603",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082506646",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082506728",
@@ -35213,16 +26213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15082506968",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K8"
     },
     {
       "Danhba": "15082507001",
@@ -35258,21 +26248,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082507039",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082507042",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082507073",
@@ -35288,11 +26278,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082507220",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082507248",
@@ -35318,21 +26308,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082507281",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082507347",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082507356",
@@ -35342,16 +26332,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082507419",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
       "KyCoSL": "2026/K8"
     },
     {
@@ -35373,16 +26353,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15082507572",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082507583",
@@ -35408,21 +26378,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082507852",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15082507897",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 67,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082508039",
@@ -35448,11 +26408,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082508152",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082508162",
@@ -35488,21 +26448,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082508238",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082508250",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082508274",
@@ -35515,24 +26475,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15082508535",
+      "Danhba": "15082508342",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 16,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15082508597",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 57,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 16,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082508693",
@@ -35575,16 +26525,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15082508766",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082508818",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -35618,21 +26558,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082509025",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082509132",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082509185",
@@ -35643,16 +26583,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15082509347",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "15082509355",
@@ -35668,21 +26598,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082509360",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 13,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082509495",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 13,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082509569",
@@ -35748,11 +26668,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082509933",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082509970",
@@ -35773,16 +26693,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15082510024",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15082510030",
@@ -35815,16 +26725,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15082510210",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K6"
-    },
-    {
       "Danhba": "15082510211",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -35833,16 +26733,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082510245",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15082510431",
@@ -35875,16 +26765,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "15082510485",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082510570",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -35898,11 +26778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082510611",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082510640",
@@ -35925,16 +26805,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15082510816",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082510832",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -35945,24 +26815,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15082510849",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15082510856",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082511037",
@@ -35988,11 +26848,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15082511067",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082511068",
@@ -36005,24 +26865,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15082520038",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082520106",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082520286",
@@ -36033,26 +26883,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15082520394",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15082520395",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
     },
     {
       "Danhba": "15082520626",
@@ -36075,34 +26905,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15082520659",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082520673",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082520746",
       "MaDMA": "8.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15082520828",
@@ -36125,16 +26945,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15082528490",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15082528519",
       "MaDMA": "8.2",
       "Roll1": 0,
@@ -36142,16 +26952,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15082528527",
-      "MaDMA": "8.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
       "KyCoSL": "2026/K8"
     },
     {
@@ -36205,16 +27005,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15092640404",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092640407",
       "MaDMA": "9.1.1",
       "Roll1": 0,
@@ -36235,26 +27025,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15092640591",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092640695",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092645320",
       "MaDMA": "9.1.1",
       "Roll1": 0,
@@ -36263,16 +27033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15092645330",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15092645386",
@@ -36365,34 +27125,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "15092645806",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
       "Danhba": "15092646964",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092647013",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092647072",
@@ -36408,11 +27158,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092647132",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092647394",
@@ -36425,16 +27175,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15092647397",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15092647453",
       "MaDMA": "9.1.1",
       "Roll1": 0,
@@ -36443,16 +27183,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "15092647473",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15092647474",
@@ -36475,34 +27205,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15092647529",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15092647570",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092647693",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092647709",
@@ -36518,11 +27228,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092647778",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092647783",
@@ -36558,41 +27268,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092647900",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092647950",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092647982",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092648018",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 102,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092648020",
@@ -36645,16 +27335,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15092648124",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092648225",
       "MaDMA": "9.1.1",
       "Roll1": 0,
@@ -36675,16 +27355,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15092648254",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092648330",
       "MaDMA": "9.1.1",
       "Roll1": 0,
@@ -36698,11 +27368,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092648388",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092648390",
@@ -36755,34 +27425,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15092648882",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15092648890",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092648907",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K12"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092648908",
@@ -36805,16 +27465,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "15092649112",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092649115",
       "MaDMA": "9.1.1",
       "Roll1": 0,
@@ -36828,21 +27478,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092649303",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092649941",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092649997",
@@ -36858,31 +27508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092650068",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092650202",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15092650210",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092650261",
@@ -36893,16 +27523,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092650349",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15092650424",
@@ -36925,16 +27545,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15092650588",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092650608",
       "MaDMA": "9.1.1",
       "Roll1": 0,
@@ -36945,24 +27555,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "15092650833",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092651105",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092651149",
@@ -36973,16 +27573,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15092651176",
-      "MaDMA": "9.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15112862931",
@@ -37018,11 +27608,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15112863025",
       "MaDMA": "9.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15112863083",
@@ -37098,11 +27688,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092640240",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092640796",
@@ -37125,64 +27715,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15092641357",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092641387",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092641458",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092641461",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092642538",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092642540",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 28,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092642544",
@@ -37193,26 +27733,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15092642553",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092642718",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "15092642721",
@@ -37233,26 +27753,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15092642966",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092643089",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15092643156",
@@ -37293,16 +27793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "15092643412",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "15092643414",
@@ -37365,16 +27855,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15092643596",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092643614",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -37382,26 +27862,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092643648",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092643704",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
       "KyCoSL": "2026/K8"
     },
     {
@@ -37435,26 +27895,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15092643784",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092643806",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092643810",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -37463,16 +27903,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 20,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092643818",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "15092643837",
@@ -37495,16 +27925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15092643872",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15092643877",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -37512,16 +27932,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092643892",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
       "KyCoSL": "2026/K8"
     },
     {
@@ -37533,6 +27943,16 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
+    },
+    {
+      "Danhba": "15092643975",
+      "MaDMA": "9.1.2",
+      "Roll1": 0,
+      "Roll2": 1,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092644054",
@@ -37548,11 +27968,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092644126",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092644146",
@@ -37585,46 +28005,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "15092644332",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15092644346",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "15092644441",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "15092644477",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15092644482",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -37633,16 +28013,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "15092644603",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15092644638",
@@ -37665,16 +28035,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15092644655",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
       "Danhba": "15092644776",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -37695,24 +28055,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15092644965",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092645093",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092645095",
@@ -37738,31 +28088,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092645158",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092645159",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 10,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 10,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092645174",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 54,
-      "KyCoSL": "2025/K12"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092645175",
@@ -37805,36 +28155,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "15092646051",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092646130",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "15092646148",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "15092646225",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -37845,34 +28165,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15092646251",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 36,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092646263",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092646371",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092646490",
@@ -37935,24 +28235,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15092646910",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092647332",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092648311",
@@ -37968,21 +28258,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092649386",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092649704",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092649875",
@@ -38028,34 +28318,14 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092650043",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092650059",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 47,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092650071",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092650090",
       "MaDMA": "9.1.2",
       "Roll1": 0,
       "Roll2": 0,
@@ -38095,16 +28365,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "15092650293",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15092650330",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -38135,16 +28395,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "15092650382",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092650422",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -38158,21 +28408,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092650482",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092650567",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092650619",
@@ -38205,46 +28455,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15092650663",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "15092650720",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "15092650727",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092650735",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092650853",
       "MaDMA": "9.1.2",
       "Roll1": 0,
@@ -38258,31 +28468,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092650899",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "15092650993",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 36,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092651010",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092651053",
@@ -38298,11 +28488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092651076",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092651111",
@@ -38318,21 +28508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092651171",
       "MaDMA": "9.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15092651174",
-      "MaDMA": "9.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092651185",
@@ -38395,16 +28575,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15092640259",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "15092640335",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38435,16 +28605,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15092641021",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092641103",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38458,11 +28618,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092641513",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092641534",
@@ -38475,16 +28635,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "15092641535",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092641584",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38493,16 +28643,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "15092641624",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15092641717",
@@ -38538,11 +28678,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092641810",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092641840",
@@ -38565,16 +28705,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "15092641857",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092641872",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38585,16 +28715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "15092641891",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15092641922",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38603,16 +28723,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "15092641936",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "15092641988",
@@ -38635,16 +28745,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "15092642215",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "15092642277",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38653,16 +28753,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 25,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "15092642358",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15092642365",
@@ -38688,24 +28778,14 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092642386",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092642836",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "15092642872",
       "MaDMA": "9.1.3",
       "Roll1": 0,
       "Roll2": 0,
@@ -38728,11 +28808,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092642902",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092648240",
@@ -38775,16 +28855,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "15092650458",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "15092650480",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38793,16 +28863,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "15092650658",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "15092650726",
@@ -38818,11 +28878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092650878",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092651062",
@@ -38838,11 +28898,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15092651089",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15092651123",
@@ -38905,16 +28965,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "15092660703",
-      "MaDMA": "9.1.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15092660705",
       "MaDMA": "9.1.3",
       "Roll1": 0,
@@ -38968,21 +29018,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15122860087",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122860241",
       "MaDMA": "9.1.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15122860255",
@@ -39035,16 +29085,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "22063305381",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063305711",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39053,16 +29093,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 11,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "22063306225",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063306250",
@@ -39145,26 +29175,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22063310203",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063310236",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063310370",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39175,16 +29185,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22063310371",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063310503",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39193,16 +29193,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22063310544",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 45,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22063310553",
@@ -39233,16 +29223,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22063310932",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063311051",
@@ -39285,16 +29265,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22063311470",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22063311730",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39328,31 +29298,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063311994",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22063312331",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063312425",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063312896",
@@ -39373,16 +29323,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22063313664",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063313694",
@@ -39425,16 +29365,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22063314524",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063314745",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39455,34 +29385,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22063315034",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22063315037",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063316156",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063316464",
@@ -39515,34 +29425,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22063316940",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063317479",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063317550",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063317728",
@@ -39562,26 +29452,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063318290",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 35,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063318340",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 35,
       "KyCoSL": "2026/K8"
     },
     {
@@ -39658,11 +29528,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063319455",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063319480",
@@ -39673,16 +29543,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 12,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "22063320066",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063320203",
@@ -39705,16 +29565,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22063320277",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 73,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063320314",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39733,16 +29583,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22063320424",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063320539",
@@ -39785,26 +29625,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22063320719",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063320720",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063320755",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39813,16 +29633,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22063320856",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063320928",
@@ -39875,26 +29685,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22063321266",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063321271",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063321293",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -39902,16 +29692,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063321300",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
       "KyCoSL": "2026/K8"
     },
     {
@@ -39948,11 +29728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063321477",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063321489",
@@ -39988,11 +29768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063321672",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063321683",
@@ -40085,16 +29865,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22063322104",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063322132",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -40103,16 +29873,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 13,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "22063322181",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063322182",
@@ -40235,16 +29995,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22063323073",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063323083",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -40253,26 +30003,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 36,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22063323227",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063323261",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063323323",
@@ -40318,11 +30048,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063323706",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063323857",
@@ -40345,16 +30075,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22063323983",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22063324086",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -40365,16 +30085,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22063324109",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063324120",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -40383,36 +30093,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22063324121",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22063324185",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063324239",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063324259",
@@ -40433,26 +30113,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22063324448",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063324458",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063324500",
@@ -40505,16 +30165,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22063324811",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 39,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22063325045",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -40548,11 +30198,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063325245",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 10,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 10,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063325263",
@@ -40565,54 +30215,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22063325264",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063325266",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063325331",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 126,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063325339",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22063325413",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 40,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 126,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063325436",
@@ -40675,16 +30285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22063325811",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063326046",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -40705,46 +30305,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22063326081",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22063326097",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22063326210",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063326238",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22063326241",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -40753,26 +30313,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 57,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22063326362",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22063326384",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2025/K12"
     },
     {
       "Danhba": "22063326433",
@@ -40803,56 +30343,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063326636",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22063326643",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22063326666",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063326794",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22063326823",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22063326883",
@@ -40898,11 +30388,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063327108",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063327130",
@@ -40918,11 +30408,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063327210",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063327213",
@@ -40975,26 +30465,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22063327306",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063327365",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 72,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063327388",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -41008,21 +30478,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063327394",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22063327450",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063327472",
@@ -41055,26 +30515,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22063327584",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063327616",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 40,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063327626",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -41088,21 +30528,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063327651",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063327705",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063327709",
@@ -41128,21 +30568,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063327770",
       "MaDMA": "APD.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063327914",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063327935",
@@ -41165,16 +30595,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22063328114",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063328115",
       "MaDMA": "APD.1",
       "Roll1": 0,
@@ -41182,26 +30602,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063328241",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063328322",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -41243,26 +30643,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22063328385",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063328453",
-      "MaDMA": "APD.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22063300077",
@@ -41308,11 +30688,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063302761",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063304200",
@@ -41335,16 +30715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22063304724",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063305220",
       "MaDMA": "APD.2",
       "Roll1": 0,
@@ -41358,31 +30728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063306324",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22063306443",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063306525",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063306600",
@@ -41443,26 +30793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 282,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22063313957",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 73,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063314019",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063318368",
@@ -41558,21 +30888,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063320028",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063320903",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063321008",
@@ -41583,26 +30913,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22063321239",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063321245",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22063321450",
@@ -41623,16 +30933,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "22063322671",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22063322856",
@@ -41668,11 +30968,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063323000",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063323155",
@@ -41748,31 +31048,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063324430",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063324853",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063324864",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2025/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063325270",
@@ -41783,16 +31073,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 22,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22063325351",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22063326039",
@@ -41818,21 +31098,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22063326189",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "22063326371",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063326463",
@@ -41855,16 +31125,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22063326564",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22063326598",
       "MaDMA": "APD.2",
       "Roll1": 0,
@@ -41872,16 +31132,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063326759",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
       "KyCoSL": "2026/K8"
     },
     {
@@ -41895,24 +31145,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22063327125",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22063327346",
       "MaDMA": "APD.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063327456",
@@ -41935,16 +31175,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22063328488",
-      "MaDMA": "APD.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093210013",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -41953,26 +31183,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 21,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22093210021",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093212054",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22093212064",
@@ -41985,24 +31195,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22093212229",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 41,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093212268",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093212478",
@@ -42013,16 +31213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22093212517",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22093212611",
@@ -42045,44 +31235,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22093212771",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22093212781",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22093212838",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093213048",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093213058",
@@ -42105,16 +31265,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22093213121",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093213802",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42132,26 +31282,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093214143",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 24,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22093219630",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
       "KyCoSL": "2026/K8"
     },
     {
@@ -42185,16 +31315,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22093220188",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22093220222",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42213,26 +31333,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22093220955",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093221007",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22093221058",
@@ -42263,16 +31363,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 11,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22093221485",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22093370093",
@@ -42315,16 +31405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22093372504",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22093372800",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42365,16 +31445,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22093373338",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093373686",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42393,16 +31463,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 5,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "22093373809",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22093373866",
@@ -42443,36 +31503,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 7,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22093374524",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093374558",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093374611",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22093374800",
@@ -42565,16 +31595,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22093375442",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093375598",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42598,11 +31618,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093375750",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093375888",
@@ -42643,6 +31663,16 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K8"
+    },
+    {
+      "Danhba": "22093379995",
+      "MaDMA": "DHT.1",
+      "Roll1": 0,
+      "Roll2": 3,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093379998",
@@ -42698,11 +31728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093380687",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093380753",
@@ -42728,11 +31758,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093380784",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093380837",
@@ -42758,31 +31788,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093380852",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093380911",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093381080",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093381329",
@@ -42825,16 +31845,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22093381623",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22093381625",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42843,16 +31853,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22093381685",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22110005002",
@@ -42875,34 +31875,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22113410043",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113410072",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22113410131",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113410199",
@@ -42935,16 +31915,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22113410291",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113410299",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42965,16 +31935,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22113410338",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "22113410391",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -42988,11 +31948,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113410404",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113410440",
@@ -43008,21 +31968,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113410451",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113410474",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113410507",
@@ -43033,16 +31993,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22113410586",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113410592",
@@ -43088,21 +32038,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113410628",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113410652",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113410739",
@@ -43112,16 +32052,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22113410749",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K3"
     },
     {
@@ -43142,46 +32072,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22113410943",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113410966",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "22113411013",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113411055",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K4"
     },
     {
@@ -43235,16 +32125,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22113411299",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113411300",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43258,11 +32138,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113411331",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113411350",
@@ -43285,16 +32165,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22113411407",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113412008",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43313,36 +32183,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22113412979",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113413003",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113413123",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113413250",
@@ -43365,26 +32205,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22113413641",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 29,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113418201",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113418219",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43403,36 +32223,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22113418293",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22113418426",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113418434",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113418473",
@@ -43455,16 +32245,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22113418540",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113418549",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43473,16 +32253,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113418551",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113418579",
@@ -43518,21 +32288,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113418669",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113418951",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113419005",
@@ -43555,16 +32315,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22113419131",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "22113419521",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43573,16 +32323,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113419534",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
     },
     {
       "Danhba": "22113419540",
@@ -43615,16 +32355,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22113419707",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113419713",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43633,16 +32363,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113420116",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "22113420198",
@@ -43658,21 +32378,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113420230",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113420256",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113420653",
@@ -43683,26 +32403,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113420788",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113420863",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22113420901",
@@ -43728,11 +32428,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113420968",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113421001",
@@ -43743,16 +32443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22113421052",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113421056",
@@ -43785,16 +32475,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22113421228",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113421262",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43808,11 +32488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113421287",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113421337",
@@ -43848,11 +32528,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113421362",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113421384",
@@ -43905,16 +32585,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22113421463",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113421507",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -43933,16 +32603,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2025/K4"
-    },
-    {
-      "Danhba": "22113421521",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113421526",
@@ -43985,16 +32645,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "22113421829",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113421876",
       "MaDMA": "DHT.1",
       "Roll1": 0,
@@ -44015,54 +32665,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22113421934",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113421982",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113421990",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113422235",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 14,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "22113422340",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 14,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113422346",
@@ -44128,11 +32738,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113422565",
       "MaDMA": "DHT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113422576",
@@ -44153,26 +32763,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22113422636",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22113422645",
-      "MaDMA": "DHT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113422696",
@@ -44345,16 +32935,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22093215827",
-      "MaDMA": "DHT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093218274",
       "MaDMA": "DHT.2",
       "Roll1": 0,
@@ -44373,16 +32953,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22093219681",
-      "MaDMA": "DHT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22093219728",
@@ -44418,11 +32988,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093220169",
       "MaDMA": "DHT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093221008",
@@ -44463,16 +33033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22093378252",
-      "MaDMA": "DHT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 69,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22093380950",
@@ -44535,16 +33095,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22093221078",
-      "MaDMA": "DHT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093370152",
       "MaDMA": "DHT.4",
       "Roll1": 0,
@@ -44568,11 +33118,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093371113",
       "MaDMA": "DHT.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093371140",
@@ -44605,34 +33155,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22093371709",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093371759",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093371803",
       "MaDMA": "DHT.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K4"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093371819",
@@ -44655,24 +33185,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22093377115",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093377228",
       "MaDMA": "DHT.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093377399",
@@ -44688,11 +33208,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093378334",
       "MaDMA": "DHT.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093378357",
@@ -44713,46 +33233,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 17,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22093378395",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22093378443",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093378600",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22093380021",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 35,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22093380698",
@@ -44795,16 +33275,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22093381188",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "22093381348",
       "MaDMA": "DHT.4",
       "Roll1": 0,
@@ -44825,26 +33295,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "22093381743",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22093381757",
-      "MaDMA": "DHT.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22093220587",
       "MaDMA": "DHT.5",
       "Roll1": 0,
@@ -44858,11 +33308,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093220780",
       "MaDMA": "DHT.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 6,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "SLTruoc": 6,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093370124",
@@ -44898,21 +33348,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093378967",
       "MaDMA": "DHT.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22093379004",
-      "MaDMA": "DHT.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093379062",
@@ -44948,11 +33388,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22093379439",
       "MaDMA": "DHT.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22093379610",
@@ -44965,16 +33405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22093379640",
-      "MaDMA": "DHT.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22093379966",
       "MaDMA": "DHT.5",
       "Roll1": 0,
@@ -44983,16 +33413,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22093380326",
-      "MaDMA": "DHT.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22093380500",
@@ -45088,11 +33508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113411390",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 63,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 63,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113411412",
@@ -45105,16 +33525,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22113411509",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113411520",
       "MaDMA": "DHT.6",
       "Roll1": 0,
@@ -45123,26 +33533,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22113411526",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22113411527",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113411540",
@@ -45168,11 +33558,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113411753",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113411756",
@@ -45192,16 +33582,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113411913",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -45258,11 +33638,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113412044",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113415050",
@@ -45285,16 +33665,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22113415054",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113415064",
       "MaDMA": "DHT.6",
       "Roll1": 0,
@@ -45315,34 +33685,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22113415220",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113415258",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113415272",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113415299",
@@ -45378,11 +33728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113415481",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113415961",
@@ -45396,16 +33746,6 @@ const TAWACO_0M3_DSD = {
     },
     {
       "Danhba": "22113416107",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113416129",
       "MaDMA": "DHT.6",
       "Roll1": 0,
       "Roll2": 0,
@@ -45445,16 +33785,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22113416313",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113416341",
       "MaDMA": "DHT.6",
       "Roll1": 0,
@@ -45473,26 +33803,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 28,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "22113418852",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22113418911",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113419069",
@@ -45518,41 +33828,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113419166",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113419211",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113419244",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22113419287",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113419338",
@@ -45568,11 +33868,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113419352",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113419390",
@@ -45583,26 +33883,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22113419644",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113419657",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113419743",
@@ -45675,26 +33955,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22113419862",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113419866",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113419936",
       "MaDMA": "DHT.6",
       "Roll1": 0,
@@ -45703,26 +33963,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113420040",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 42,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113420044",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22113420060",
@@ -45755,16 +33995,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22113420299",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113420371",
       "MaDMA": "DHT.6",
       "Roll1": 0,
@@ -45788,11 +34018,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113420434",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113420436",
@@ -45845,36 +34075,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22113420707",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113420708",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113420710",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113420720",
       "MaDMA": "DHT.6",
       "Roll1": 0,
@@ -45895,16 +34095,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22113420974",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22113421045",
       "MaDMA": "DHT.6",
       "Roll1": 0,
@@ -45913,16 +34103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22113421066",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22113421182",
@@ -45938,21 +34118,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113421239",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22113421673",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113421702",
@@ -45985,24 +34155,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22113422126",
-      "MaDMA": "DHT.6",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22113422138",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113422139",
@@ -46018,11 +34178,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22113422226",
       "MaDMA": "DHT.6",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22113422321",
@@ -46075,24 +34235,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22033255147",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033255740",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033255895",
@@ -46108,41 +34258,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033255962",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033256048",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033256756",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033256777",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033256790",
@@ -46165,26 +34285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22033256832",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033256885",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 47,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033256948",
       "MaDMA": "HT.1",
       "Roll1": 0,
@@ -46193,16 +34293,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22033257025",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033257063",
@@ -46215,16 +34305,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033257065",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033257123",
       "MaDMA": "HT.1",
       "Roll1": 0,
@@ -46235,34 +34315,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22033271340",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033271371",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033271381",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033271387",
@@ -46305,26 +34365,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033276774",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033276778",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22033277400",
       "MaDMA": "HT.1",
       "Roll1": 0,
@@ -46333,16 +34373,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22033277656",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033279276",
@@ -46368,31 +34398,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033328313",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033328368",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033328377",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033328381",
@@ -46403,16 +34413,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22033328386",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033328397",
@@ -46435,16 +34435,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22033329258",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033329423",
       "MaDMA": "HT.1",
       "Roll1": 0,
@@ -46458,11 +34448,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033329657",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033329660",
@@ -46498,21 +34488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033329790",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033329791",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033330186",
@@ -46528,11 +34508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033330509",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033330763",
@@ -46558,11 +34538,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033331840",
       "MaDMA": "HT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033332097",
@@ -46595,26 +34575,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22033332481",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033332969",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22033332985",
       "MaDMA": "HT.1",
       "Roll1": 0,
@@ -46623,16 +34583,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033333053",
-      "MaDMA": "HT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033333138",
@@ -46652,16 +34602,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033250224",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
       "KyCoSL": "2026/K8"
     },
     {
@@ -46698,31 +34638,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033254531",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033254636",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033257574",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033257698",
@@ -46743,16 +34663,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033257747",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033257807",
@@ -46785,16 +34695,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033257970",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033258170",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
@@ -46808,71 +34708,41 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033258216",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033258249",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033258739",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033279615",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033328296",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 11,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 34,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033329178",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22033329180",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 11,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033329239",
@@ -46888,11 +34758,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033329706",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033329722",
@@ -46915,26 +34785,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22033329879",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033329881",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033330005",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
@@ -46942,16 +34792,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033330037",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
       "KyCoSL": "2026/K8"
     },
     {
@@ -46963,16 +34803,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "22033330168",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033330333",
@@ -46988,51 +34818,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033330378",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033330389",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033330432",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "22033330449",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033330456",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033330457",
@@ -47043,16 +34833,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22033330680",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033330929",
@@ -47075,16 +34855,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22033331583",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033331754",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
@@ -47095,44 +34865,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22033331939",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033332166",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033332296",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033332488",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033332754",
@@ -47198,21 +34948,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033333589",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033333627",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033333643",
@@ -47225,16 +34975,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22033333646",
-      "MaDMA": "HT.1_MR1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033333659",
       "MaDMA": "HT.1_MR1",
       "Roll1": 0,
@@ -47243,6 +34983,16 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 7,
       "KyCoSL": "2025/K3"
+    },
+    {
+      "Danhba": "22033333668",
+      "MaDMA": "HT.1_MR1",
+      "Roll1": 0,
+      "Roll2": 5,
+      "Roll3": 0,
+      "RollLive": 0,
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033333695",
@@ -47308,21 +35058,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033275598",
       "MaDMA": "HT.1_MR2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033275950",
       "MaDMA": "HT.1_MR2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 18,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 18,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033277345",
@@ -47468,21 +35218,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033330614",
       "MaDMA": "HT.1_MR2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033330642",
       "MaDMA": "HT.1_MR2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033331026",
@@ -47498,11 +35248,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033331380",
       "MaDMA": "HT.1_MR2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033331465",
@@ -47575,64 +35325,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22033270399",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033270402",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033270428",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033270465",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033270477",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033270488",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033270489",
@@ -47643,16 +35353,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "22033270704",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033270717",
@@ -47668,11 +35368,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033270727",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033270976",
@@ -47698,11 +35398,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033271282",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033271431",
@@ -47715,44 +35415,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22033271433",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033271468",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033271470",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22033271532",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033271547",
@@ -47788,21 +35458,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033271617",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033271620",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033271708",
@@ -47825,26 +35485,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033271964",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033272073",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033272208",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
@@ -47853,36 +35493,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22033272211",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033272223",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033272226",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033272926",
@@ -47908,21 +35518,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033275802",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22033275808",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276347",
@@ -47945,54 +35545,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22033328561",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033328568",
-      "MaDMA": "HT.1_MR3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033328588",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033328598",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033328636",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033328953",
@@ -48018,11 +35598,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033334200",
       "MaDMA": "HT.1_MR3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033253537",
@@ -48055,44 +35635,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033253669",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033253832",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22033254031",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033254042",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033254072",
@@ -48115,54 +35665,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22033254156",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033254198",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033254427",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033254454",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033254466",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033268375",
@@ -48195,44 +35715,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22033273789",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033273829",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033273886",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033273889",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033273906",
@@ -48265,24 +35765,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22033273983",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033274003",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033274016",
@@ -48318,21 +35808,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033274158",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033274167",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033274175",
@@ -48363,36 +35853,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033274302",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033274574",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033274953",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033275123",
@@ -48428,41 +35888,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033275681",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22033276047",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "22033276053",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033276350",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276907",
@@ -48508,11 +35938,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033278152",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033278342",
@@ -48555,26 +35985,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22033320023",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22033329348",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033329384",
       "MaDMA": "HT.2",
       "Roll1": 0,
@@ -48585,16 +35995,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22033329388",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
-    },
-    {
       "Danhba": "22033329389",
       "MaDMA": "HT.2",
       "Roll1": 0,
@@ -48603,16 +36003,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033329631",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033329643",
@@ -48638,11 +36028,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033330295",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033330650",
@@ -48653,16 +36043,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "22033330656",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033330737",
@@ -48695,24 +36075,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22033331126",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22033331200",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033331273",
@@ -48733,16 +36103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "22033331292",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22033331295",
@@ -48778,11 +36138,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033331875",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033332576",
@@ -48835,24 +36195,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22033333894",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033334172",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033334176",
@@ -48863,16 +36213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033334235",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22033334253",
@@ -48888,11 +36228,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033334257",
       "MaDMA": "HT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033334263",
@@ -48905,24 +36245,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033334271",
-      "MaDMA": "HT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033250337",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033250450",
@@ -49005,16 +36335,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22033270879",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033270901",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
@@ -49022,16 +36342,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033272242",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
       "KyCoSL": "2026/K8"
     },
     {
@@ -49055,16 +36365,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22033274277",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033274489",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
@@ -49073,26 +36373,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033274505",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033274512",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033274513",
@@ -49115,34 +36395,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033274799",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033274809",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033274818",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033274893",
@@ -49155,114 +36415,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22033275052",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22033275515",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033275714",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033275726",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033275731",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033275746",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033275755",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033275767",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033275791",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033275855",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22033275930",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276078",
@@ -49285,44 +36455,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033276392",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033276613",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033276619",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22033276684",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276739",
@@ -49348,21 +36488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033276788",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22033277097",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033278082",
@@ -49398,11 +36528,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033279577",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033279600",
@@ -49425,16 +36555,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033333564",
-      "MaDMA": "HT.2_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22033333826",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
@@ -49448,11 +36568,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033333975",
       "MaDMA": "HT.2_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033250166",
@@ -49495,26 +36615,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22033258252",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033258265",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22033258302",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
@@ -49538,11 +36638,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033258428",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033258510",
@@ -49575,16 +36675,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033258782",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033268253",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
@@ -49595,44 +36685,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033268334",
+      "Danhba": "22033268405",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033268338",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033270213",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033270261",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2025/K9"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033270267",
@@ -49665,24 +36735,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22033271099",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033271139",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033272924",
@@ -49718,11 +36778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033275972",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276387",
@@ -49733,16 +36793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "22033276390",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033276702",
@@ -49763,16 +36813,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22033278153",
-      "MaDMA": "HT.2_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033278965",
@@ -49828,41 +36868,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033332091",
       "MaDMA": "HT.2_2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 19,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22033260032",
-      "MaDMA": "HT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22033260101",
-      "MaDMA": "HT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 19,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033260197",
       "MaDMA": "HT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033270331",
@@ -49948,11 +36968,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033270657",
       "MaDMA": "HT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033270799",
@@ -50008,21 +37028,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033272160",
       "MaDMA": "HT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033272292",
       "MaDMA": "HT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033272293",
@@ -50118,21 +37138,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033276727",
       "MaDMA": "HT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276811",
       "MaDMA": "HT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033276824",
@@ -50158,11 +37178,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033277059",
       "MaDMA": "HT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033277237",
@@ -50205,16 +37225,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22033333819",
-      "MaDMA": "HT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22033334222",
       "MaDMA": "HT.3",
       "Roll1": 0,
@@ -50245,44 +37255,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033272973",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033272986",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22033273024",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033273036",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033273224",
@@ -50325,16 +37315,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22033273804",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 28,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033273836",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
@@ -50355,26 +37335,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22033274455",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22033274789",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033275244",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
@@ -50388,11 +37348,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033275246",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033275251",
@@ -50418,11 +37378,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033275351",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033275358",
@@ -50438,21 +37398,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033275369",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033275388",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033275396",
@@ -50525,16 +37475,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22033276028",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033277085",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
@@ -50553,26 +37493,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "22033277278",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22033277279",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033277282",
@@ -50605,16 +37525,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033277996",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
       "Danhba": "22033278071",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
@@ -50633,16 +37543,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22033279498",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22033279781",
@@ -50708,21 +37608,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22033279904",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22033279906",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22033279907",
@@ -50795,16 +37685,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22033333453",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22033333784",
       "MaDMA": "HT.3_1",
       "Roll1": 0,
@@ -50823,26 +37703,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 15,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "22033334267",
-      "MaDMA": "HT.3_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22080005005",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22080005010",
@@ -50868,31 +37728,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083350067",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083350069",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350071",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350090",
@@ -50903,16 +37753,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 19,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083350092",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22083350136",
@@ -50928,61 +37768,51 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083350156",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350158",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350247",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350338",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22083350389",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350539",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350543",
@@ -51003,26 +37833,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22083350624",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22083350681",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22083350770",
@@ -51068,71 +37878,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083350792",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350851",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350855",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083350859",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083350901",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083350902",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083350910",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083350917",
@@ -51145,46 +37915,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083350928",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 70,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083350942",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083350943",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22083350956",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22083350960",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -51193,36 +37923,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083351406",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083351670",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083351763",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K9"
     },
     {
       "Danhba": "22083351997",
@@ -51238,21 +37938,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083358264",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083358348",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083358363",
@@ -51288,11 +37978,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083358521",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083358529",
@@ -51305,16 +37995,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22083358539",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083358548",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -51325,24 +38005,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22083358552",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083358575",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K4"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083358600",
@@ -51355,16 +38025,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083358610",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083358652",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -51373,16 +38033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22083358681",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083358715",
@@ -51405,16 +38055,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083358723",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083358747",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -51435,16 +38075,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083358804",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083358819",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -51462,16 +38092,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083358848",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
       "KyCoSL": "2026/K8"
     },
     {
@@ -51518,21 +38138,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083358958",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083358966",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083358976",
@@ -51552,26 +38172,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083359022",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083359024",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K8"
     },
     {
@@ -51665,26 +38265,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22083359256",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083359263",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083359266",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -51695,16 +38275,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22083359305",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22083359388",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -51713,16 +38283,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083359431",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "22083359432",
@@ -51748,11 +38308,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083359505",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083359516",
@@ -51778,31 +38338,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083359539",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22083359560",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22083359570",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083359592",
@@ -51813,16 +38353,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083359604",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083359611",
@@ -51855,24 +38385,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083359700",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083359703",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083359749",
@@ -51888,11 +38408,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083359750",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083359773",
@@ -51928,21 +38448,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083360021",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083360071",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083360075",
@@ -51988,41 +38498,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083360209",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083360285",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083360340",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083360355",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083360367",
@@ -52048,21 +38538,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083360391",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083360392",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083360729",
@@ -52078,11 +38558,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083360732",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 44,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 44,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083360747",
@@ -52095,26 +38575,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "22083360786",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083360904",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083360906",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -52125,34 +38585,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "22083360945",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "22083360994",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083360999",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083361003",
@@ -52188,11 +38628,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083361237",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083361254",
@@ -52208,91 +38648,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083361257",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083361287",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 45,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083361298",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083361319",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083361388",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083361428",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083361448",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083361476",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083361496",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K9"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083361502",
@@ -52325,16 +38705,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "22083361512",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22083361519",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -52342,26 +38712,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 28,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083361535",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083361546",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -52405,16 +38755,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083361668",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083361690",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -52455,16 +38795,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22083361819",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083361872",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -52475,16 +38805,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083361921",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083361922",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -52493,16 +38813,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 22,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "22083361933",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083361936",
@@ -52518,11 +38828,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083361938",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083361956",
@@ -52543,16 +38853,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083361979",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22083361998",
@@ -52578,21 +38878,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083362001",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362050",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362058",
@@ -52625,16 +38925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22083362082",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22083362167",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -52653,16 +38943,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22083362222",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083362268",
@@ -52718,21 +38998,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083362379",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 374,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083362386",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 374,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362440",
@@ -52748,31 +39018,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083362475",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362477",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083362486",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362500",
@@ -52805,24 +39065,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "22083362523",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083362533",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362560",
@@ -52865,37 +39115,7 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083362611",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083362655",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083362677",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083362770",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
       "Roll2": 0,
@@ -52918,41 +39138,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083362830",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083362884",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083362945",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362946",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083362954",
@@ -52975,24 +39175,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22083363008",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083363028",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363042",
@@ -53018,11 +39208,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083363141",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363182",
@@ -53033,16 +39223,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22083363220",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22083363223",
@@ -53068,31 +39248,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083363274",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083363313",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363318",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363384",
@@ -53115,26 +39285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083363433",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083363435",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "22083363463",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -53153,16 +39303,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22083363475",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K12"
     },
     {
       "Danhba": "22083363486",
@@ -53185,24 +39325,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22083363529",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083363553",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363559",
@@ -53218,11 +39348,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083363600",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363609",
@@ -53238,31 +39368,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083363662",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083363675",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363739",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 8,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 8,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363764",
@@ -53275,16 +39395,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22083363779",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083363786",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -53293,16 +39403,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "22083363794",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083363802",
@@ -53315,34 +39415,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083363832",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083363881",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363898",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083363899",
@@ -53353,16 +39443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22083363932",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22083363941",
@@ -53393,16 +39473,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083364002",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083364012",
@@ -53455,16 +39525,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22083364327",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "22083364340",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -53505,34 +39565,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "22083364489",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083364508",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083364519",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083364529",
@@ -53568,41 +39608,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083364658",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083364662",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22083364677",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083364706",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083364751",
@@ -53612,16 +39632,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083364755",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 29,
       "KyCoSL": "2026/K8"
     },
     {
@@ -53638,11 +39648,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083364782",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083364796",
@@ -53665,24 +39675,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22083364841",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083364845",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083364849",
@@ -53735,16 +39735,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083364981",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083364993",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -53785,16 +39775,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083365118",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22083365150",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -53825,36 +39805,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083365234",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22083365252",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083365270",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083365276",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -53878,21 +39828,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083365363",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22083365364",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083365366",
@@ -54028,11 +39968,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083365604",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083365623",
@@ -54043,46 +39983,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22083365625",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083365635",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083365653",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083365688",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22083365691",
@@ -54105,44 +40005,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083365725",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22083365748",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083365749",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083365753",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083365759",
@@ -54155,37 +40025,17 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22083365772",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "22083365786",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083365789",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083365810",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
       "Roll2": 0,
@@ -54208,21 +40058,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083365880",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083365900",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083365939",
@@ -54255,36 +40095,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22083365964",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083365986",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083366075",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083366091",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -54293,16 +40103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22083366112",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083366116",
@@ -54315,24 +40115,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083366127",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22083366160",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083366170",
@@ -54355,44 +40145,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22083366194",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 57,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083366215",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083366223",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083366248",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083366258",
@@ -54403,46 +40163,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 11,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083366274",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083366282",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083366290",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083366307",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22083366315",
@@ -54458,11 +40178,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083366336",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083366379",
@@ -54475,16 +40195,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22083366382",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "22083366395",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -54493,16 +40203,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22083366519",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22083366544",
@@ -54525,44 +40225,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083366619",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
-    },
-    {
       "Danhba": "22083366680",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083366704",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083366712",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083366719",
@@ -54578,11 +40268,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083366751",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083366761",
@@ -54598,21 +40288,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083367047",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083367049",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083367076",
@@ -54658,41 +40338,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083367123",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083367158",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083367184",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083367248",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083367321",
@@ -54703,36 +40353,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 20,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22083367356",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083367411",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083367417",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083367427",
@@ -54768,21 +40388,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083367494",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083367519",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083367546",
@@ -54818,21 +40428,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083367591",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083367613",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083367631",
@@ -54848,21 +40448,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083367632",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083367658",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083367730",
@@ -54875,24 +40475,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083367731",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083367789",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083367804",
@@ -54923,16 +40513,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "22083368127",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083368146",
@@ -54995,16 +40575,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22083368397",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083368424",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -55055,16 +40625,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083368601",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083368604",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -55103,16 +40663,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22083368658",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083368689",
@@ -55165,16 +40715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22083368951",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "22083368954",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -55198,11 +40738,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083369029",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083369155",
@@ -55215,26 +40755,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22083369162",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083369163",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083369175",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -55243,16 +40763,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "22083369239",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083369262",
@@ -55315,16 +40825,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22083369569",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083369592",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -55338,11 +40838,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083369620",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2025/K11"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083369679",
@@ -55378,41 +40878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083369713",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083369715",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22083369727",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083369737",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083369745",
@@ -55458,21 +40928,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22083369910",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22083369948",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22083370045",
@@ -55485,26 +40945,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22083370073",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22083370097",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 53,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22083370109",
       "MaDMA": "HT-TTH.1",
       "Roll1": 0,
@@ -55513,16 +40953,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22083370134",
-      "MaDMA": "HT-TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073230017",
@@ -55568,21 +40998,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073230512",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22073230569",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073230577",
@@ -55593,16 +41013,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22073230589",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22073230590",
@@ -55625,16 +41035,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22073230635",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073230659",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -55642,16 +41042,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073230673",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 45,
       "KyCoSL": "2026/K8"
     },
     {
@@ -55678,11 +41068,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073231030",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073231103",
@@ -55695,24 +41085,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "22073231132",
+      "Danhba": "22073231128",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073231148",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073238193",
@@ -55735,26 +41115,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22073238330",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22073238378",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073238476",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -55763,26 +41123,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22073238809",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240057",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073240127",
@@ -55808,21 +41148,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073240316",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 8,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22073240331",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 8,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073240349",
@@ -55855,66 +41185,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073240718",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240844",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240983",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073241033",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073241363",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 51,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073241509",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 88,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22073241616",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -55938,51 +41208,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073241622",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22073241720",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073241724",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073241912",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22073241941",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073242063",
@@ -55993,16 +41223,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 12,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22073242068",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073242131",
@@ -56018,41 +41238,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073242136",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073242140",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22073242244",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330051",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330194",
@@ -56095,16 +41295,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22073334085",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073334186",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -56115,16 +41305,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "22073334196",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073334397",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -56133,26 +41313,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 12,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22073334429",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073334568",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073334816",
@@ -56185,36 +41345,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073338266",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22073340056",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073340068",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073340114",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -56228,11 +41358,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073340118",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073340123",
@@ -56245,26 +41375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22073340128",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22073340148",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073340169",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -56275,24 +41385,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "22073340176",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073340178",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073340205",
@@ -56313,16 +41413,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073340311",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
     },
     {
       "Danhba": "22073340314",
@@ -56362,26 +41452,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073341099",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22073341429",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
       "KyCoSL": "2026/K8"
     },
     {
@@ -56505,34 +41575,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22073342362",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073342365",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073342819",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073342884",
@@ -56575,16 +41625,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073343139",
-      "MaDMA": "TA.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073343172",
       "MaDMA": "TA.1",
       "Roll1": 0,
@@ -56608,21 +41648,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073343420",
       "MaDMA": "TA.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22073230069",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073230090",
@@ -56765,16 +41795,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22073230485",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073230544",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
@@ -56798,21 +41818,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073230609",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22073230795",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073230828",
@@ -56845,16 +41855,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22073230971",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 29,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073231066",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
@@ -56878,11 +41878,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073231512",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073232260",
@@ -56915,26 +41915,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22073232960",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073232987",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22073238348",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
@@ -56948,11 +41928,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073238410",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073238501",
@@ -57025,34 +42005,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22073238719",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073238974",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073239005",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073239017",
@@ -57078,41 +42038,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073239224",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22073239235",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073239237",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073239241",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073239246",
@@ -57125,34 +42055,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "22073239393",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073239510",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2025/K11"
-    },
-    {
       "Danhba": "22073239513",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073239521",
@@ -57205,16 +42115,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22073239947",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073240015",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
@@ -57223,16 +42123,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 20,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22073240046",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073240079",
@@ -57268,21 +42158,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073240192",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22073240272",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073240388",
@@ -57305,44 +42185,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22073240439",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073240457",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073240512",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240592",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073240730",
@@ -57395,16 +42255,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22073241156",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073241213",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
@@ -57428,11 +42278,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073241567",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073241661",
@@ -57443,16 +42293,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "22073241699",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 51,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073241718",
@@ -57485,16 +42325,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073241818",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22073241879",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
@@ -57508,11 +42338,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073241928",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073241960",
@@ -57528,11 +42358,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073242037",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073242090",
@@ -57578,11 +42408,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073242197",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073242206",
@@ -57595,24 +42425,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073242249",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073242253",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073242266",
@@ -57658,11 +42478,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073330290",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330329",
@@ -57678,11 +42498,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073330458",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330477",
@@ -57742,16 +42562,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073340544",
-      "MaDMA": "TA.1.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
       "KyCoSL": "2026/K8"
     },
     {
@@ -57818,11 +42628,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073342204",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073342214",
@@ -57848,11 +42658,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073342892",
       "MaDMA": "TA.1.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073343096",
@@ -57905,36 +42715,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22073238945",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073239078",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22073239085",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073239197",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
@@ -57945,16 +42725,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22073239304",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073239366",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
@@ -57963,36 +42733,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22073239485",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073239486",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073239564",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073239701",
@@ -58008,21 +42748,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073239804",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240093",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073240214",
@@ -58038,21 +42768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073240215",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 11,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240216",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 11,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073240232",
@@ -58065,66 +42785,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073240295",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240296",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240297",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240321",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 29,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240341",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22073240497",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22073240649",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
@@ -58133,16 +42793,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22073240671",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073240732",
@@ -58155,16 +42805,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073240754",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073241070",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
@@ -58173,16 +42813,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "22073241459",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22073242170",
@@ -58205,36 +42835,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22073330121",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073330138",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073330325",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073330668",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
@@ -58248,11 +42848,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073335180",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 402,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073340356",
@@ -58266,16 +42866,6 @@ const TAWACO_0M3_DSD = {
     },
     {
       "Danhba": "22073340442",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22073340612",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
       "Roll2": 0,
@@ -58315,16 +42905,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22073340649",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073340806",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
@@ -58355,16 +42935,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22073341382",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073342241",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
@@ -58372,16 +42942,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073342389",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
       "KyCoSL": "2026/K8"
     },
     {
@@ -58395,24 +42955,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22073343019",
-      "MaDMA": "TA.1.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22073343086",
       "MaDMA": "TA.1.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330083",
@@ -58423,16 +42973,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22073330168",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073330265",
@@ -58448,11 +42988,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073330306",
       "MaDMA": "TA.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 73,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 73,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330333",
@@ -58468,11 +43008,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073330368",
       "MaDMA": "TA.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 14,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 14,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330524",
@@ -58498,31 +43038,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073330574",
       "MaDMA": "TA.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330629",
       "MaDMA": "TA.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073330967",
       "MaDMA": "TA.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073331057",
@@ -58558,11 +43098,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073340013",
       "MaDMA": "TA.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073340051",
@@ -58585,16 +43125,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22073340448",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073340653",
       "MaDMA": "TA.2",
       "Roll1": 0,
@@ -58603,16 +43133,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22073340737",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073340739",
@@ -58625,16 +43145,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22073340954",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073341019",
       "MaDMA": "TA.2",
       "Roll1": 0,
@@ -58645,24 +43155,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "22073341038",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K5"
-    },
-    {
       "Danhba": "22073341045",
       "MaDMA": "TA.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073341148",
@@ -58785,16 +43285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22073342322",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073342427",
       "MaDMA": "TA.2",
       "Roll1": 0,
@@ -58802,46 +43292,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073342506",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073342736",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22073342778",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073342798",
-      "MaDMA": "TA.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -58968,11 +43418,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073234405",
       "MaDMA": "TA.2.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073238640",
@@ -58993,26 +43443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22073238792",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22073238806",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073238850",
@@ -59045,16 +43475,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22073239387",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073239952",
       "MaDMA": "TA.2.1",
       "Roll1": 0,
@@ -59063,16 +43483,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073240084",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K1"
     },
     {
       "Danhba": "22073240363",
@@ -59115,16 +43525,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22073241654",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22073241894",
       "MaDMA": "TA.2.1",
       "Roll1": 0,
@@ -59135,16 +43535,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22073241914",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073242073",
       "MaDMA": "TA.2.1",
       "Roll1": 0,
@@ -59153,16 +43543,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 17,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22073242151",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073242178",
@@ -59205,26 +43585,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22073341303",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22073342195",
-      "MaDMA": "TA.2.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073343206",
       "MaDMA": "TA.2.1",
       "Roll1": 0,
@@ -59258,11 +43618,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22073240797",
       "MaDMA": "TA.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22073240821",
@@ -59273,16 +43633,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22073241492",
-      "MaDMA": "TA.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073242148",
@@ -59315,16 +43665,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22073341507",
-      "MaDMA": "TA.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22073341909",
       "MaDMA": "TA.3",
       "Roll1": 0,
@@ -59333,16 +43673,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22073342796",
-      "MaDMA": "TA.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22073342812",
@@ -59388,31 +43718,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023241706",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023241713",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023241723",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023241818",
@@ -59475,26 +43785,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22023242308",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22023242339",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22023242358",
       "MaDMA": "TCH.1",
       "Roll1": 0,
@@ -59508,21 +43798,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023242378",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023242396",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023242408",
@@ -59568,31 +43858,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023242642",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023242660",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023242663",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023242820",
@@ -59658,21 +43938,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023243115",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023243131",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023243172",
@@ -59715,44 +43985,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "22023243702",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023243708",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22023243719",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22023244405",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023244431",
@@ -59775,26 +44015,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22023244754",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023244820",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22023245098",
       "MaDMA": "TCH.1",
       "Roll1": 0,
@@ -59815,24 +44035,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22023245161",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023245248",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023245265",
@@ -59842,16 +44052,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023245281",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
       "KyCoSL": "2026/K8"
     },
     {
@@ -59908,21 +44108,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023245396",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023245434",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023245460",
@@ -59945,16 +44135,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K7"
     },
     {
-      "Danhba": "22023245501",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023246277",
       "MaDMA": "TCH.1",
       "Roll1": 0,
@@ -59962,16 +44142,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023246285",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K8"
     },
     {
@@ -59988,41 +44158,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023247549",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023247684",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023247698",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023248053",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023248058",
@@ -60038,11 +44198,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023248274",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023248433",
@@ -60063,36 +44223,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023248675",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023248920",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22023249269",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2025/K10"
     },
     {
       "Danhba": "22023249294",
@@ -60125,26 +44255,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22023249692",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023249813",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22023250071",
       "MaDMA": "TCH.1",
       "Roll1": 0,
@@ -60175,24 +44285,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22023250673",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023250875",
       "MaDMA": "TCH.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023250946",
@@ -60275,16 +44375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22023251888",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023252027",
       "MaDMA": "TCH.1",
       "Roll1": 0,
@@ -60293,36 +44383,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 402,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "22023252099",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023252124",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023252301",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22033332759",
@@ -60335,24 +44395,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22033333255",
-      "MaDMA": "TCH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023230951",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023230990",
@@ -60375,16 +44425,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22023238428",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023238433",
       "MaDMA": "TCH.2",
       "Roll1": 0,
@@ -60403,16 +44443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22023238448",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22023238461",
@@ -60475,16 +44505,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22023239451",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023239511",
       "MaDMA": "TCH.2",
       "Roll1": 0,
@@ -60515,24 +44535,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22023239638",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22023239800",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023239901",
@@ -60555,16 +44565,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22023240003",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 106,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023240259",
       "MaDMA": "TCH.2",
       "Roll1": 0,
@@ -60578,31 +44578,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023240486",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22023240494",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023240520",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023240536",
@@ -60618,11 +44598,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023240589",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023240596",
@@ -60675,16 +44655,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22023240715",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22023240732",
       "MaDMA": "TCH.2",
       "Roll1": 0,
@@ -60696,16 +44666,6 @@ const TAWACO_0M3_DSD = {
     },
     {
       "Danhba": "22023240735",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22023240759",
       "MaDMA": "TCH.2",
       "Roll1": 0,
       "Roll2": 0,
@@ -60735,34 +44695,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22023241013",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023241133",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22023241155",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023241178",
@@ -60788,31 +44728,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023241266",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023241358",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023241456",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023242020",
@@ -60838,11 +44768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023242717",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023243439",
@@ -60885,26 +44815,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22023246409",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023247090",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023248376",
       "MaDMA": "TCH.2",
       "Roll1": 0,
@@ -60913,16 +44823,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023248633",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22023248841",
@@ -60945,24 +44845,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22023250788",
-      "MaDMA": "TCH.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023251335",
       "MaDMA": "TCH.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023252299",
@@ -60988,21 +44878,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023239291",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023239292",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023239348",
@@ -61018,41 +44908,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023239354",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 57,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023239366",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023239405",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22023239424",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 57,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023239549",
@@ -61078,11 +44938,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023240130",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023240149",
@@ -61095,54 +44955,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22023240156",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023240288",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023240291",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023240419",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22023240561",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023240563",
@@ -61198,11 +45018,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023240955",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023240973",
@@ -61213,36 +45033,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 5,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22023241061",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023241070",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023241524",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22023241884",
@@ -61275,34 +45065,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22023242939",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22023243453",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22023243663",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023243667",
@@ -61318,11 +45088,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023247492",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023248742",
@@ -61358,11 +45128,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023248763",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023249886",
@@ -61378,21 +45148,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023249893",
       "MaDMA": "TCH.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023250378",
-      "MaDMA": "TCH.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023251187",
@@ -61418,31 +45178,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023230081",
       "MaDMA": "TCH.4_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023230105",
-      "MaDMA": "TCH.4_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023230111",
       "MaDMA": "TCH.4_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023230114",
@@ -61463,16 +45213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 28,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22023230824",
-      "MaDMA": "TCH.4_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22023230849",
@@ -61528,11 +45268,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023247944",
       "MaDMA": "TCH.4_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023248032",
@@ -61552,16 +45292,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023249455",
-      "MaDMA": "TCH.4_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
       "KyCoSL": "2026/K8"
     },
     {
@@ -61613,16 +45343,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023246757",
-      "MaDMA": "TCH.4_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22023246930",
@@ -61685,26 +45405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22023248188",
-      "MaDMA": "TCH.4_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023248428",
-      "MaDMA": "TCH.4_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22023249337",
       "MaDMA": "TCH.4_2",
       "Roll1": 0,
@@ -61718,21 +45418,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023249338",
       "MaDMA": "TCH.4_2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023251281",
-      "MaDMA": "TCH.4_2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023252022",
@@ -61782,16 +45472,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023230773",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
       "KyCoSL": "2026/K8"
     },
     {
@@ -61885,24 +45565,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "22023231515",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "22023235542",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023235642",
@@ -61925,34 +45595,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22023238408",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22023238610",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22023238669",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023238835",
@@ -61962,16 +45612,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22023238934",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K5"
     },
     {
@@ -62018,11 +45658,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023239746",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023240850",
@@ -62058,11 +45698,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023248341",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023248570",
@@ -62085,24 +45725,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22023249210",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023249214",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023249386",
@@ -62135,34 +45765,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22023249517",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
-    },
-    {
       "Danhba": "22023249539",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023249560",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023249798",
@@ -62173,16 +45783,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K2"
-    },
-    {
-      "Danhba": "22023249932",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22023250048",
@@ -62235,16 +45835,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22023250331",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023250396",
       "MaDMA": "TCH.5",
       "Roll1": 0,
@@ -62268,21 +45858,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22023250885",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023251113",
       "MaDMA": "TCH.5",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22023251145",
@@ -62293,16 +45883,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22023251180",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22023251370",
@@ -62325,16 +45905,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22023251538",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22023251947",
       "MaDMA": "TCH.5",
       "Roll1": 0,
@@ -62343,26 +45913,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22023252310",
-      "MaDMA": "TCH.5",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22053290069",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053290126",
@@ -62383,36 +45933,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 41,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053290254",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22053290391",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053290464",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 57,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22053290475",
@@ -62438,21 +45958,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053290523",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053290656",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053290861",
@@ -62475,16 +45985,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22053293123",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053293315",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -62498,31 +45998,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053293410",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22053293510",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 41,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053293575",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053294019",
@@ -62535,16 +46025,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K2"
     },
     {
-      "Danhba": "22053294249",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22053294410",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -62555,16 +46035,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22053294918",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053294970",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -62573,16 +46043,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 27,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22053296456",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053298202",
@@ -62685,44 +46145,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K2"
     },
     {
-      "Danhba": "22053300088",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 20,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053300370",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053300800",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053301180",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053301219",
@@ -62805,16 +46235,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22053302101",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053302267",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -62823,16 +46243,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22053302276",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K2"
     },
     {
       "Danhba": "22053302304",
@@ -62855,16 +46265,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22053302535",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 29,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053302558",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -62883,26 +46283,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 12,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "22053302724",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053302880",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22053303252",
@@ -62938,21 +46318,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053303888",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053303944",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 7,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 7,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053303977",
@@ -62965,16 +46345,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22053320274",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22053320419",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -62983,16 +46353,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22053320447",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 43,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053320490",
@@ -63013,16 +46373,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22053320502",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053320806",
@@ -63055,26 +46405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22053321329",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053321441",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053321592",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -63095,26 +46425,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22053321840",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22053321936",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053322063",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -63133,36 +46443,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 4,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22053323041",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053323250",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053323393",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053323411",
@@ -63192,26 +46472,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053323959",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053324009",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K8"
     },
     {
@@ -63248,11 +46508,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053324298",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053324304",
@@ -63295,26 +46555,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22053324732",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 38,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053324740",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053324935",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -63323,16 +46563,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 21,
       "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22053324960",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22053325094",
@@ -63353,16 +46583,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22053325711",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22053325731",
@@ -63405,26 +46625,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22053327474",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 43,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053327633",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22053327800",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -63448,41 +46648,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053328069",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22053328374",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053328437",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053328543",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053328554",
@@ -63498,21 +46678,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053328655",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053328684",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053328727",
@@ -63525,44 +46705,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22053328936",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053328946",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22053328977",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22053328985",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053329084",
@@ -63578,11 +46728,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053329177",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053329546",
@@ -63603,16 +46753,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 18,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053329575",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22053329689",
@@ -63668,61 +46808,31 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053329915",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053329997",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22053396901",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 36,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053396902",
       "MaDMA": "TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053397081",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053397118",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 39,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22063312630",
@@ -63805,16 +46915,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "22063321886",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22063322325",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -63823,16 +46923,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 15,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22063324125",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22063324550",
@@ -63845,16 +46935,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22063324720",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22063325531",
       "MaDMA": "TL.2",
       "Roll1": 0,
@@ -63863,16 +46943,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 36,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "22063325692",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 17,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063325712",
@@ -63893,36 +46963,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K5"
-    },
-    {
-      "Danhba": "22063326977",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063327321",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22063327437",
-      "MaDMA": "TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22063327762",
@@ -63995,16 +47035,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22053290045",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053290249",
       "MaDMA": "TL_1",
       "Roll1": 0,
@@ -64075,26 +47105,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22053291454",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22053291466",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053291531",
       "MaDMA": "TL_1",
       "Roll1": 0,
@@ -64103,16 +47113,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 8,
       "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "22053291560",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 90,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053291654",
@@ -64153,16 +47153,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22053291943",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053292011",
@@ -64213,16 +47203,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22053292468",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053292586",
@@ -64305,16 +47285,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22053327165",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053327236",
       "MaDMA": "TL_1",
       "Roll1": 0,
@@ -64365,16 +47335,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22053329187",
-      "MaDMA": "TL_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22053329529",
       "MaDMA": "TL_1",
       "Roll1": 0,
@@ -64395,16 +47355,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K9"
     },
     {
-      "Danhba": "22053290209",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053290212",
       "MaDMA": "TL_1_1",
       "Roll1": 0,
@@ -64413,26 +47363,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "22053290540",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053290683",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22053290780",
@@ -64445,16 +47375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22053290998",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 224,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053291075",
       "MaDMA": "TL_1_1",
       "Roll1": 0,
@@ -64463,16 +47383,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22053291076",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22053291088",
@@ -64485,16 +47395,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22053291100",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 43,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22053291260",
       "MaDMA": "TL_1_1",
       "Roll1": 0,
@@ -64502,26 +47402,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053291274",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 14,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22053299703",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
       "KyCoSL": "2026/K8"
     },
     {
@@ -64598,11 +47478,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22053327949",
       "MaDMA": "TL_1_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22053329253",
@@ -64645,24 +47525,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22053329506",
-      "MaDMA": "TL_1_1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22053329781",
       "MaDMA": "TL_1_1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013210006",
@@ -64683,16 +47553,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22013213724",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22013213892",
@@ -64718,21 +47578,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013214127",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 15,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013214658",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 15,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013214699",
@@ -64743,16 +47593,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K1"
-    },
-    {
-      "Danhba": "22013214766",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 40,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22013214821",
@@ -64775,34 +47615,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K3"
     },
     {
-      "Danhba": "22013214931",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013214997",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 182,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 182,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013215137",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013215143",
@@ -64845,16 +47675,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22013215343",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 240,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013215348",
       "MaDMA": "TMT.1",
       "Roll1": 0,
@@ -64863,36 +47683,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013215382",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 136,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013215490",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 34,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013215516",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22013215626",
@@ -64918,11 +47708,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013215694",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013215790",
@@ -64948,11 +47738,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013215908",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 18,
-      "KyCoSL": "2025/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013215953",
@@ -65008,11 +47798,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013216607",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013216608",
@@ -65035,16 +47825,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22013216768",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22013216820",
       "MaDMA": "TMT.1",
       "Roll1": 0,
@@ -65058,11 +47838,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013216831",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013216839",
@@ -65145,16 +47925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22013217742",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22013217762",
       "MaDMA": "TMT.1",
       "Roll1": 0,
@@ -65178,11 +47948,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013217811",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 19,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013217868",
@@ -65298,11 +48068,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013218565",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013218843",
@@ -65323,46 +48093,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22013218974",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22013219387",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013220012",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013220013",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22013220031",
@@ -65415,26 +48145,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22013221583",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013221604",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "22013221623",
       "MaDMA": "TMT.1",
       "Roll1": 0,
@@ -65455,16 +48165,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013221645",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K1"
-    },
-    {
       "Danhba": "22013221656",
       "MaDMA": "TMT.1",
       "Roll1": 0,
@@ -65478,11 +48178,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013221658",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013221659",
@@ -65498,11 +48198,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013221816",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013221828",
@@ -65513,16 +48213,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22013221857",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22013221970",
@@ -65543,26 +48233,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013221994",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013222010",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22013222123",
@@ -65588,11 +48258,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013222179",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222203",
@@ -65605,16 +48275,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013222242",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22013222259",
       "MaDMA": "TMT.1",
       "Roll1": 0,
@@ -65622,26 +48282,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013222272",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013222338",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K7"
     },
     {
@@ -65685,26 +48325,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22013222423",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013222490",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
       "Danhba": "22013222536",
       "MaDMA": "TMT.1",
       "Roll1": 0,
@@ -65715,24 +48335,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013222537",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013222582",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222645",
@@ -65775,44 +48385,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22013222709",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013222795",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K7"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222859",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22013222879",
-      "MaDMA": "TMT.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222986",
@@ -65838,11 +48428,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013223039",
       "MaDMA": "TMT.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013223141",
@@ -65915,16 +48505,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013210145",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013212221",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -65953,16 +48533,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22013212738",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22013212800",
@@ -66005,36 +48575,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22013218461",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22013218505",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013218546",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013218556",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -66055,16 +48595,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22013218598",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013218605",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -66072,16 +48602,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013218812",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
       "KyCoSL": "2026/K8"
     },
     {
@@ -66108,31 +48628,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013220084",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220139",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013220163",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220191",
@@ -66148,31 +48658,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013220202",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22013220215",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22013220217",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220221",
@@ -66185,34 +48675,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K3"
     },
     {
-      "Danhba": "22013220237",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22013220256",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22013220264",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220293",
@@ -66225,26 +48695,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22013220306",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013220329",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
       "Danhba": "22013220331",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -66253,16 +48703,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "22013220388",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22013220412",
@@ -66315,16 +48755,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013220524",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22013220546",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -66338,21 +48768,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013220557",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013220605",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220620",
@@ -66368,11 +48788,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013220648",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220650",
@@ -66408,11 +48828,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013220700",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220716",
@@ -66455,26 +48875,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22013220799",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "22013220805",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22013220826",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -66485,44 +48885,34 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22013220838",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013220841",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220851",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 17,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 17,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220858",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013220894",
@@ -66565,37 +48955,7 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013221035",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22013221058",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22013221108",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013221171",
       "MaDMA": "TMT.2",
       "Roll1": 0,
       "Roll2": 0,
@@ -66618,11 +48978,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013221200",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 5,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 5,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013221201",
@@ -66665,34 +49025,24 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "22013221288",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013221290",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013221303",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013221340",
@@ -66718,21 +49068,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013221352",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22013221354",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013221365",
@@ -66763,16 +49103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013221463",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
     },
     {
       "Danhba": "22013221472",
@@ -66808,31 +49138,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013221684",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 11,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22013221705",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013221720",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 11,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013221756",
@@ -66855,36 +49165,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22013221851",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013222012",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013222023",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013222047",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -66893,16 +49173,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 9,
       "KyCoSL": "2025/K6"
-    },
-    {
-      "Danhba": "22013222063",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
     },
     {
       "Danhba": "22013222067",
@@ -66958,11 +49228,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013222135",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222166",
@@ -67008,11 +49278,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013222362",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222410",
@@ -67035,44 +49305,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013222557",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013222594",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013222640",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22013222646",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222659",
@@ -67083,16 +49323,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "22013222721",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 32,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22013222741",
@@ -67115,16 +49345,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K12"
     },
     {
-      "Danhba": "22013222844",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013222855",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -67135,16 +49355,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22013223073",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013223094",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -67153,16 +49363,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013223118",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22013223119",
@@ -67178,11 +49378,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013223132",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013223156",
@@ -67205,16 +49405,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "22013223211",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K12"
-    },
-    {
       "Danhba": "22013223216",
       "MaDMA": "TMT.2",
       "Roll1": 0,
@@ -67228,21 +49418,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013223233",
       "MaDMA": "TMT.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013223238",
-      "MaDMA": "TMT.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013223250",
@@ -67285,26 +49465,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "22013200008",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013200077",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013200090",
       "MaDMA": "TMT.3",
       "Roll1": 0,
@@ -67345,16 +49505,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22013200315",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013200342",
       "MaDMA": "TMT.3",
       "Roll1": 0,
@@ -67362,16 +49512,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22013200450",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 49,
       "KyCoSL": "2026/K7"
     },
     {
@@ -67383,26 +49523,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22013200660",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013200713",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22013200743",
@@ -67422,16 +49542,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013200775",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 8,
       "KyCoSL": "2026/K8"
     },
     {
@@ -67455,24 +49565,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22013208242",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013208263",
       "MaDMA": "TMT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013210323",
@@ -67493,16 +49593,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22013210344",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22013210369",
@@ -67538,31 +49628,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22013210802",
       "MaDMA": "TMT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013210876",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22013210909",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013210948",
@@ -67585,24 +49655,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22013210980",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 94,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22013211026",
       "MaDMA": "TMT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013222433",
@@ -67645,24 +49705,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22013222927",
-      "MaDMA": "TMT.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22013223041",
       "MaDMA": "TMT.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22013223092",
@@ -67705,16 +49755,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22083366872",
-      "MaDMA": "TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22083366878",
       "MaDMA": "TTH.1",
       "Roll1": 0,
@@ -67723,16 +49763,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 8,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22083366900",
-      "MaDMA": "TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22083366908",
@@ -67773,16 +49803,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22083367797",
-      "MaDMA": "TTH.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K5"
     },
     {
       "Danhba": "22103390071",
@@ -67928,21 +49948,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103398676",
       "MaDMA": "TTN.1_MR",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103398678",
       "MaDMA": "TTN.1_MR",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103400724",
@@ -68028,11 +50048,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103401468",
       "MaDMA": "TTN.1_MR",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103401491",
@@ -68042,16 +50062,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103408362",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 72,
       "KyCoSL": "2026/K8"
     },
     {
@@ -68093,16 +50103,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K8"
-    },
-    {
-      "Danhba": "22103410099",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103410161",
@@ -68188,11 +50188,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103410621",
       "MaDMA": "TTN.1_MR",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 27,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103410672",
@@ -68215,26 +50215,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22103410754",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22103410775",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103410880",
       "MaDMA": "TTN.1_MR",
       "Roll1": 0,
@@ -68252,16 +50232,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103411429",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 72,
       "KyCoSL": "2026/K8"
     },
     {
@@ -68325,34 +50295,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22103412017",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103412092",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103412205",
       "MaDMA": "TTN.1_MR",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103412317",
@@ -68363,16 +50313,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 3,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103412359",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "22103412422",
@@ -68388,11 +50328,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103412912",
       "MaDMA": "TTN.1_MR",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K1"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103413241",
@@ -68403,16 +50343,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22103413276",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 11,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103413322",
@@ -68453,16 +50383,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K9"
-    },
-    {
-      "Danhba": "22103413833",
-      "MaDMA": "TTN.1_MR",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 91,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103413847",
@@ -68528,11 +50448,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103390151",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103390155",
@@ -68543,16 +50463,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103390189",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "22103390371",
@@ -68578,11 +50488,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103390639",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103390790",
@@ -68595,16 +50505,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22103390795",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2025/K10"
-    },
-    {
       "Danhba": "22103390799",
       "MaDMA": "TTN.2",
       "Roll1": 0,
@@ -68613,16 +50513,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22103390800",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
     },
     {
       "Danhba": "22103390818",
@@ -68648,31 +50538,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103391364",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K3"
-    },
-    {
-      "Danhba": "22103391384",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103395222",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103395603",
@@ -68688,11 +50558,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103396173",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103396177",
@@ -68715,34 +50585,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22103396357",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103396453",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 16,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103396540",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103396703",
@@ -68765,54 +50615,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K8"
     },
     {
-      "Danhba": "22103397267",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103397379",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103397602",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2025/K12"
-    },
-    {
-      "Danhba": "22103397621",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103397626",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103397631",
@@ -68825,16 +50635,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22103397694",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
       "Danhba": "22103398202",
       "MaDMA": "TTN.2",
       "Roll1": 0,
@@ -68843,36 +50643,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103398210",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 40,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103398267",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103398398",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
     },
     {
       "Danhba": "22103398534",
@@ -68885,26 +50655,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22103398562",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103398602",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103398710",
       "MaDMA": "TTN.2",
       "Roll1": 0,
@@ -68915,26 +50665,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K5"
     },
     {
-      "Danhba": "22103398775",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103398857",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103399064",
       "MaDMA": "TTN.2",
       "Roll1": 0,
@@ -68943,26 +50673,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 8,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22103399072",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103399306",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103399698",
@@ -68978,21 +50688,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103399703",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22103399729",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103399849",
@@ -69065,26 +50765,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K4"
     },
     {
-      "Danhba": "22103400381",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 26,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103400405",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103400416",
       "MaDMA": "TTN.2",
       "Roll1": 0,
@@ -69098,21 +50778,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103405053",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103405257",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 31,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103410006",
@@ -69132,26 +50802,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 19,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22103410027",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103410247",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
       "KyCoSL": "2026/K7"
     },
     {
@@ -69178,21 +50828,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103410443",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22103410462",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103410707",
@@ -69265,16 +50905,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22103412166",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22103412216",
       "MaDMA": "TTN.2",
       "Roll1": 0,
@@ -69298,21 +50928,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103412449",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 8,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22103412454",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 23,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103412459",
@@ -69322,16 +50942,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103412503",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
       "KyCoSL": "2026/K8"
     },
     {
@@ -69355,14 +50965,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K4"
     },
     {
-      "Danhba": "22103412647",
+      "Danhba": "22103412577",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103412656",
@@ -69408,11 +51018,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103412720",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 3,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 3,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103412849",
@@ -69445,24 +51055,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22103413203",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103413237",
       "MaDMA": "TTN.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103413287",
@@ -69473,16 +51073,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 10,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103413413",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 7,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103413439",
@@ -69565,26 +51155,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22103413976",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22103413980",
-      "MaDMA": "TTN.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103414044",
       "MaDMA": "TTN.2",
       "Roll1": 0,
@@ -69618,21 +51188,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103395721",
       "MaDMA": "TTN.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22103395828",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103395897",
@@ -69645,24 +51205,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22103396034",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103397917",
       "MaDMA": "TTN.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103398207",
@@ -69695,24 +51245,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K8"
     },
     {
-      "Danhba": "22103400266",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 25,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103400716",
       "MaDMA": "TTN.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103400719",
@@ -69733,16 +51273,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103401257",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103401460",
@@ -69808,21 +51338,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103408205",
       "MaDMA": "TTN.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103410339",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2025/K11"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103410352",
@@ -69855,16 +51375,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K11"
     },
     {
-      "Danhba": "22103411436",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22103411618",
       "MaDMA": "TTN.3",
       "Roll1": 0,
@@ -69888,21 +51398,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103411741",
       "MaDMA": "TTN.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103411742",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103411851",
@@ -69915,16 +51415,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22103411886",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 21,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22103412267",
       "MaDMA": "TTN.3",
       "Roll1": 0,
@@ -69933,16 +51423,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103412344",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 9,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103413172",
@@ -69978,11 +51458,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103413443",
       "MaDMA": "TTN.3",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103413636",
@@ -69993,16 +51473,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K2"
-    },
-    {
-      "Danhba": "22103413869",
-      "MaDMA": "TTN.3",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103413981",
@@ -70038,31 +51508,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103390404",
       "MaDMA": "TTN.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103390406",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103390949",
       "MaDMA": "TTN.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "SLTruoc": 2,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103391025",
@@ -70103,26 +51563,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22103398324",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103400136",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103400344",
@@ -70178,11 +51618,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103405576",
       "MaDMA": "TTN.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103405583",
@@ -70193,16 +51633,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 28,
       "KyCoSL": "2026/K1"
-    },
-    {
-      "Danhba": "22103408524",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103410195",
@@ -70265,26 +51695,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K6"
     },
     {
-      "Danhba": "22103411690",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22103411703",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 4,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22103411780",
       "MaDMA": "TTN.4",
       "Roll1": 0,
@@ -70306,16 +51716,6 @@ const TAWACO_0M3_DSD = {
     },
     {
       "Danhba": "22103411812",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22103411933",
       "MaDMA": "TTN.4",
       "Roll1": 0,
       "Roll2": 0,
@@ -70358,11 +51758,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103413371",
       "MaDMA": "TTN.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 11,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 11,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103413648",
@@ -70388,21 +51788,21 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22103413759",
       "MaDMA": "TTN.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K3"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103413851",
       "MaDMA": "TTN.4",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22103413894",
@@ -70413,16 +51813,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 6,
       "KyCoSL": "2025/K3"
-    },
-    {
-      "Danhba": "22103413915",
-      "MaDMA": "TTN.4",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22103414128",
@@ -70458,11 +51848,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151890273",
       "MaDMA": "TX.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2025/K11"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151890277",
@@ -70478,11 +51868,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151899417",
       "MaDMA": "TX.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 4,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 4,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "15151899419",
@@ -70535,16 +51925,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K1"
     },
     {
-      "Danhba": "15151900433",
-      "MaDMA": "TX.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "15151900487",
       "MaDMA": "TX.1",
       "Roll1": 0,
@@ -70558,11 +51938,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "15151900842",
       "MaDMA": "TX.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043270026",
@@ -70588,21 +51968,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043277638",
       "MaDMA": "TX.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043277776",
-      "MaDMA": "TX.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043277823",
@@ -70625,16 +51995,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K7"
     },
     {
-      "Danhba": "22043277926",
-      "MaDMA": "TX.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22043277933",
       "MaDMA": "TX.1",
       "Roll1": 0,
@@ -70643,26 +52003,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K4"
-    },
-    {
-      "Danhba": "22043278280",
-      "MaDMA": "TX.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22043278511",
-      "MaDMA": "TX.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043278575",
@@ -70708,21 +52048,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043304110",
       "MaDMA": "TX.1",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043311328",
-      "MaDMA": "TX.1",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 2,
-      "KyCoSL": "2026/K4"
+      "SLTruoc": 1,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043270097",
@@ -70735,24 +52065,14 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K5"
     },
     {
-      "Danhba": "22043270111",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 32,
-      "KyCoSL": "2026/K8"
-    },
-    {
       "Danhba": "22043270116",
       "MaDMA": "TX-TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 1,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043270136",
@@ -70763,16 +52083,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 36,
       "KyCoSL": "2025/K11"
-    },
-    {
-      "Danhba": "22043270248",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 15,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043278224",
@@ -70795,36 +52105,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K1"
     },
     {
-      "Danhba": "22043278315",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 12,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043290088",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043290115",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22043290139",
       "MaDMA": "TX-TL.2",
       "Roll1": 0,
@@ -70833,16 +52113,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 1,
       "KyCoSL": "2025/K7"
-    },
-    {
-      "Danhba": "22043290156",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043290179",
@@ -70875,26 +52145,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2025/K10"
     },
     {
-      "Danhba": "22043290907",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K5"
-    },
-    {
-      "Danhba": "22043290924",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 13,
-      "KyCoSL": "2026/K6"
-    },
-    {
       "Danhba": "22043298391",
       "MaDMA": "TX-TL.2",
       "Roll1": 0,
@@ -70913,16 +52163,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 14,
       "KyCoSL": "2025/K10"
-    },
-    {
-      "Danhba": "22043300176",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 10,
-      "KyCoSL": "2026/K6"
     },
     {
       "Danhba": "22043300947",
@@ -70955,26 +52195,6 @@ const TAWACO_0M3_DSD = {
       "KyCoSL": "2026/K6"
     },
     {
-      "Danhba": "22043306481",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043306680",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
       "Danhba": "22043308417",
       "MaDMA": "TX-TL.2",
       "Roll1": 0,
@@ -70988,41 +52208,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043308814",
       "MaDMA": "TX-TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 2,
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 2,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043308857",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 6,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043308866",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 22,
-      "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22043308873",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043308960",
@@ -71053,16 +52243,6 @@ const TAWACO_0M3_DSD = {
       "RollLive": 0,
       "SLTruoc": 2,
       "KyCoSL": "2026/K6"
-    },
-    {
-      "Danhba": "22043310566",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 5,
-      "KyCoSL": "2026/K8"
     },
     {
       "Danhba": "22043311291",
@@ -71108,21 +52288,11 @@ const TAWACO_0M3_DSD = {
       "Danhba": "22043311760",
       "MaDMA": "TX-TL.2",
       "Roll1": 0,
-      "Roll2": 0,
+      "Roll2": 26,
       "Roll3": 0,
       "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K7"
-    },
-    {
-      "Danhba": "22043311784",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 1,
-      "KyCoSL": "2026/K6"
+      "SLTruoc": 26,
+      "KyCoSL": "2026/K10"
     },
     {
       "Danhba": "22043311979",
@@ -71172,16 +52342,6 @@ const TAWACO_0M3_DSD = {
       "Roll3": 0,
       "RollLive": 0,
       "SLTruoc": 8,
-      "KyCoSL": "2026/K8"
-    },
-    {
-      "Danhba": "22043314302",
-      "MaDMA": "TX-TL.2",
-      "Roll1": 0,
-      "Roll2": 0,
-      "Roll3": 0,
-      "RollLive": 0,
-      "SLTruoc": 3,
       "KyCoSL": "2026/K8"
     }
   ]
