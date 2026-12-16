@@ -1,6 +1,6 @@
-// TAWACO – Biến động KH Lớn – 12:20:44 16/12/2026
+// TAWACO – Biến động KH Lớn – 13:20:15 16/12/2026
 const TAWACO_CHURN_DATA = {
-  "lastUpdated": "12:20:44 16/12/2026",
+  "lastUpdated": "13:20:15 16/12/2026",
   "kyRange": "K11 ➔ K12/2026 (Giảm sản lượng KH Lớn)",
   "tongKH": 86,
   "tongM3Mat": 32629,
