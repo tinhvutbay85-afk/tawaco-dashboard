@@ -150,7 +150,21 @@
   .a-desc  { font-size:12px; color:var(--muted); line-height:1.7; }
 
   .footer { text-align:center; padding:28px; color:var(--muted); font-size:11px; border-top:1px solid var(--border); }
-  @media(max-width:1100px) { .kpi-grid,.kpi-grid-3,.charts-grid,.branch-grid,.action-grid { grid-template-columns:1fr; } }
+  .stat-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:16px; }
+  .stat-box { background:var(--card2); border:1px solid var(--border); border-radius:12px; padding:12px 10px; text-align:center; }
+  .stat-box .sb-lbl { font-size:11px; color:var(--muted); margin-bottom:4px; }
+  .stat-box .sb-val { font-size:19px; font-weight:800; color:#fff; }
+  .mini-tbl { width:100%; border-collapse:collapse; font-size:12.5px; margin-top:8px; }
+  .mini-tbl th { text-align:left; padding:7px 8px; color:var(--muted); font-weight:600; border-bottom:1px solid var(--border); font-size:11.5px; }
+  .mini-tbl th.num, .mini-tbl td.num { text-align:right; }
+  .mini-tbl td { padding:7px 8px; border-bottom:1px solid rgba(28,42,64,.6); color:#e2e8f0; }
+  .mini-tbl tr:last-child td { border-bottom:none; }
+  .sub-grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:12px; }
+  .sub-box { background:var(--card2); border:1px solid var(--border); border-radius:12px; padding:14px; }
+  .sub-box-title { font-size:12px; font-weight:700; color:var(--cyan); margin-bottom:8px; text-transform:uppercase; letter-spacing:.5px; }
+  .prog-bar { height:7px; background:rgba(255,255,255,.08); border-radius:999px; overflow:hidden; margin-top:8px; }
+  .prog-fill { height:100%; border-radius:999px; background:linear-gradient(90deg,var(--blue),var(--cyan)); }
+  @media(max-width:1100px) { .kpi-grid,.kpi-grid-3,.charts-grid,.branch-grid,.action-grid,.sub-grid-2 { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -161,10 +175,10 @@
     <div class="logo-icon">💧</div>
     <div>
       <div class="logo-title">TAWACO Analytics Dashboard</div>
-      <div class="logo-sub">Bảng điều khiển chỉ tiêu kinh doanh • Ky 11/2026 / Quy 4/2026</div>
+      <div class="logo-sub">Bảng điều khiển chỉ tiêu kinh doanh • Ky 12/2026 / Quy 4/2026</div>
     </div>
   </div>
-  <div class="live-badge"><div class="dot-live"></div> Cập nhật: 10:01 16/12/2026</div>
+  <div class="live-badge"><div class="dot-live"></div> Cập nhật: 10:51 – 16/12/2026</div>
 </div>
 
 <div class="main">
@@ -177,10 +191,10 @@
       <div class="kpi-glow">💧</div>
       <div class="kpi-body">
         <div class="kpi-label">Sản lượng nước – Lũy kế</div>
-        <div class="kpi-value">56.262.020</div>
+        <div class="kpi-value">63.595.714</div>
         <div class="kpi-unit">m³</div>
         <div class="kpi-plan">Kế hoạch năm: 63.500.000 m³</div>
-        <div class="kpi-badge red">📉 Chỉ đạt 88.6%</div>
+        <div class="kpi-badge green">🚀 Dat 100.2%</div>
       </div>
     </div>
 
@@ -188,10 +202,10 @@
       <div class="kpi-glow">💰</div>
       <div class="kpi-body">
         <div class="kpi-label">Doanh thu tiền nước – Lũy kế (CT2)</div>
-        <div class="kpi-value">615.5 Ty</div>
+        <div class="kpi-value">703.9 Ty</div>
         <div class="kpi-unit">VND</div>
         <div class="kpi-plan">Kế hoạch năm: 693.1 Ty VND</div>
-        <div class="kpi-badge red">📉 Chỉ đạt 88.8%</div>
+        <div class="kpi-badge green">🚀 Dat 101.6%</div>
       </div>
     </div>
 
@@ -199,21 +213,21 @@
       <div class="kpi-glow">💵</div>
       <div class="kpi-body">
         <div class="kpi-label">Thực thu tiền nước – Lũy kế</div>
-        <div class="kpi-value">96.41%</div>
-        <div class="kpi-unit">Luy ke: 593.4 Ty VND</div>
-        <div class="kpi-plan">Chỉ tiêu: >= 99% &nbsp;|&nbsp; GBBQ lũy kế: 11.106 d/m³</div>
-        <div class="kpi-badge red">⚠️ Chưa đạt – Còn cách 2.59%</div>
+        <div class="kpi-value">96.28%</div>
+        <div class="kpi-unit">Luy ke: 677.7 Ty VND</div>
+        <div class="kpi-plan">Chỉ tiêu: >= 99% &nbsp;|&nbsp; GBBQ lũy kế: 11.104 d/m³</div>
+        <div class="kpi-badge red">⚠️ Chưa đạt – Còn cách 2.72%</div>
       </div>
     </div>
 
-    <div class="kpi-card red">
-      <div class="kpi-glow">⚠️</div>
+    <div class="kpi-card green">
+      <div class="kpi-glow">✅</div>
       <div class="kpi-body">
         <div class="kpi-label">Ty Le Hoa Don 0m³ – Toàn công ty (CT1)</div>
-        <div class="kpi-value">6.61%</div>
-        <div class="kpi-unit">4.609 hoa don</div>
+        <div class="kpi-value">6.39%</div>
+        <div class="kpi-unit">13.501 hoa don</div>
         <div class="kpi-plan">Mức trần cho phép: <= 6.56%</div>
-        <div class="kpi-badge red">🔴 VUOT TRAN</div>
+        <div class="kpi-badge green">✅ Dưới trần</div>
       </div>
     </div>
 
@@ -225,23 +239,22 @@
     <div class="alert-icon">🚨</div>
     <div>
       <h3>CẢNH BÁO ĐỎ: Tỷ lệ Hóa Đơn 0m³ vượt Mức Trần</h3>
-      <p><strong>Toàn công ty:</strong> 6.61% &nbsp;(Trần: 6.56%) &nbsp;|&nbsp;
-        <strong>CN QLKH1:</strong> 7.29% &nbsp;(Trần: 6.18%) &nbsp;|&nbsp;
-        <strong>CN QLKH2:</strong> 6.08% &nbsp;(Trần: 5.36%)</p>
+      <p><strong>CN QLKH1:</strong> 6.90% &nbsp;(Trần: 6.18%) &nbsp;|&nbsp;
+        <strong>CN QLKH2:</strong> 5.95% &nbsp;(Trần: 5.36%)</p>
     </div>
   </div>
 
   <!-- KPI KY - SAN LUONG -->
-  <div class="sec-label">📅 Kết quả Ky 11/2026 - So Sanh Sản lượng kỳ</div>
+  <div class="sec-label">📅 Kết quả Ky 12/2026 - So Sanh Sản lượng kỳ</div>
   <div class="kpi-grid-3">
 
     <div class="kpi-card blue">
       <div class="kpi-glow">💧</div>
       <div class="kpi-body">
         <div class="kpi-label">Sản lượng kỳ (Tổng CT)</div>
-        <div class="kpi-value" style="font-size:28px;">2.317.802</div>
-        <div class="kpi-unit">m³ / KH: 5.371.380 m³</div>
-        <div class="kpi-badge red">📉 Chỉ đạt 43.1%</div>
+        <div class="kpi-value" style="font-size:28px;">4.477.311</div>
+        <div class="kpi-unit">m³ / KH: 5.162.582 m³</div>
+        <div class="kpi-badge red">📉 Chỉ đạt 86.7%</div>
       </div>
     </div>
 
@@ -249,9 +262,9 @@
       <div class="kpi-glow">🏢</div>
       <div class="kpi-body">
         <div class="kpi-label">Sản lượng kỳ (QLKH 1)</div>
-        <div class="kpi-value" style="font-size:28px;">925.622</div>
-        <div class="kpi-unit">m³ / KH: 2.387.948 m³</div>
-        <div class="kpi-badge red">📉 Chỉ đạt 38.8%</div>
+        <div class="kpi-value" style="font-size:28px;">1.936.666</div>
+        <div class="kpi-unit">m³ / KH: 2.295.124 m³</div>
+        <div class="kpi-badge red">📉 Chỉ đạt 84.4%</div>
       </div>
     </div>
 
@@ -259,25 +272,25 @@
       <div class="kpi-glow">🏢</div>
       <div class="kpi-body">
         <div class="kpi-label">Sản lượng kỳ (QLKH 2)</div>
-        <div class="kpi-value" style="font-size:28px;">1.392.180</div>
-        <div class="kpi-unit">m³ / KH: 2.983.432 m³</div>
-        <div class="kpi-badge red">📉 Chỉ đạt 46.7%</div>
+        <div class="kpi-value" style="font-size:28px;">2.540.645</div>
+        <div class="kpi-unit">m³ / KH: 2.867.458 m³</div>
+        <div class="kpi-badge red">📉 Chỉ đạt 88.6%</div>
       </div>
     </div>
 
   </div>
 
   <!-- KPI KY - DOANH THU & THUC THU -->
-  <div class="sec-label">💵 Kết quả Ky 11/2026 - Doanh thu & Thực thu</div>
+  <div class="sec-label">💵 Kết quả Ky 12/2026 - Doanh thu & Thực thu</div>
   <div class="kpi-grid">
 
     <div class="kpi-card green">
       <div class="kpi-glow">💰</div>
       <div class="kpi-body">
         <div class="kpi-label">Doanh thu kỳ (Tổng CT)</div>
-        <div class="kpi-value" style="font-size:28px;">616.1 Ty</div>
+        <div class="kpi-value" style="font-size:28px;">704.6 Ty</div>
         <div class="kpi-unit">VND / KH kỳ: 693.1 Ty</div>
-        <div class="kpi-badge red">📉 Chỉ đạt 88.9%</div>
+        <div class="kpi-badge green">🚀 Dat 101.7%</div>
       </div>
     </div>
 
@@ -285,9 +298,9 @@
       <div class="kpi-glow">💵</div>
       <div class="kpi-body">
         <div class="kpi-label">Thực thu kỳ (Tổng CT)</div>
-        <div class="kpi-value" style="font-size:28px;">1.1 Ty</div>
-        <div class="kpi-unit">VND &nbsp;|&nbsp; GBBQ kỳ: 11.218 d/m³</div>
-        <div class="kpi-badge red">📉 Chỉ đạt 6.8%</div>
+        <div class="kpi-value" style="font-size:28px;">25.7 Ty</div>
+        <div class="kpi-unit">VND &nbsp;|&nbsp; GBBQ kỳ: 11.095 d/m³</div>
+        <div class="kpi-badge red">📉 Chỉ đạt 53.7%</div>
       </div>
     </div>
 
@@ -311,7 +324,7 @@
 
     <div class="chart-card">
       <div class="chart-title">Co Cau Dong Gop Doanh Thu Lũy kế (Ty VND)</div>
-      <div class="chart-desc">Tỷ trọng doanh thu của 2 Chi nhánh trên tổng 615.5 Ty lũy kế</div>
+      <div class="chart-desc">Tỷ trọng doanh thu của 2 Chi nhánh trên tổng 703.9 Ty lũy kế</div>
       <div class="chart-wrap"><canvas id="chartPie"></canvas></div>
     </div>
 
@@ -331,42 +344,42 @@
       <div class="branch-head">
         <div>
           <div class="branch-name">🏆 Chi Nhanh QLKH 1</div>
-          <div class="branch-role">San luong Ky: 925.622 m³ – Dat 38.76% KH ky</div>
+          <div class="branch-role">San luong Ky: 1.936.666 m³ – Dat 84.38% KH ky</div>
         </div>
-        <div class="branch-score score-green">89.81%</div>
+        <div class="branch-score score-green">101.71%</div>
       </div>
       <div class="row">
         <div class="row-label">💧 Sản lượng lũy kế</div>
         <div class="row-right">
-          <div class="row-val">25.353.450 m³</div>
-          <div class="tag danger">⚠️ 89.8%</div>
+          <div class="row-val">28.714.116 m³</div>
+          <div class="tag ok">✅ 101.7%</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">💰 Doanh thu lũy kế (CT2)</div>
         <div class="row-right">
-          <div class="row-val">281.7 Ty VND</div>
-          <div class="tag danger">⚠️ 91.2%</div>
+          <div class="row-val">322.7 Ty VND</div>
+          <div class="tag ok">✅ 104.5%</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">💵 Thực thu lũy kế</div>
         <div class="row-right">
-          <div class="row-val">271.9 Ty</div>
-          <div class="tag warn">96.51% ⚠️</div>
+          <div class="row-val">311.4 Ty</div>
+          <div class="tag warn">96.49% ⚠️</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">🏷️ GBBQ lũy kế</div>
         <div class="row-right">
-          <div class="row-val">11.241 d/m³</div>
+          <div class="row-val">11.243 d/m³</div>
           <div class="tag ok">DAT ✅</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">🔴 Hoa don 0m³</div>
         <div class="row-right">
-          <div class="row-val">7.29% – 2.239 HD</div>
+          <div class="row-val">6.90% – 6.746 HD</div>
           <div class="tag danger">⚠️ Vượt tran 6.18%</div>
         </div>
       </div>
@@ -376,42 +389,42 @@
       <div class="branch-head">
         <div>
           <div class="branch-name">📋 Chi Nhanh QLKH 2</div>
-          <div class="branch-role">San luong Ky: 1.392.180 m³ – Dat 46.66% KH ky</div>
+          <div class="branch-role">San luong Ky: 2.540.645 m³ – Dat 88.60% KH ky</div>
         </div>
-        <div class="branch-score score-green">87.63%</div>
+        <div class="branch-score score-green">98.90%</div>
       </div>
       <div class="row">
         <div class="row-label">💧 Sản lượng lũy kế</div>
         <div class="row-right">
-          <div class="row-val">30.908.570 m³</div>
-          <div class="tag danger">⚠️ 87.6%</div>
+          <div class="row-val">34.881.598 m³</div>
+          <div class="tag danger">⚠️ 98.9%</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">💰 Doanh thu lũy kế (CT2)</div>
         <div class="row-right">
-          <div class="row-val">333.8 Ty VND</div>
-          <div class="tag danger">⚠️ 86.8%</div>
+          <div class="row-val">381.2 Ty VND</div>
+          <div class="tag danger">⚠️ 99.2%</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">💵 Thực thu lũy kế</div>
         <div class="row-right">
-          <div class="row-val">321.5 Ty</div>
-          <div class="tag warn">96.33% ⚠️</div>
+          <div class="row-val">366.3 Ty</div>
+          <div class="tag warn">96.10% ⚠️</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">🏷️ GBBQ lũy kế</div>
         <div class="row-right">
-          <div class="row-val">10.994 d/m³</div>
+          <div class="row-val">10.988 d/m³</div>
           <div class="tag ok">DAT ✅</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">🔴 Hoa don 0m³</div>
         <div class="row-right">
-          <div class="row-val">6.08% – 2.370 HD</div>
+          <div class="row-val">5.95% – 6.755 HD</div>
           <div class="tag danger">⚠️ Vượt tran 5.36%</div>
         </div>
       </div>
@@ -428,27 +441,27 @@
           <div class="branch-name">🔧 Thay DHN Co Nho</div>
           <div class="branch-role">Kế hoạch năm: 51.794 cai</div>
         </div>
-        <div class="branch-score score-yellow">91.67%</div>
+        <div class="branch-score score-yellow">92.33%</div>
       </div>
       <div class="row">
         <div class="row-label">📊 TCTB – Luy ke</div>
         <div class="row-right">
-          <div class="row-val">20.619 / 15.000</div>
-          <div class="tag ok">316.55% ✅ Vượt KH</div>
+          <div class="row-val">20.958 / 15.000</div>
+          <div class="tag ok">318.80% ✅ Vượt KH</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">📊 DVTC – Luy ke</div>
         <div class="row-right">
-          <div class="row-val">26.863 / 36.794</div>
+          <div class="row-val">26.862 / 36.794</div>
           <div class="tag danger">73.01% KH</div>
         </div>
       </div>
       <div class="row">
         <div class="row-label">📊 Toan cong ty</div>
         <div class="row-right">
-          <div class="row-val">47.482 / 51.794</div>
-          <div class="tag warn">91.67% KH</div>
+          <div class="row-val">47.820 / 51.794</div>
+          <div class="tag warn">92.33% KH</div>
         </div>
       </div>
     </div>
@@ -478,32 +491,255 @@
     </div>
   </div>
 
+  <!-- THANH TOAN QR -->
+  <div class="sec-label">💳 Thanh Toán QR – Ngày 16/12/2026 (10:50:24)</div>
+  <div class="kpi-grid-3">
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">💳 Toàn Công Ty</div>
+          <div class="branch-role">Tỷ lệ thanh toán lũy kế QR</div>
+        </div>
+        <div class="branch-score score-green">17.21%</div>
+      </div>
+      <div class="row"><div class="row-label">Tổng đơn / Số HĐ</div><div class="row-right"><div class="row-val">6.744 đơn &nbsp;|&nbsp; 7.613 HĐ</div></div></div>
+      <div class="row"><div class="row-label">Tổng tiền</div><div class="row-right"><div class="row-val">2.407.409.265 VNĐ</div></div></div>
+      <div class="row"><div class="row-label">Đã TT (Đơn / HĐ)</div><div class="row-right"><div class="row-val">193 đơn &nbsp;|&nbsp; 226 HĐ</div></div></div>
+      <div class="row"><div class="row-label">Tổng tiền đã TT</div><div class="row-right"><div class="row-val" style="color:var(--green);">51.446.275 VNĐ</div></div></div>
+    </div>
+
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">🏢 QLKH 1</div>
+          <div class="branch-role">Tỷ lệ thanh toán lũy kế QR</div>
+        </div>
+        <div class="branch-score score-green">18.05%</div>
+      </div>
+      <div class="row"><div class="row-label">Tổng đơn / Số HĐ</div><div class="row-right"><div class="row-val">3.135 đơn &nbsp;|&nbsp; 3.618 HĐ</div></div></div>
+      <div class="row"><div class="row-label">Tổng tiền</div><div class="row-right"><div class="row-val">1.234.121.414 VNĐ</div></div></div>
+      <div class="row"><div class="row-label">Đã TT (Đơn / HĐ)</div><div class="row-right"><div class="row-val">99 đơn &nbsp;|&nbsp; 118 HĐ</div></div></div>
+      <div class="row"><div class="row-label">Tổng tiền đã TT</div><div class="row-right"><div class="row-val" style="color:var(--green);">24.771.847 VNĐ</div></div></div>
+    </div>
+
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">🏢 QLKH 2</div>
+          <div class="branch-role">Tỷ lệ thanh toán lũy kế QR</div>
+        </div>
+        <div class="branch-score score-green">16.55%</div>
+      </div>
+      <div class="row"><div class="row-label">Tổng đơn / Số HĐ</div><div class="row-right"><div class="row-val">3.609 đơn &nbsp;|&nbsp; 3.995 HĐ</div></div></div>
+      <div class="row"><div class="row-label">Tổng tiền</div><div class="row-right"><div class="row-val">1.173.287.851 VNĐ</div></div></div>
+      <div class="row"><div class="row-label">Đã TT (Đơn / HĐ)</div><div class="row-right"><div class="row-val">94 đơn &nbsp;|&nbsp; 108 HĐ</div></div></div>
+      <div class="row"><div class="row-label">Tổng tiền đã TT</div><div class="row-right"><div class="row-val" style="color:var(--green);">26.674.428 VNĐ</div></div></div>
+    </div>
+  </div>
+
+  <!-- TIEN DO QUY 4 & THUC THU THANG THEO CHI NHANH -->
+  <div class="sec-label">📅 Tiến Độ Quy 4/2026 – Sản Lượng, Doanh Thu & Thực Thu Tháng 12 Theo Chi Nhánh</div>
+  <div class="branch-grid">
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">💧 Sản Lượng & Doanh Thu Quy 4/2026</div>
+          <div class="branch-role">Theo dõi lũy kế Quý 4 toàn Công ty & 2 Chi nhánh</div>
+        </div>
+        <div class="branch-score score-yellow">95.54%</div>
+      </div>
+      <div class="row">
+        <div class="row-label">SL Quy 4/2026 – Toàn Công ty</div>
+        <div class="row-right"><div class="row-val">15.040.242 / 15.741.780 m³</div><div class="tag danger">⚠️ 95.5%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">SL Quy 4/2026 – QLKH 1</div>
+        <div class="row-right"><div class="row-val">6.743.720 / 6.998.275 m³</div><div class="tag danger">⚠️ 96.4%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">SL Quy 4/2026 – QLKH 2</div>
+        <div class="row-right"><div class="row-val">8.296.522 / 8.743.505 m³</div><div class="tag danger">⚠️ 94.9%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">DT Quy 4/2026 – QLKH 1</div>
+        <div class="row-right"><div class="row-val">323.1 / 310.1 Tỷ</div><div class="tag ok">✅ 104.2%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">DT Quy 4/2026 – QLKH 2</div>
+        <div class="row-right"><div class="row-val">381.5 / 383.0 Tỷ</div><div class="tag danger">⚠️ 99.6%</div></div>
+      </div>
+    </div>
+
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">💵 Thực Thu Tháng 12 & GBBQ Kỳ</div>
+          <div class="branch-role">Chi tiết thực thu tháng 12 theo từng Chi nhánh</div>
+        </div>
+        <div class="branch-score score-yellow">53.71%</div>
+      </div>
+      <div class="row">
+        <div class="row-label">Thực thu T12 – Toàn Công ty</div>
+        <div class="row-right"><div class="row-val">25.7 Tỷ</div><div class="tag warn">53.71%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">Thực thu T12 – QLKH 1</div>
+        <div class="row-right"><div class="row-val">12.4 Tỷ</div><div class="tag warn">56.76%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">GBBQ kỳ – QLKH 1</div>
+        <div class="row-right"><div class="row-val">11.294 đ/m³</div><div class="tag ok">Kỳ 12</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">Thực thu T12 – QLKH 2</div>
+        <div class="row-right"><div class="row-val">13.3 Tỷ</div><div class="tag warn">51.15%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">GBBQ kỳ – QLKH 2</div>
+        <div class="row-right"><div class="row-val">10.934 đ/m³</div><div class="tag ok">Kỳ 12</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CAI APP SAWACO CSKH & THAY DHN CO LON / QUY 4 -->
+  <div class="sec-label">📱 Cài App Sawaco CSKH & Thay ĐHN Cỡ Lớn / Quy 4/2026</div>
+  <div class="branch-grid">
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">📱 Cài App Sawaco CSKH</div>
+          <div class="branch-role">Kế hoạch: 148.622 danh bạ • 16/12/2026 (10:51:10)</div>
+        </div>
+        <div class="branch-score score-yellow">51.54%</div>
+      </div>
+      <div class="row">
+        <div class="row-label">👥 Tổng KH lũy kế</div>
+        <div class="row-right"><div class="row-val">76.594 / 148.622</div><div class="tag warn">Đạt 51.54%</div></div>
+      </div>
+      <div class="prog-bar"><div class="prog-fill" style="width:51.54%;"></div></div>
+      <div class="row" style="margin-top:8px;">
+        <div class="row-label">✅ Tổng KH hiệu lực</div>
+        <div class="row-right"><div class="row-val">76.479 / 148.622</div><div class="tag warn">Đạt 51.46%</div></div>
+      </div>
+      <div class="prog-bar"><div class="prog-fill" style="width:51.46%; background:linear-gradient(90deg,var(--green),var(--cyan));"></div></div>
+    </div>
+
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">🔧 Thay ĐHN Cỡ Lớn (&gt;50) & Quy 4/2026</div>
+          <div class="branch-role">Chi tiết thay ĐHN cỡ lớn & tiến độ Quy 4/2026</div>
+        </div>
+        <div class="branch-score score-green">100%</div>
+      </div>
+      <div class="row">
+        <div class="row-label">Cỡ lớn (&gt;50) Lũy kế (Tổng / TCTB / ĐVTC)</div>
+        <div class="row-right"><div class="row-val">2/2 &nbsp;|&nbsp; 2/1 &nbsp;|&nbsp; 0/1</div><div class="tag ok">100%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">Cỡ lớn Quy 4/2026 (Tổng / TCTB / ĐVTC)</div>
+        <div class="row-right"><div class="row-val">3/2 &nbsp;|&nbsp; 3/1 &nbsp;|&nbsp; 0/1</div><div class="tag ok">150%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">Cỡ nhỏ Quy 4/2026 – Toàn Công ty</div>
+        <div class="row-right"><div class="row-val">5.056 / 7.361</div><div class="tag warn">68.69%</div></div>
+      </div>
+      <div class="row">
+        <div class="row-label">Cỡ nhỏ Quy 4/2026 – TCTB / ĐVTC</div>
+        <div class="row-right"><div class="row-val">5.034/1.806 &nbsp;|&nbsp; 22/4.922</div><div class="tag ok">278.74% | 0.45%</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KIEM TRA, CAT TAM & CHUYEN GIA BIEU (TU 01/01/2024) -->
+  <div class="sec-label">📋 Kiểm Tra, Cắt Tạm & Chuyển Giá Biểu (Từ ngày 01/01/2024)</div>
+  <div class="kpi-grid-3">
+
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">🔍 Thống Kê Loại Kiểm Tra</div>
+          <div class="branch-role">Từ ngày 01/01/2024 (Đang rà soát dữ liệu)</div>
+        </div>
+        <div class="branch-score score-green">71.3%</div>
+      </div>
+      <div class="stat-strip">
+        <div class="stat-box"><div class="sb-lbl">Tổng kiểm tra</div><div class="sb-val">52.150</div></div>
+        <div class="stat-box"><div class="sb-lbl">Đã xử lý</div><div class="sb-val" style="color:var(--green);">37.189</div></div>
+        <div class="stat-box"><div class="sb-lbl">Chưa xử lý</div><div class="sb-val" style="color:var(--yellow);">14.961</div></div>
+      </div>
+      <table class="mini-tbl">
+        <thead><tr><th>Loại kiểm tra</th><th class="num">Tổng</th><th class="num">Đã XL</th><th class="num">Chưa XL</th></tr></thead>
+        <tbody>
+          <tr><td>Đứt chì</td><td class="num"><b>1.124</b></td><td class="num" style="color:var(--green);">894</td><td class="num" style="color:var(--yellow);">230</td></tr><tr><td>Mất ĐHN</td><td class="num"><b>662</b></td><td class="num" style="color:var(--green);">151</td><td class="num" style="color:var(--yellow);">511</td></tr><tr><td>Gian lận</td><td class="num"><b>11</b></td><td class="num" style="color:var(--green);">10</td><td class="num" style="color:var(--yellow);">1</td></tr><tr><td>ĐHN không hồ sơ</td><td class="num"><b>997</b></td><td class="num" style="color:var(--green);">949</td><td class="num" style="color:var(--yellow);">48</td></tr><tr><td>Đứt 2 chì</td><td class="num"><b>2.618</b></td><td class="num" style="color:var(--green);">1.411</td><td class="num" style="color:var(--yellow);">1.207</td></tr><tr><td>Đứt chì mặt số</td><td class="num"><b>6.942</b></td><td class="num" style="color:var(--green);">2.664</td><td class="num" style="color:var(--yellow);">4.278</td></tr><tr><td>Đứt chì khóa góc</td><td class="num"><b>14.131</b></td><td class="num" style="color:var(--green);">8.408</td><td class="num" style="color:var(--yellow);">5.723</td></tr><tr><td>Khác</td><td class="num"><b>25.665</b></td><td class="num" style="color:var(--green);">22.702</td><td class="num" style="color:var(--yellow);">2.963</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">✂️ Cắt Tạm Từ 01/01/2024</div>
+          <div class="branch-role">Tổng hợp lệnh cắt tạm & tình trạng thực hiện</div>
+        </div>
+        <div class="branch-score score-yellow">10.560</div>
+      </div>
+      <div class="stat-strip">
+        <div class="stat-box"><div class="sb-lbl">Cần lên lệnh</div><div class="sb-val">4</div></div>
+        <div class="stat-box"><div class="sb-lbl">Đã cắt</div><div class="sb-val" style="color:var(--green);">1.819</div></div>
+        <div class="stat-box"><div class="sb-lbl">Trở ngại</div><div class="sb-val" style="color:var(--red);">8.421</div></div>
+      </div>
+      <div class="stat-strip" style="grid-template-columns:1fr 1fr;">
+        <div class="stat-box"><div class="sb-lbl">Tổng cắt hủy</div><div class="sb-val" style="color:var(--yellow);">1.530</div></div>
+        <div class="stat-box"><div class="sb-lbl">Tổng ngưng lệnh</div><div class="sb-val">154</div></div>
+      </div>
+      <div class="sub-grid-2">
+        <div class="sub-box">
+          <div class="sub-box-title">Không SD nhiều kỳ</div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Cần lên lệnh</div><div class="row-val">2</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Tổng lệnh</div><div class="row-val">4.000</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Đã cắt</div><div class="row-val" style="color:var(--green);">1.211</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Trở ngại</div><div class="row-val" style="color:var(--red);">2.665</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Cắt hủy</div><div class="row-val" style="color:var(--yellow);">935</div></div>
+        </div>
+        <div class="sub-box">
+          <div class="sub-box-title">Vi phạm SD nước</div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Cần lên lệnh</div><div class="row-val">2</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Tổng lệnh</div><div class="row-val">6.560</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Đã cắt</div><div class="row-val" style="color:var(--green);">608</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Trở ngại</div><div class="row-val" style="color:var(--red);">5.756</div></div>
+          <div class="row" style="padding:6px 0;"><div class="row-label">Cắt hủy</div><div class="row-val" style="color:var(--yellow);">595</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="branch-card">
+      <div class="branch-head">
+        <div>
+          <div class="branch-name">💧 Chuyển Giá Biểu (01/01/2024)</div>
+          <div class="branch-role">Tổng đơn yêu cầu sai GB: 21.096 • Chi tiết Kỳ 11</div>
+        </div>
+        <div class="branch-score score-green">88.8%</div>
+      </div>
+      <div class="stat-strip">
+        <div class="stat-box"><div class="sb-lbl">Đã xử lý</div><div class="sb-val" style="color:var(--green);">18.739</div></div>
+        <div class="stat-box"><div class="sb-lbl">Đang xử lý</div><div class="sb-val" style="color:var(--cyan);">722</div></div>
+        <div class="stat-box"><div class="sb-lbl">Đơn tồn</div><div class="sb-val" style="color:var(--yellow);">1.635</div></div>
+      </div>
+      <table class="mini-tbl">
+        <thead><tr><th>Ngưỡng DB (Kỳ 11)</th><th class="num">Đã XL</th><th class="num">Đang XL</th><th class="num">Tồn</th></tr></thead>
+        <tbody>
+          <tr><td>DB < 50 m³</td><td class="num" style="color:var(--green);"><b>15.090</b></td><td class="num" style="color:var(--cyan);">461</td><td class="num" style="color:var(--yellow);">1.011</td></tr><tr><td>DB 50-100 m³</td><td class="num" style="color:var(--green);"><b>2.379</b></td><td class="num" style="color:var(--cyan);">151</td><td class="num" style="color:var(--yellow);">376</td></tr><tr><td>DB 100-300 m³</td><td class="num" style="color:var(--green);"><b>1.134</b></td><td class="num" style="color:var(--cyan);">97</td><td class="num" style="color:var(--yellow);">213</td></tr><tr><td>DB 300-500 m³</td><td class="num" style="color:var(--green);"><b>99</b></td><td class="num" style="color:var(--cyan);">10</td><td class="num" style="color:var(--yellow);">26</td></tr><tr><td>DB > 500 m³</td><td class="num" style="color:var(--green);"><b>37</b></td><td class="num" style="color:var(--cyan);">3</td><td class="num" style="color:var(--yellow);">9</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
 
   <!-- ANALYSIS SECTION -->
   <div class="sec-label">🔍 Phan Tich Chi Tieu Khong Dat</div>
   <div style="margin-bottom:36px;">
-<div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
-  <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">⚠️ San Luong Chua Dat Ke Hoach – Toan Cong ty</div>
-  <ul style="margin:8px 0 12px 18px;font-size:13px;color:#cbd5e1;line-height:1.9;">
-    <li>Su co duong ong hoac giam ap dot ngot tai cac khu vuc co nhu cau cao</li>
-    <li>Mua lon trong thang lam giam nhu cau su dung nuoc</li>
-    <li>Dong ho tong bo phan bi sai so hoac hong chua sua kip</li>
-    <li>Cong tac ban giao moi (khach hang phat sinh) cham hon ke hoach</li>
-  </ul>
-  <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ Kiem tra danh sach KH tieu thu hang dau xem co sut giam bat thuong. Ra soat su co duong ong trong ky.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">56.262.020 m³</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">63.500.000 m³</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">88.6%</b></div>
-</div>
-<div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
-  <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">⚠️ Doanh Thu Chua Dat Ke Hoach – Toan Cong ty</div>
-  <ul style="margin:8px 0 12px 18px;font-size:13px;color:#cbd5e1;line-height:1.9;">
-    <li>San luong nuoc thuc thu thap hon ke hoach</li>
-    <li>Gia ban binh quan (GBBQ) bi keo xuong do co cau khach hang</li>
-    <li>Hoa don phat hanh tre hoac bi sai, phai dieu chinh lam am doanh thu</li>
-    <li>Mat nuoc thuong pham tang (ro ri, chenh lech lan nhau)</li>
-  </ul>
-  <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ Doi chieu doanh thu theo tung thang trong Quy. Kiem tra bang ke dieu chinh hoa don va co cau bieu gia.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">615.5 Ty VND</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">693.1 Ty VND</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">88.8%</b></div>
-</div>
 <div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
   <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">🔴 Ty Le Thu Tien Chua Dat – Toan Cong ty</div>
   <ul style="margin:8px 0 12px 18px;font-size:13px;color:#cbd5e1;line-height:1.9;">
@@ -513,18 +749,7 @@
     <li>Doi thu tien chua bao phu du dia ban phat sinh moi</li>
   </ul>
   <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ Ra ngay lenh ra soat danh sach KH no qua 30 ngay. Thuc hien ngat nuoc theo dung quy trinh.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">96.4%</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">99%</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">96.4%</b></div>
-</div>
-<div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
-  <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">🔴 Ty Le Hoa Don 0m³ Vượt Muc Tran – Toan Cong ty</div>
-  <ul style="margin:8px 0 12px 18px;font-size:13px;color:#cbd5e1;line-height:1.9;">
-    <li>Dong ho hong hoac ket kim khong doc duoc so thuc</li>
-    <li>Nhan vien doc so ghi sai hoac uoc luong bua</li>
-    <li>Dong ho dat o vi tri kho tiep can, nhan vien bo qua khong doc</li>
-    <li>KH bo trong (nha vang nguoi, co so dong cua) chua duoc cat hop dong</li>
-  </ul>
-  <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ In danh sach KH 0m³ lien tiep >= 2 thang. Phan cong doi thuc dia xac minh trong tuan nay.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">6.61%</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">6.56%</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">6.61%</b></div>
+  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">96.3%</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">99%</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">96.3%</b></div>
 </div>
 <div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
   <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">🔴 Ty Le Hoa Don 0m³ Vượt Muc Tran – CN QLKH1</div>
@@ -535,7 +760,7 @@
     <li>KH bo trong (nha vang nguoi, co so dong cua) chua duoc cat hop dong</li>
   </ul>
   <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ In danh sach KH 0m³ lien tiep >= 2 thang. Phan cong doi thuc dia xac minh trong tuan nay.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">7.29%</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">6.18%</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">7.29%</b></div>
+  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">6.90%</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">6.18%</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">6.90%</b></div>
 </div>
 <div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
   <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">🔴 Ty Le Hoa Don 0m³ Vượt Muc Tran – CN QLKH2</div>
@@ -546,18 +771,7 @@
     <li>KH bo trong (nha vang nguoi, co so dong cua) chua duoc cat hop dong</li>
   </ul>
   <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ In danh sach KH 0m³ lien tiep >= 2 thang. Phan cong doi thuc dia xac minh trong tuan nay.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">6.08%</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">5.36%</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">6.08%</b></div>
-</div>
-<div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
-  <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">⚠️ San Luong Chua Dat Ke Hoach – CN QLKH1</div>
-  <ul style="margin:8px 0 12px 18px;font-size:13px;color:#cbd5e1;line-height:1.9;">
-    <li>Su co duong ong hoac giam ap dot ngot tai cac khu vuc co nhu cau cao</li>
-    <li>Mua lon trong thang lam giam nhu cau su dung nuoc</li>
-    <li>Dong ho tong bo phan bi sai so hoac hong chua sua kip</li>
-    <li>Cong tac ban giao moi (khach hang phat sinh) cham hon ke hoach</li>
-  </ul>
-  <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ Kiem tra danh sach KH tieu thu hang dau xem co sut giam bat thuong. Ra soat su co duong ong trong ky.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">25.353.450 m³</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">28.230.000 m³</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">89.8%</b></div>
+  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">5.95%</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">5.36%</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">5.95%</b></div>
 </div>
 <div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.3);border-radius:16px;padding:20px 24px;margin-top:14px;">
   <div style="font-size:14px;font-weight:800;color:#f59e0b;margin-bottom:12px;">⚠️ San Luong Chua Dat Ke Hoach – CN QLKH2</div>
@@ -568,7 +782,7 @@
     <li>Cong tac ban giao moi (khach hang phat sinh) cham hon ke hoach</li>
   </ul>
   <div style="font-size:13px;color:#fbbf24;font-weight:700;border-top:1px solid rgba(245,158,11,.2);padding-top:10px;">→ Kiem tra danh sach KH tieu thu hang dau xem co sut giam bat thuong. Ra soat su co duong ong trong ky.</div>
-  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">30.908.570 m³</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">35.270.000 m³</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">87.6%</b></div>
+  <div style="font-size:11px;color:#64748b;margin-top:8px;">Thực tế: <b style="color:#fff">34.881.598 m³</b> &nbsp;/&nbsp; Kế hoạch: <b style="color:#fff">35.270.000 m³</b> &nbsp;|&nbsp; Đạt: <b style="color:#ef4444">98.9%</b></div>
 </div></div>
 
   <!-- ACTIONS -->
@@ -604,7 +818,7 @@
   </div>
 
   <div class="footer">
-    🔒 Dữ liệu nội bộ TAWACO – Nguồn: Dashboard SXKD capnuoctrungan.vn &nbsp;|&nbsp; Ky 11/2026 / Quy 4/2026 &nbsp;|&nbsp; Cập nhật: 10:01 16/12/2026
+    🔒 Dữ liệu nội bộ TAWACO – Nguồn: Dashboard SXKD capnuoctrungan.vn &nbsp;|&nbsp; Ky 12/2026 / Quy 4/2026 &nbsp;|&nbsp; Cập nhật: 10:51 – 16/12/2026
   </div>
 
 </div><!-- /main -->
@@ -622,7 +836,7 @@ new Chart(document.getElementById('chartPerf'), {
   data:{
     labels:['Toan Cty\nSan luong','Toan Cty\nDoanh thu','QLKH1\nSan luong','QLKH1\nDoanh thu','QLKH2\nSan luong','QLKH2\nDoanh thu'],
     datasets:[
-      { label:'% Dat KH', data:[88.60,88.80,89.81,91.23,87.63,86.85],
+      { label:'% Dat KH', data:[100.15,101.56,101.71,104.51,98.90,99.20],
         backgroundColor:['rgba(59,130,246,.8)','rgba(6,182,212,.8)','rgba(16,185,129,.8)','rgba(16,185,129,.8)','rgba(99,102,241,.8)','rgba(99,102,241,.8)'],
         borderRadius:8, barThickness:30 },
       { label:'Nguong KH (100%)', data:[100,100,100,100,100,100], type:'line',
@@ -646,7 +860,7 @@ new Chart(document.getElementById('chartZero'), {
   data:{
     labels:['Toàn công ty','Chi Nhanh QLKH1','Chi Nhanh QLKH2'],
     datasets:[
-      { label:'Ty le HD 0m³ (%)', data:[6.61,7.29,6.08],
+      { label:'Ty le HD 0m³ (%)', data:[6.39,6.90,5.95],
         backgroundColor:['rgba(16,185,129,.75)','rgba(239,68,68,.75)','rgba(239,68,68,.75)'], borderRadius:10, barThickness:60 },
       { label:'Muc Tran Cho Phep', data:[6.56,6.18,5.36], type:'line',
         borderColor:'rgba(245,158,11,1)', borderWidth:2.5, borderDash:[6,4],
@@ -668,9 +882,9 @@ new Chart(document.getElementById('chartZero'), {
 new Chart(document.getElementById('chartPie'), {
   type:'doughnut',
   data:{
-    labels:['QLKH1 (281.7 Ty)','QLKH2 (333.8 Ty)'],
+    labels:['QLKH1 (322.7 Ty)','QLKH2 (381.2 Ty)'],
     datasets:[{
-      data:[281.72,333.76],
+      data:[322.72,381.21],
       backgroundColor:['rgba(16,185,129,.8)','rgba(59,130,246,.8)'],
       borderColor:['rgba(16,185,129,1)','rgba(59,130,246,1)'],
       borderWidth:2, hoverOffset:8
@@ -689,7 +903,7 @@ new Chart(document.getElementById('chartDHN'), {
   data:{
     labels:['Thay DHN nho\n(Toan cty)','Thay DHN\n(TCTB)','Thay DHN\n(DVTC)','Gan moi\nvi tri'],
     datasets:[
-      { label:'% Dat KH nam', data:[91.67,316.55,73.01,147.17],
+      { label:'% Dat KH nam', data:[92.33,318.80,73.01,147.17],
         backgroundColor:['rgba(245,158,11,.8)','rgba(16,185,129,.8)','rgba(239,68,68,.8)','rgba(59,130,246,.8)'],
         borderRadius:10, barThickness:50 },
       { label:'Nguong KH (100%)', data:[100,100,100,100], type:'line',
