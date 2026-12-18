@@ -1,9 +1,9 @@
-// TAWACO – Biến động KH Lớn – 16:20:15 16/12/2026
+// TAWACO – Biến động KH Lớn – 15:20:15 18/12/2026
 const TAWACO_CHURN_DATA = {
-  "lastUpdated": "16:20:15 16/12/2026",
+  "lastUpdated": "15:20:15 18/12/2026",
   "kyRange": "K11 ➔ K12/2026 (Giảm sản lượng KH Lớn)",
-  "tongKH": 86,
-  "tongM3Mat": 32629,
+  "tongKH": 87,
+  "tongM3Mat": 33627,
   "danhSach": [
     {
       "Danhba": "15103428218",
@@ -46,6 +46,20 @@ const TAWACO_CHURN_DATA = {
       "M3_Giam": 1728,
       "TyLe_Giam": 11.35,
       "Level": "YELLOW"
+    },
+    {
+      "Danhba": "15173438568",
+      "TenKH": "TRƯỜNG SĨ QUAN KỸ THUẬT QUÂN SỰ",
+      "DiaChi": "N/A",
+      "MaDMA": "17.7.1A",
+      "MaPhuong": "26884",
+      "MaGia": "38",
+      "SL_K1": 0,
+      "SL_K2": 3011,
+      "SL_K3": 1332,
+      "M3_Giam": 1679,
+      "TyLe_Giam": 55.76,
+      "Level": "RED"
     },
     {
       "Danhba": "15102748310",
@@ -101,20 +115,6 @@ const TAWACO_CHURN_DATA = {
       "SL_K3": 4850,
       "M3_Giam": 886,
       "TyLe_Giam": 15.45,
-      "Level": "YELLOW"
-    },
-    {
-      "Danhba": "22013222169",
-      "TenKH": "CONG TY CP DAU TU VA XAY DUNG CONG TRINH 557",
-      "DiaChi": "N/A",
-      "MaDMA": "TMT.1",
-      "MaPhuong": "26785",
-      "MaGia": "51",
-      "SL_K1": 0,
-      "SL_K2": 5497,
-      "SL_K3": 4680,
-      "M3_Giam": 817,
-      "TyLe_Giam": 14.86,
       "Level": "YELLOW"
     },
     {
@@ -899,6 +899,20 @@ const TAWACO_CHURN_DATA = {
       "SL_K3": 747,
       "M3_Giam": 137,
       "TyLe_Giam": 15.5,
+      "Level": "YELLOW"
+    },
+    {
+      "Danhba": "22023230010",
+      "TenKH": "TRUONG DH LAO DONG XA HOI (CS)",
+      "DiaChi": "N/A",
+      "MaDMA": "N/A",
+      "MaPhuong": "26785",
+      "MaGia": "31",
+      "SL_K1": 0,
+      "SL_K2": 1073,
+      "SL_K3": 937,
+      "M3_Giam": 136,
+      "TyLe_Giam": 12.67,
       "Level": "YELLOW"
     },
     {
