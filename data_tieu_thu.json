@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "17:00:35 16/12/2026",
+  "lastUpdated": "15:00:36 18/12/2026",
   "nguonDuLieu": "SANLUONGDONGHOKHACHHANG – Kỳ 12 / Năm 2026",
   "nam": 2026,
   "ky": "12",
-  "tongSoKH": 219986,
-  "leakCount": 479,
-  "stuckCount": 771,
+  "tongSoKH": 223784,
+  "leakCount": 490,
+  "stuckCount": 777,
   "leakTop": [
     {
       "Danhba": "22063317270",
@@ -55,6 +55,20 @@
       "KyHienTai": 401,
       "KhoiLuongTang": 361,
       "PhanTramTang": 902.5
+    },
+    {
+      "Danhba": "15072443043",
+      "KyTruoc": 37,
+      "KyHienTai": 389,
+      "KhoiLuongTang": 352,
+      "PhanTramTang": 951.4
+    },
+    {
+      "Danhba": "22093381643",
+      "KyTruoc": 26,
+      "KyHienTai": 349,
+      "KhoiLuongTang": 323,
+      "PhanTramTang": 1242.3
     },
     {
       "Danhba": "22053298178",
@@ -393,18 +407,18 @@
       "PhanTramTang": 2875
     },
     {
-      "Danhba": "22053321831",
-      "KyTruoc": 20,
-      "KyHienTai": 131,
-      "KhoiLuongTang": 111,
-      "PhanTramTang": 555
-    },
-    {
       "Danhba": "22053397323",
       "KyTruoc": 33,
       "KyHienTai": 144,
       "KhoiLuongTang": 111,
       "PhanTramTang": 336.4
+    },
+    {
+      "Danhba": "22053321831",
+      "KyTruoc": 20,
+      "KyHienTai": 131,
+      "KhoiLuongTang": 111,
+      "PhanTramTang": 555
     },
     {
       "Danhba": "15082507772",
@@ -596,6 +610,13 @@
       "PhanTramTang": 584.6
     },
     {
+      "Danhba": "15072442921",
+      "KyTruoc": 7,
+      "KyHienTai": 83,
+      "KhoiLuongTang": 76,
+      "PhanTramTang": 1085.7
+    },
+    {
       "Danhba": "15072440111",
       "KyTruoc": 25,
       "KyHienTai": 101,
@@ -687,18 +708,18 @@
       "PhanTramTang": 345
     },
     {
-      "Danhba": "22013221594",
-      "KyTruoc": 21,
-      "KyHienTai": 89,
-      "KhoiLuongTang": 68,
-      "PhanTramTang": 323.8
-    },
-    {
       "Danhba": "22033271283",
       "KyTruoc": 3,
       "KyHienTai": 71,
       "KhoiLuongTang": 68,
       "PhanTramTang": 2266.7
+    },
+    {
+      "Danhba": "22013221594",
+      "KyTruoc": 21,
+      "KyHienTai": 89,
+      "KhoiLuongTang": 68,
+      "PhanTramTang": 323.8
     },
     {
       "Danhba": "22083370138",
@@ -841,13 +862,6 @@
       "PhanTramTang": 536.4
     },
     {
-      "Danhba": "22083358854",
-      "KyTruoc": 3,
-      "KyHienTai": 60,
-      "KhoiLuongTang": 57,
-      "PhanTramTang": 1900
-    },
-    {
       "Danhba": "22063326062",
       "KyTruoc": 11,
       "KyHienTai": 68,
@@ -855,11 +869,11 @@
       "PhanTramTang": 518.2
     },
     {
-      "Danhba": "22103414120",
-      "KyTruoc": 18,
-      "KyHienTai": 74,
-      "KhoiLuongTang": 56,
-      "PhanTramTang": 311.1
+      "Danhba": "22083358854",
+      "KyTruoc": 3,
+      "KyHienTai": 60,
+      "KhoiLuongTang": 57,
+      "PhanTramTang": 1900
     },
     {
       "Danhba": "22103408458",
@@ -867,6 +881,13 @@
       "KyHienTai": 63,
       "KhoiLuongTang": 56,
       "PhanTramTang": 800
+    },
+    {
+      "Danhba": "22103414120",
+      "KyTruoc": 18,
+      "KyHienTai": 74,
+      "KhoiLuongTang": 56,
+      "PhanTramTang": 311.1
     },
     {
       "Danhba": "15161910179",
@@ -1072,13 +1093,6 @@
       "PhanTramTang": 642.9
     },
     {
-      "Danhba": "22063321189",
-      "KyTruoc": 10,
-      "KyHienTai": 55,
-      "KhoiLuongTang": 45,
-      "PhanTramTang": 450
-    },
-    {
       "Danhba": "22083366175",
       "KyTruoc": 9,
       "KyHienTai": 54,
@@ -1086,11 +1100,11 @@
       "PhanTramTang": 500
     },
     {
-      "Danhba": "22083361740",
-      "KyTruoc": 9,
-      "KyHienTai": 53,
-      "KhoiLuongTang": 44,
-      "PhanTramTang": 488.9
+      "Danhba": "22063321189",
+      "KyTruoc": 10,
+      "KyHienTai": 55,
+      "KhoiLuongTang": 45,
+      "PhanTramTang": 450
     },
     {
       "Danhba": "22063327309",
@@ -1098,6 +1112,13 @@
       "KyHienTai": 56,
       "KhoiLuongTang": 44,
       "PhanTramTang": 366.7
+    },
+    {
+      "Danhba": "22083361740",
+      "KyTruoc": 9,
+      "KyHienTai": 53,
+      "KhoiLuongTang": 44,
+      "PhanTramTang": 488.9
     },
     {
       "Danhba": "22083368462",
@@ -1275,13 +1296,6 @@
       "PhanTramTang": 390
     },
     {
-      "Danhba": "22043298224",
-      "KyTruoc": 1,
-      "KyHienTai": 40,
-      "KhoiLuongTang": 39,
-      "PhanTramTang": 3900
-    },
-    {
       "Danhba": "15141948641",
       "KyTruoc": 3,
       "KyHienTai": 42,
@@ -1294,6 +1308,13 @@
       "KyHienTai": 42,
       "KhoiLuongTang": 39,
       "PhanTramTang": 1300
+    },
+    {
+      "Danhba": "22043298224",
+      "KyTruoc": 1,
+      "KyHienTai": 40,
+      "KhoiLuongTang": 39,
+      "PhanTramTang": 3900
     },
     {
       "Danhba": "22113415724",
@@ -1338,18 +1359,18 @@
       "PhanTramTang": 308.3
     },
     {
-      "Danhba": "22053325337",
-      "KyTruoc": 3,
-      "KyHienTai": 39,
-      "KhoiLuongTang": 36,
-      "PhanTramTang": 1200
-    },
-    {
       "Danhba": "22043314660",
       "KyTruoc": 6,
       "KyHienTai": 42,
       "KhoiLuongTang": 36,
       "PhanTramTang": 600
+    },
+    {
+      "Danhba": "22053325337",
+      "KyTruoc": 3,
+      "KyHienTai": 39,
+      "KhoiLuongTang": 36,
+      "PhanTramTang": 1200
     },
     {
       "Danhba": "15112866469",
@@ -1373,18 +1394,18 @@
       "PhanTramTang": 1800
     },
     {
-      "Danhba": "15122881343",
-      "KyTruoc": 4,
-      "KyHienTai": 39,
-      "KhoiLuongTang": 35,
-      "PhanTramTang": 875
-    },
-    {
       "Danhba": "15122885118",
       "KyTruoc": 6,
       "KyHienTai": 41,
       "KhoiLuongTang": 35,
       "PhanTramTang": 583.3
+    },
+    {
+      "Danhba": "15122881343",
+      "KyTruoc": 4,
+      "KyHienTai": 39,
+      "KhoiLuongTang": 35,
+      "PhanTramTang": 875
     },
     {
       "Danhba": "15092660240",
@@ -1443,6 +1464,13 @@
       "PhanTramTang": 309.1
     },
     {
+      "Danhba": "22063328711",
+      "KyTruoc": 9,
+      "KyHienTai": 43,
+      "KhoiLuongTang": 34,
+      "PhanTramTang": 377.8
+    },
+    {
       "Danhba": "22073238541",
       "KyTruoc": 10,
       "KyHienTai": 44,
@@ -1457,13 +1485,6 @@
       "PhanTramTang": 3400
     },
     {
-      "Danhba": "22063328711",
-      "KyTruoc": 9,
-      "KyHienTai": 43,
-      "KhoiLuongTang": 34,
-      "PhanTramTang": 377.8
-    },
-    {
       "Danhba": "22083368880",
       "KyTruoc": 11,
       "KyHienTai": 45,
@@ -1471,18 +1492,18 @@
       "PhanTramTang": 309.1
     },
     {
-      "Danhba": "22113410512",
-      "KyTruoc": 1,
-      "KyHienTai": 34,
-      "KhoiLuongTang": 33,
-      "PhanTramTang": 3300
-    },
-    {
       "Danhba": "22103411422",
       "KyTruoc": 6,
       "KyHienTai": 39,
       "KhoiLuongTang": 33,
       "PhanTramTang": 550
+    },
+    {
+      "Danhba": "22113410512",
+      "KyTruoc": 1,
+      "KyHienTai": 34,
+      "KhoiLuongTang": 33,
+      "PhanTramTang": 3300
     },
     {
       "Danhba": "22053322062",
@@ -1555,18 +1576,18 @@
       "PhanTramTang": 320
     },
     {
-      "Danhba": "22033332881",
-      "KyTruoc": 3,
-      "KyHienTai": 35,
-      "KhoiLuongTang": 32,
-      "PhanTramTang": 1066.7
-    },
-    {
       "Danhba": "22033278498",
       "KyTruoc": 2,
       "KyHienTai": 34,
       "KhoiLuongTang": 32,
       "PhanTramTang": 1600
+    },
+    {
+      "Danhba": "22033332881",
+      "KyTruoc": 3,
+      "KyHienTai": 35,
+      "KhoiLuongTang": 32,
+      "PhanTramTang": 1066.7
     },
     {
       "Danhba": "22073232872",
@@ -1618,13 +1639,6 @@
       "PhanTramTang": 620
     },
     {
-      "Danhba": "22043311391",
-      "KyTruoc": 5,
-      "KyHienTai": 36,
-      "KhoiLuongTang": 31,
-      "PhanTramTang": 620
-    },
-    {
       "Danhba": "22043303151",
       "KyTruoc": 5,
       "KyHienTai": 36,
@@ -1632,11 +1646,11 @@
       "PhanTramTang": 620
     },
     {
-      "Danhba": "15173436325",
-      "KyTruoc": 3,
-      "KyHienTai": 34,
+      "Danhba": "22043311391",
+      "KyTruoc": 5,
+      "KyHienTai": 36,
       "KhoiLuongTang": 31,
-      "PhanTramTang": 1033.3
+      "PhanTramTang": 620
     },
     {
       "Danhba": "22033257855",
@@ -1644,6 +1658,13 @@
       "KyHienTai": 38,
       "KhoiLuongTang": 31,
       "PhanTramTang": 442.9
+    },
+    {
+      "Danhba": "15173436325",
+      "KyTruoc": 3,
+      "KyHienTai": 34,
+      "KhoiLuongTang": 31,
+      "PhanTramTang": 1033.3
     },
     {
       "Danhba": "15141942610",
@@ -1660,11 +1681,11 @@
       "PhanTramTang": 3100
     },
     {
-      "Danhba": "15072443121",
-      "KyTruoc": 2,
-      "KyHienTai": 33,
+      "Danhba": "15082509351",
+      "KyTruoc": 6,
+      "KyHienTai": 37,
       "KhoiLuongTang": 31,
-      "PhanTramTang": 1550
+      "PhanTramTang": 516.7
     },
     {
       "Danhba": "15062136630",
@@ -1674,11 +1695,11 @@
       "PhanTramTang": 344.4
     },
     {
-      "Danhba": "15082509351",
-      "KyTruoc": 6,
-      "KyHienTai": 37,
+      "Danhba": "15072443121",
+      "KyTruoc": 2,
+      "KyHienTai": 33,
       "KhoiLuongTang": 31,
-      "PhanTramTang": 516.7
+      "PhanTramTang": 1550
     },
     {
       "Danhba": "15042006720",
@@ -1730,14 +1751,14 @@
       "PhanTramTang": 1000
     },
     {
-      "Danhba": "22083350505",
+      "Danhba": "22103400477",
       "KyTruoc": 2,
       "KyHienTai": 32,
       "KhoiLuongTang": 30,
       "PhanTramTang": 1500
     },
     {
-      "Danhba": "22103400477",
+      "Danhba": "22083350505",
       "KyTruoc": 2,
       "KyHienTai": 32,
       "KhoiLuongTang": 30,
@@ -1758,11 +1779,11 @@
       "PhanTramTang": 483.3
     },
     {
-      "Danhba": "22073340067",
-      "KyTruoc": 1,
-      "KyHienTai": 30,
+      "Danhba": "22043278485",
+      "KyTruoc": 2,
+      "KyHienTai": 31,
       "KhoiLuongTang": 29,
-      "PhanTramTang": 2900
+      "PhanTramTang": 1450
     },
     {
       "Danhba": "22063328661",
@@ -1773,6 +1794,13 @@
     },
     {
       "Danhba": "22063323299",
+      "KyTruoc": 1,
+      "KyHienTai": 30,
+      "KhoiLuongTang": 29,
+      "PhanTramTang": 2900
+    },
+    {
+      "Danhba": "22073340067",
       "KyTruoc": 1,
       "KyHienTai": 30,
       "KhoiLuongTang": 29,
@@ -1793,11 +1821,11 @@
       "PhanTramTang": 2900
     },
     {
-      "Danhba": "22043278485",
-      "KyTruoc": 2,
-      "KyHienTai": 31,
+      "Danhba": "15173438435",
+      "KyTruoc": 4,
+      "KyHienTai": 33,
       "KhoiLuongTang": 29,
-      "PhanTramTang": 1450
+      "PhanTramTang": 725
     },
     {
       "Danhba": "15132029235",
@@ -1849,18 +1877,18 @@
       "PhanTramTang": 933.3
     },
     {
-      "Danhba": "22043277938",
-      "KyTruoc": 9,
-      "KyHienTai": 37,
-      "KhoiLuongTang": 28,
-      "PhanTramTang": 311.1
-    },
-    {
       "Danhba": "22033278185",
       "KyTruoc": 5,
       "KyHienTai": 33,
       "KhoiLuongTang": 28,
       "PhanTramTang": 560
+    },
+    {
+      "Danhba": "22043277938",
+      "KyTruoc": 9,
+      "KyHienTai": 37,
+      "KhoiLuongTang": 28,
+      "PhanTramTang": 311.1
     },
     {
       "Danhba": "22073338252",
@@ -1905,18 +1933,18 @@
       "PhanTramTang": 900
     },
     {
-      "Danhba": "22013220815",
-      "KyTruoc": 3,
-      "KyHienTai": 30,
-      "KhoiLuongTang": 27,
-      "PhanTramTang": 900
-    },
-    {
       "Danhba": "22013200585",
       "KyTruoc": 1,
       "KyHienTai": 28,
       "KhoiLuongTang": 27,
       "PhanTramTang": 2700
+    },
+    {
+      "Danhba": "22013220815",
+      "KyTruoc": 3,
+      "KyHienTai": 30,
+      "KhoiLuongTang": 27,
+      "PhanTramTang": 900
     },
     {
       "Danhba": "15141941027",
@@ -1933,18 +1961,18 @@
       "PhanTramTang": 540
     },
     {
-      "Danhba": "15082528574",
-      "KyTruoc": 8,
-      "KyHienTai": 34,
-      "KhoiLuongTang": 26,
-      "PhanTramTang": 325
-    },
-    {
       "Danhba": "15092641834",
       "KyTruoc": 7,
       "KyHienTai": 33,
       "KhoiLuongTang": 26,
       "PhanTramTang": 371.4
+    },
+    {
+      "Danhba": "15082528574",
+      "KyTruoc": 8,
+      "KyHienTai": 34,
+      "KhoiLuongTang": 26,
+      "PhanTramTang": 325
     },
     {
       "Danhba": "15102723331",
@@ -1996,13 +2024,6 @@
       "PhanTramTang": 2600
     },
     {
-      "Danhba": "22053320727",
-      "KyTruoc": 8,
-      "KyHienTai": 33,
-      "KhoiLuongTang": 25,
-      "PhanTramTang": 312.5
-    },
-    {
       "Danhba": "22063310514",
       "KyTruoc": 3,
       "KyHienTai": 28,
@@ -2010,11 +2031,25 @@
       "PhanTramTang": 833.3
     },
     {
+      "Danhba": "22053320727",
+      "KyTruoc": 8,
+      "KyHienTai": 33,
+      "KhoiLuongTang": 25,
+      "PhanTramTang": 312.5
+    },
+    {
       "Danhba": "22063321448",
       "KyTruoc": 1,
       "KyHienTai": 26,
       "KhoiLuongTang": 25,
       "PhanTramTang": 2500
+    },
+    {
+      "Danhba": "15173425822",
+      "KyTruoc": 6,
+      "KyHienTai": 31,
+      "KhoiLuongTang": 25,
+      "PhanTramTang": 416.7
     },
     {
       "Danhba": "22033270480",
@@ -2029,6 +2064,13 @@
       "KyHienTai": 29,
       "KhoiLuongTang": 25,
       "PhanTramTang": 625
+    },
+    {
+      "Danhba": "15122861581",
+      "KyTruoc": 8,
+      "KyHienTai": 33,
+      "KhoiLuongTang": 25,
+      "PhanTramTang": 312.5
     },
     {
       "Danhba": "15141937839",
@@ -2059,13 +2101,6 @@
       "PhanTramTang": 2500
     },
     {
-      "Danhba": "15122861581",
-      "KyTruoc": 8,
-      "KyHienTai": 33,
-      "KhoiLuongTang": 25,
-      "PhanTramTang": 312.5
-    },
-    {
       "Danhba": "15122848215",
       "KyTruoc": 3,
       "KyHienTai": 27,
@@ -2087,13 +2122,6 @@
       "PhanTramTang": 2400
     },
     {
-      "Danhba": "15132028528",
-      "KyTruoc": 1,
-      "KyHienTai": 25,
-      "KhoiLuongTang": 24,
-      "PhanTramTang": 2400
-    },
-    {
       "Danhba": "15122883410",
       "KyTruoc": 6,
       "KyHienTai": 30,
@@ -2101,11 +2129,11 @@
       "PhanTramTang": 400
     },
     {
-      "Danhba": "22073230581",
-      "KyTruoc": 5,
-      "KyHienTai": 29,
+      "Danhba": "15132028528",
+      "KyTruoc": 1,
+      "KyHienTai": 25,
       "KhoiLuongTang": 24,
-      "PhanTramTang": 480
+      "PhanTramTang": 2400
     },
     {
       "Danhba": "22073335024",
@@ -2113,6 +2141,13 @@
       "KyHienTai": 26,
       "KhoiLuongTang": 24,
       "PhanTramTang": 1200
+    },
+    {
+      "Danhba": "22073230581",
+      "KyTruoc": 5,
+      "KyHienTai": 29,
+      "KhoiLuongTang": 24,
+      "PhanTramTang": 480
     },
     {
       "Danhba": "22053327961",
@@ -2143,6 +2178,13 @@
       "PhanTramTang": 400
     },
     {
+      "Danhba": "22093219193",
+      "KyTruoc": 2,
+      "KyHienTai": 25,
+      "KhoiLuongTang": 23,
+      "PhanTramTang": 1150
+    },
+    {
       "Danhba": "22043304123",
       "KyTruoc": 4,
       "KyHienTai": 27,
@@ -2171,14 +2213,14 @@
       "PhanTramTang": 2300
     },
     {
-      "Danhba": "15141936990",
+      "Danhba": "15141930060",
       "KyTruoc": 4,
       "KyHienTai": 27,
       "KhoiLuongTang": 23,
       "PhanTramTang": 575
     },
     {
-      "Danhba": "15141930060",
+      "Danhba": "15141936990",
       "KyTruoc": 4,
       "KyHienTai": 27,
       "KhoiLuongTang": 23,
@@ -2248,18 +2290,18 @@
       "PhanTramTang": 550
     },
     {
-      "Danhba": "22033329364",
-      "KyTruoc": 5,
-      "KyHienTai": 27,
-      "KhoiLuongTang": 22,
-      "PhanTramTang": 440
-    },
-    {
       "Danhba": "22043272904",
       "KyTruoc": 6,
       "KyHienTai": 28,
       "KhoiLuongTang": 22,
       "PhanTramTang": 366.7
+    },
+    {
+      "Danhba": "22033329364",
+      "KyTruoc": 5,
+      "KyHienTai": 27,
+      "KhoiLuongTang": 22,
+      "PhanTramTang": 440
     },
     {
       "Danhba": "22013215216",
@@ -2283,20 +2325,6 @@
       "PhanTramTang": 366.7
     },
     {
-      "Danhba": "15132028745",
-      "KyTruoc": 1,
-      "KyHienTai": 23,
-      "KhoiLuongTang": 22,
-      "PhanTramTang": 2200
-    },
-    {
-      "Danhba": "15122885952",
-      "KyTruoc": 1,
-      "KyHienTai": 23,
-      "KhoiLuongTang": 22,
-      "PhanTramTang": 2200
-    },
-    {
       "Danhba": "15141950028",
       "KyTruoc": 6,
       "KyHienTai": 28,
@@ -2318,6 +2346,27 @@
       "PhanTramTang": 733.3
     },
     {
+      "Danhba": "15173425027",
+      "KyTruoc": 4,
+      "KyHienTai": 26,
+      "KhoiLuongTang": 22,
+      "PhanTramTang": 550
+    },
+    {
+      "Danhba": "15132028745",
+      "KyTruoc": 1,
+      "KyHienTai": 23,
+      "KhoiLuongTang": 22,
+      "PhanTramTang": 2200
+    },
+    {
+      "Danhba": "15122885952",
+      "KyTruoc": 1,
+      "KyHienTai": 23,
+      "KhoiLuongTang": 22,
+      "PhanTramTang": 2200
+    },
+    {
       "Danhba": "22063323919",
       "KyTruoc": 2,
       "KyHienTai": 24,
@@ -2332,25 +2381,11 @@
       "PhanTramTang": 366.7
     },
     {
-      "Danhba": "22073230114",
-      "KyTruoc": 7,
-      "KyHienTai": 29,
-      "KhoiLuongTang": 22,
-      "PhanTramTang": 314.3
-    },
-    {
       "Danhba": "22063327603",
       "KyTruoc": 4,
       "KyHienTai": 26,
       "KhoiLuongTang": 22,
       "PhanTramTang": 550
-    },
-    {
-      "Danhba": "22073242155",
-      "KyTruoc": 5,
-      "KyHienTai": 27,
-      "KhoiLuongTang": 22,
-      "PhanTramTang": 440
     },
     {
       "Danhba": "22073238905",
@@ -2360,18 +2395,25 @@
       "PhanTramTang": 733.3
     },
     {
+      "Danhba": "22073230114",
+      "KyTruoc": 7,
+      "KyHienTai": 29,
+      "KhoiLuongTang": 22,
+      "PhanTramTang": 314.3
+    },
+    {
+      "Danhba": "22073242155",
+      "KyTruoc": 5,
+      "KyHienTai": 27,
+      "KhoiLuongTang": 22,
+      "PhanTramTang": 440
+    },
+    {
       "Danhba": "22073340334",
       "KyTruoc": 3,
       "KyHienTai": 25,
       "KhoiLuongTang": 22,
       "PhanTramTang": 733.3
-    },
-    {
-      "Danhba": "22083363335",
-      "KyTruoc": 5,
-      "KyHienTai": 27,
-      "KhoiLuongTang": 22,
-      "PhanTramTang": 440
     },
     {
       "Danhba": "22073342046",
@@ -2388,11 +2430,11 @@
       "PhanTramTang": 440
     },
     {
-      "Danhba": "22113420610",
-      "KyTruoc": 1,
-      "KyHienTai": 23,
+      "Danhba": "22083363335",
+      "KyTruoc": 5,
+      "KyHienTai": 27,
       "KhoiLuongTang": 22,
-      "PhanTramTang": 2200
+      "PhanTramTang": 440
     },
     {
       "Danhba": "22103390575",
@@ -2400,6 +2442,13 @@
       "KyHienTai": 26,
       "KhoiLuongTang": 22,
       "PhanTramTang": 550
+    },
+    {
+      "Danhba": "22113420610",
+      "KyTruoc": 1,
+      "KyHienTai": 23,
+      "KhoiLuongTang": 22,
+      "PhanTramTang": 2200
     },
     {
       "Danhba": "22043314550",
@@ -2437,11 +2486,11 @@
       "PhanTramTang": 350
     },
     {
-      "Danhba": "15173436228",
-      "KyTruoc": 5,
-      "KyHienTai": 26,
+      "Danhba": "15132045536",
+      "KyTruoc": 2,
+      "KyHienTai": 23,
       "KhoiLuongTang": 21,
-      "PhanTramTang": 420
+      "PhanTramTang": 1050
     },
     {
       "Danhba": "15161925405",
@@ -2458,11 +2507,11 @@
       "PhanTramTang": 2100
     },
     {
-      "Danhba": "15132045536",
-      "KyTruoc": 2,
-      "KyHienTai": 23,
+      "Danhba": "15173436228",
+      "KyTruoc": 5,
+      "KyHienTai": 26,
       "KhoiLuongTang": 21,
-      "PhanTramTang": 1050
+      "PhanTramTang": 420
     },
     {
       "Danhba": "15052120541",
@@ -2479,18 +2528,18 @@
       "PhanTramTang": 700
     },
     {
-      "Danhba": "15092644804",
-      "KyTruoc": 1,
-      "KyHienTai": 22,
-      "KhoiLuongTang": 21,
-      "PhanTramTang": 2100
-    },
-    {
       "Danhba": "15092650438",
       "KyTruoc": 4,
       "KyHienTai": 25,
       "KhoiLuongTang": 21,
       "PhanTramTang": 525
+    },
+    {
+      "Danhba": "15092644804",
+      "KyTruoc": 1,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 21,
+      "PhanTramTang": 2100
     },
     {
       "Danhba": "15102741709",
@@ -2528,13 +2577,6 @@
       "PhanTramTang": 1000
     },
     {
-      "Danhba": "15041940179",
-      "KyTruoc": 3,
-      "KyHienTai": 23,
-      "KhoiLuongTang": 20,
-      "PhanTramTang": 666.7
-    },
-    {
       "Danhba": "15082510602",
       "KyTruoc": 3,
       "KyHienTai": 23,
@@ -2542,7 +2584,35 @@
       "PhanTramTang": 666.7
     },
     {
-      "Danhba": "15122884285",
+      "Danhba": "15041940179",
+      "KyTruoc": 3,
+      "KyHienTai": 23,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 666.7
+    },
+    {
+      "Danhba": "15072442831",
+      "KyTruoc": 2,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 1000
+    },
+    {
+      "Danhba": "22013210238",
+      "KyTruoc": 2,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 1000
+    },
+    {
+      "Danhba": "22033254648",
+      "KyTruoc": 1,
+      "KyHienTai": 21,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 2000
+    },
+    {
+      "Danhba": "22033277401",
       "KyTruoc": 4,
       "KyHienTai": 24,
       "KhoiLuongTang": 20,
@@ -2556,46 +2626,18 @@
       "PhanTramTang": 400
     },
     {
-      "Danhba": "22033254648",
+      "Danhba": "15122884285",
+      "KyTruoc": 4,
+      "KyHienTai": 24,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 500
+    },
+    {
+      "Danhba": "22063311987",
       "KyTruoc": 1,
       "KyHienTai": 21,
       "KhoiLuongTang": 20,
       "PhanTramTang": 2000
-    },
-    {
-      "Danhba": "22013210238",
-      "KyTruoc": 2,
-      "KyHienTai": 22,
-      "KhoiLuongTang": 20,
-      "PhanTramTang": 1000
-    },
-    {
-      "Danhba": "22033277401",
-      "KyTruoc": 4,
-      "KyHienTai": 24,
-      "KhoiLuongTang": 20,
-      "PhanTramTang": 500
-    },
-    {
-      "Danhba": "22083350841",
-      "KyTruoc": 4,
-      "KyHienTai": 24,
-      "KhoiLuongTang": 20,
-      "PhanTramTang": 500
-    },
-    {
-      "Danhba": "22043320144",
-      "KyTruoc": 4,
-      "KyHienTai": 24,
-      "KhoiLuongTang": 20,
-      "PhanTramTang": 500
-    },
-    {
-      "Danhba": "22043334447",
-      "KyTruoc": 3,
-      "KyHienTai": 23,
-      "KhoiLuongTang": 20,
-      "PhanTramTang": 666.7
     },
     {
       "Danhba": "22043313218",
@@ -2619,13 +2661,6 @@
       "PhanTramTang": 500
     },
     {
-      "Danhba": "22063311987",
-      "KyTruoc": 1,
-      "KyHienTai": 21,
-      "KhoiLuongTang": 20,
-      "PhanTramTang": 2000
-    },
-    {
       "Danhba": "22053294645",
       "KyTruoc": 4,
       "KyHienTai": 24,
@@ -2640,6 +2675,20 @@
       "PhanTramTang": 2000
     },
     {
+      "Danhba": "22043320144",
+      "KyTruoc": 4,
+      "KyHienTai": 24,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 500
+    },
+    {
+      "Danhba": "22043334447",
+      "KyTruoc": 3,
+      "KyHienTai": 23,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 666.7
+    },
+    {
       "Danhba": "22113411737",
       "KyTruoc": 3,
       "KyHienTai": 23,
@@ -2647,14 +2696,28 @@
       "PhanTramTang": 666.7
     },
     {
-      "Danhba": "22103410843",
+      "Danhba": "22083350841",
+      "KyTruoc": 4,
+      "KyHienTai": 24,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 500
+    },
+    {
+      "Danhba": "22093214866",
+      "KyTruoc": 6,
+      "KyHienTai": 26,
+      "KhoiLuongTang": 20,
+      "PhanTramTang": 333.3
+    },
+    {
+      "Danhba": "22083366487",
       "KyTruoc": 5,
       "KyHienTai": 24,
       "KhoiLuongTang": 19,
       "PhanTramTang": 380
     },
     {
-      "Danhba": "22103405090",
+      "Danhba": "22083350867",
       "KyTruoc": 3,
       "KyHienTai": 22,
       "KhoiLuongTang": 19,
@@ -2666,6 +2729,20 @@
       "KyHienTai": 21,
       "KhoiLuongTang": 19,
       "PhanTramTang": 950
+    },
+    {
+      "Danhba": "22103405090",
+      "KyTruoc": 3,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 633.3
+    },
+    {
+      "Danhba": "22103410843",
+      "KyTruoc": 5,
+      "KyHienTai": 24,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 380
     },
     {
       "Danhba": "22113420757",
@@ -2724,14 +2801,7 @@
       "PhanTramTang": 316.7
     },
     {
-      "Danhba": "22083350867",
-      "KyTruoc": 3,
-      "KyHienTai": 22,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 633.3
-    },
-    {
-      "Danhba": "22083366487",
+      "Danhba": "22063326047",
       "KyTruoc": 5,
       "KyHienTai": 24,
       "KhoiLuongTang": 19,
@@ -2750,55 +2820,6 @@
       "KyHienTai": 24,
       "KhoiLuongTang": 19,
       "PhanTramTang": 380
-    },
-    {
-      "Danhba": "22063326047",
-      "KyTruoc": 5,
-      "KyHienTai": 24,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 380
-    },
-    {
-      "Danhba": "22033332350",
-      "KyTruoc": 2,
-      "KyHienTai": 21,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 950
-    },
-    {
-      "Danhba": "22033331483",
-      "KyTruoc": 3,
-      "KyHienTai": 22,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 633.3
-    },
-    {
-      "Danhba": "22013214651",
-      "KyTruoc": 1,
-      "KyHienTai": 20,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 1900
-    },
-    {
-      "Danhba": "15161925187",
-      "KyTruoc": 5,
-      "KyHienTai": 24,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 380
-    },
-    {
-      "Danhba": "15173425164",
-      "KyTruoc": 4,
-      "KyHienTai": 23,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 475
-    },
-    {
-      "Danhba": "15173434167",
-      "KyTruoc": 4,
-      "KyHienTai": 23,
-      "KhoiLuongTang": 19,
-      "PhanTramTang": 475
     },
     {
       "Danhba": "15122882304",
@@ -2820,6 +2841,48 @@
       "KyHienTai": 25,
       "KhoiLuongTang": 19,
       "PhanTramTang": 316.7
+    },
+    {
+      "Danhba": "15161925187",
+      "KyTruoc": 5,
+      "KyHienTai": 24,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 380
+    },
+    {
+      "Danhba": "15173425164",
+      "KyTruoc": 4,
+      "KyHienTai": 23,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 475
+    },
+    {
+      "Danhba": "22033332350",
+      "KyTruoc": 2,
+      "KyHienTai": 21,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 950
+    },
+    {
+      "Danhba": "22033331483",
+      "KyTruoc": 3,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 633.3
+    },
+    {
+      "Danhba": "15173434167",
+      "KyTruoc": 4,
+      "KyHienTai": 23,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 475
+    },
+    {
+      "Danhba": "22013214651",
+      "KyTruoc": 1,
+      "KyHienTai": 20,
+      "KhoiLuongTang": 19,
+      "PhanTramTang": 1900
     },
     {
       "Danhba": "15082506725",
@@ -2878,18 +2941,18 @@
       "PhanTramTang": 1800
     },
     {
-      "Danhba": "15092643115",
-      "KyTruoc": 1,
-      "KyHienTai": 19,
-      "KhoiLuongTang": 18,
-      "PhanTramTang": 1800
-    },
-    {
       "Danhba": "15092647523",
       "KyTruoc": 3,
       "KyHienTai": 21,
       "KhoiLuongTang": 18,
       "PhanTramTang": 600
+    },
+    {
+      "Danhba": "15092643115",
+      "KyTruoc": 1,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 18,
+      "PhanTramTang": 1800
     },
     {
       "Danhba": "15031704352",
@@ -2900,13 +2963,6 @@
     },
     {
       "Danhba": "15031706591",
-      "KyTruoc": 1,
-      "KyHienTai": 19,
-      "KhoiLuongTang": 18,
-      "PhanTramTang": 1800
-    },
-    {
-      "Danhba": "15122880293",
       "KyTruoc": 1,
       "KyHienTai": 19,
       "KhoiLuongTang": 18,
@@ -2934,11 +2990,32 @@
       "PhanTramTang": 450
     },
     {
+      "Danhba": "15122880293",
+      "KyTruoc": 1,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 18,
+      "PhanTramTang": 1800
+    },
+    {
       "Danhba": "22053291251",
       "KyTruoc": 1,
       "KyHienTai": 19,
       "KhoiLuongTang": 18,
       "PhanTramTang": 1800
+    },
+    {
+      "Danhba": "22103413780",
+      "KyTruoc": 1,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 18,
+      "PhanTramTang": 1800
+    },
+    {
+      "Danhba": "22103400781",
+      "KyTruoc": 3,
+      "KyHienTai": 21,
+      "KhoiLuongTang": 18,
+      "PhanTramTang": 600
     },
     {
       "Danhba": "22103396262",
@@ -2955,27 +3032,6 @@
       "PhanTramTang": 900
     },
     {
-      "Danhba": "22103400781",
-      "KyTruoc": 3,
-      "KyHienTai": 21,
-      "KhoiLuongTang": 18,
-      "PhanTramTang": 600
-    },
-    {
-      "Danhba": "22103413780",
-      "KyTruoc": 1,
-      "KyHienTai": 19,
-      "KhoiLuongTang": 18,
-      "PhanTramTang": 1800
-    },
-    {
-      "Danhba": "22063320081",
-      "KyTruoc": 2,
-      "KyHienTai": 19,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 850
-    },
-    {
       "Danhba": "22053290937",
       "KyTruoc": 5,
       "KyHienTai": 22,
@@ -2990,25 +3046,18 @@
       "PhanTramTang": 340
     },
     {
-      "Danhba": "22043298584",
+      "Danhba": "22043290397",
       "KyTruoc": 5,
       "KyHienTai": 22,
       "KhoiLuongTang": 17,
       "PhanTramTang": 340
     },
     {
-      "Danhba": "22063326117",
-      "KyTruoc": 1,
-      "KyHienTai": 18,
+      "Danhba": "22043298584",
+      "KyTruoc": 5,
+      "KyHienTai": 22,
       "KhoiLuongTang": 17,
-      "PhanTramTang": 1700
-    },
-    {
-      "Danhba": "22063328256",
-      "KyTruoc": 4,
-      "KyHienTai": 21,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 425
+      "PhanTramTang": 340
     },
     {
       "Danhba": "22073239051",
@@ -3039,56 +3088,21 @@
       "PhanTramTang": 566.7
     },
     {
-      "Danhba": "22033278546",
-      "KyTruoc": 5,
-      "KyHienTai": 22,
+      "Danhba": "22063326117",
+      "KyTruoc": 1,
+      "KyHienTai": 18,
       "KhoiLuongTang": 17,
-      "PhanTramTang": 340
+      "PhanTramTang": 1700
     },
     {
-      "Danhba": "22033277647",
-      "KyTruoc": 5,
-      "KyHienTai": 22,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 340
-    },
-    {
-      "Danhba": "22043290397",
-      "KyTruoc": 5,
-      "KyHienTai": 22,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 340
-    },
-    {
-      "Danhba": "22023241043",
+      "Danhba": "22063328256",
       "KyTruoc": 4,
       "KyHienTai": 21,
       "KhoiLuongTang": 17,
       "PhanTramTang": 425
     },
     {
-      "Danhba": "22023246103",
-      "KyTruoc": 5,
-      "KyHienTai": 22,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 340
-    },
-    {
-      "Danhba": "22033271202",
-      "KyTruoc": 3,
-      "KyHienTai": 20,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 566.7
-    },
-    {
-      "Danhba": "22033275242",
-      "KyTruoc": 2,
-      "KyHienTai": 19,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 850
-    },
-    {
-      "Danhba": "15122889640",
+      "Danhba": "22063320081",
       "KyTruoc": 2,
       "KyHienTai": 19,
       "KhoiLuongTang": 17,
@@ -3100,6 +3114,27 @@
       "KyHienTai": 22,
       "KhoiLuongTang": 17,
       "PhanTramTang": 340
+    },
+    {
+      "Danhba": "15122889640",
+      "KyTruoc": 2,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 850
+    },
+    {
+      "Danhba": "15173425284",
+      "KyTruoc": 2,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 850
+    },
+    {
+      "Danhba": "15151891461",
+      "KyTruoc": 3,
+      "KyHienTai": 20,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 566.7
     },
     {
       "Danhba": "15151900523",
@@ -3116,11 +3151,46 @@
       "PhanTramTang": 850
     },
     {
-      "Danhba": "15151891461",
+      "Danhba": "22033277647",
+      "KyTruoc": 5,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 340
+    },
+    {
+      "Danhba": "22033278546",
+      "KyTruoc": 5,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 340
+    },
+    {
+      "Danhba": "22033275242",
+      "KyTruoc": 2,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 850
+    },
+    {
+      "Danhba": "22033271202",
       "KyTruoc": 3,
       "KyHienTai": 20,
       "KhoiLuongTang": 17,
       "PhanTramTang": 566.7
+    },
+    {
+      "Danhba": "22023246103",
+      "KyTruoc": 5,
+      "KyHienTai": 22,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 340
+    },
+    {
+      "Danhba": "22023241043",
+      "KyTruoc": 4,
+      "KyHienTai": 21,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 425
     },
     {
       "Danhba": "15031720681",
@@ -3165,18 +3235,18 @@
       "PhanTramTang": 340
     },
     {
-      "Danhba": "15102725448",
-      "KyTruoc": 4,
-      "KyHienTai": 21,
-      "KhoiLuongTang": 17,
-      "PhanTramTang": 425
-    },
-    {
       "Danhba": "15112829419",
       "KyTruoc": 5,
       "KyHienTai": 22,
       "KhoiLuongTang": 17,
       "PhanTramTang": 340
+    },
+    {
+      "Danhba": "15102725448",
+      "KyTruoc": 4,
+      "KyHienTai": 21,
+      "KhoiLuongTang": 17,
+      "PhanTramTang": 425
     },
     {
       "Danhba": "15112860227",
@@ -3221,11 +3291,11 @@
       "PhanTramTang": 1600
     },
     {
-      "Danhba": "15161929231",
-      "KyTruoc": 3,
-      "KyHienTai": 19,
+      "Danhba": "22013218804",
+      "KyTruoc": 5,
+      "KyHienTai": 21,
       "KhoiLuongTang": 16,
-      "PhanTramTang": 533.3
+      "PhanTramTang": 320
     },
     {
       "Danhba": "15173435794",
@@ -3235,39 +3305,11 @@
       "PhanTramTang": 800
     },
     {
-      "Danhba": "15122891052",
-      "KyTruoc": 3,
-      "KyHienTai": 19,
-      "KhoiLuongTang": 16,
-      "PhanTramTang": 533.3
-    },
-    {
-      "Danhba": "15122885899",
-      "KyTruoc": 1,
-      "KyHienTai": 17,
-      "KhoiLuongTang": 16,
-      "PhanTramTang": 1600
-    },
-    {
       "Danhba": "22033272590",
       "KyTruoc": 4,
       "KyHienTai": 20,
       "KhoiLuongTang": 16,
       "PhanTramTang": 400
-    },
-    {
-      "Danhba": "22013218804",
-      "KyTruoc": 5,
-      "KyHienTai": 21,
-      "KhoiLuongTang": 16,
-      "PhanTramTang": 320
-    },
-    {
-      "Danhba": "22033334033",
-      "KyTruoc": 1,
-      "KyHienTai": 17,
-      "KhoiLuongTang": 16,
-      "PhanTramTang": 1600
     },
     {
       "Danhba": "22033328968",
@@ -3284,11 +3326,32 @@
       "PhanTramTang": 400
     },
     {
-      "Danhba": "22073239093",
-      "KyTruoc": 5,
-      "KyHienTai": 21,
+      "Danhba": "22033334033",
+      "KyTruoc": 1,
+      "KyHienTai": 17,
       "KhoiLuongTang": 16,
-      "PhanTramTang": 320
+      "PhanTramTang": 1600
+    },
+    {
+      "Danhba": "15161929231",
+      "KyTruoc": 3,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 16,
+      "PhanTramTang": 533.3
+    },
+    {
+      "Danhba": "15122891052",
+      "KyTruoc": 3,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 16,
+      "PhanTramTang": 533.3
+    },
+    {
+      "Danhba": "15122885899",
+      "KyTruoc": 1,
+      "KyHienTai": 17,
+      "KhoiLuongTang": 16,
+      "PhanTramTang": 1600
     },
     {
       "Danhba": "22063328460",
@@ -3296,6 +3359,13 @@
       "KyHienTai": 20,
       "KhoiLuongTang": 16,
       "PhanTramTang": 400
+    },
+    {
+      "Danhba": "22073239093",
+      "KyTruoc": 5,
+      "KyHienTai": 21,
+      "KhoiLuongTang": 16,
+      "PhanTramTang": 320
     },
     {
       "Danhba": "22073230373",
@@ -3312,13 +3382,6 @@
       "PhanTramTang": 533.3
     },
     {
-      "Danhba": "22043314745",
-      "KyTruoc": 3,
-      "KyHienTai": 19,
-      "KhoiLuongTang": 16,
-      "PhanTramTang": 533.3
-    },
-    {
       "Danhba": "22053291278",
       "KyTruoc": 3,
       "KyHienTai": 19,
@@ -3326,7 +3389,7 @@
       "PhanTramTang": 533.3
     },
     {
-      "Danhba": "22103411380",
+      "Danhba": "22043314745",
       "KyTruoc": 3,
       "KyHienTai": 19,
       "KhoiLuongTang": 16,
@@ -3340,7 +3403,14 @@
       "PhanTramTang": 800
     },
     {
-      "Danhba": "22103412170",
+      "Danhba": "22103411380",
+      "KyTruoc": 3,
+      "KyHienTai": 19,
+      "KhoiLuongTang": 16,
+      "PhanTramTang": 533.3
+    },
+    {
+      "Danhba": "22093220485",
       "KyTruoc": 2,
       "KyHienTai": 18,
       "KhoiLuongTang": 16,
@@ -3348,6 +3418,13 @@
     },
     {
       "Danhba": "22093370180",
+      "KyTruoc": 2,
+      "KyHienTai": 18,
+      "KhoiLuongTang": 16,
+      "PhanTramTang": 800
+    },
+    {
+      "Danhba": "22103412170",
       "KyTruoc": 2,
       "KyHienTai": 18,
       "KhoiLuongTang": 16,
@@ -3403,6 +3480,13 @@
       "KyHienTai": 57,
       "KhoiLuongGiam": 583,
       "PhanTramGiam": 91.1
+    },
+    {
+      "Danhba": "15102743090",
+      "KyTruoc": 620,
+      "KyHienTai": 45,
+      "KhoiLuongGiam": 575,
+      "PhanTramGiam": 92.7
     },
     {
       "Danhba": "22093381249",
@@ -3594,6 +3678,13 @@
       "PhanTramGiam": 94.8
     },
     {
+      "Danhba": "22093217673",
+      "KyTruoc": 222,
+      "KyHienTai": 6,
+      "KhoiLuongGiam": 216,
+      "PhanTramGiam": 97.3
+    },
+    {
       "Danhba": "22073341976",
       "KyTruoc": 235,
       "KyHienTai": 21,
@@ -3615,18 +3706,18 @@
       "PhanTramGiam": 83.5
     },
     {
-      "Danhba": "22103410663",
-      "KyTruoc": 204,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 204,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22103414214",
       "KyTruoc": 218,
       "KyHienTai": 14,
       "KhoiLuongGiam": 204,
       "PhanTramGiam": 93.6
+    },
+    {
+      "Danhba": "22103410663",
+      "KyTruoc": 204,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 204,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22103412891",
@@ -3753,6 +3844,13 @@
       "KyHienTai": 16,
       "KhoiLuongGiam": 145,
       "PhanTramGiam": 90.1
+    },
+    {
+      "Danhba": "22093217674",
+      "KyTruoc": 145,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 145,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "15122889252",
@@ -4140,6 +4238,13 @@
       "PhanTramGiam": 86
     },
     {
+      "Danhba": "22093217897",
+      "KyTruoc": 104,
+      "KyHienTai": 18,
+      "KhoiLuongGiam": 86,
+      "PhanTramGiam": 82.7
+    },
+    {
       "Danhba": "15031710197",
       "KyTruoc": 85,
       "KyHienTai": 0,
@@ -4203,18 +4308,18 @@
       "PhanTramGiam": 98.8
     },
     {
-      "Danhba": "22033258577",
-      "KyTruoc": 82,
-      "KyHienTai": 2,
-      "KhoiLuongGiam": 80,
-      "PhanTramGiam": 97.6
-    },
-    {
       "Danhba": "22020005003",
       "KyTruoc": 86,
       "KyHienTai": 6,
       "KhoiLuongGiam": 80,
       "PhanTramGiam": 93
+    },
+    {
+      "Danhba": "22033258577",
+      "KyTruoc": 82,
+      "KyHienTai": 2,
+      "KhoiLuongGiam": 80,
+      "PhanTramGiam": 97.6
     },
     {
       "Danhba": "22033334188",
@@ -5253,18 +5358,18 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22053290882",
-      "KyTruoc": 40,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 40,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22063303780",
       "KyTruoc": 52,
       "KyHienTai": 12,
       "KhoiLuongGiam": 40,
       "PhanTramGiam": 76.9
+    },
+    {
+      "Danhba": "22053290882",
+      "KyTruoc": 40,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 40,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22053327579",
@@ -5323,18 +5428,18 @@
       "PhanTramGiam": 79.6
     },
     {
-      "Danhba": "22013208250",
-      "KyTruoc": 42,
-      "KyHienTai": 4,
-      "KhoiLuongGiam": 38,
-      "PhanTramGiam": 90.5
-    },
-    {
       "Danhba": "22033275642",
       "KyTruoc": 49,
       "KyHienTai": 11,
       "KhoiLuongGiam": 38,
       "PhanTramGiam": 77.6
+    },
+    {
+      "Danhba": "22013208250",
+      "KyTruoc": 42,
+      "KyHienTai": 4,
+      "KhoiLuongGiam": 38,
+      "PhanTramGiam": 90.5
     },
     {
       "Danhba": "22043320186",
@@ -5470,18 +5575,18 @@
       "PhanTramGiam": 86
     },
     {
-      "Danhba": "22033277447",
-      "KyTruoc": 47,
-      "KyHienTai": 10,
-      "KhoiLuongGiam": 37,
-      "PhanTramGiam": 78.7
-    },
-    {
       "Danhba": "15151890300",
       "KyTruoc": 37,
       "KyHienTai": 0,
       "KhoiLuongGiam": 37,
       "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22033277447",
+      "KyTruoc": 47,
+      "KyHienTai": 10,
+      "KhoiLuongGiam": 37,
+      "PhanTramGiam": 78.7
     },
     {
       "Danhba": "22013223354",
@@ -5519,13 +5624,6 @@
       "PhanTramGiam": 92.3
     },
     {
-      "Danhba": "22103410044",
-      "KyTruoc": 43,
-      "KyHienTai": 7,
-      "KhoiLuongGiam": 36,
-      "PhanTramGiam": 83.7
-    },
-    {
       "Danhba": "22103410368",
       "KyTruoc": 38,
       "KyHienTai": 2,
@@ -5533,7 +5631,21 @@
       "PhanTramGiam": 94.7
     },
     {
+      "Danhba": "22103410044",
+      "KyTruoc": 43,
+      "KyHienTai": 7,
+      "KhoiLuongGiam": 36,
+      "PhanTramGiam": 83.7
+    },
+    {
       "Danhba": "22073239880",
+      "KyTruoc": 35,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 35,
+      "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22063307474",
       "KyTruoc": 35,
       "KyHienTai": 0,
       "KhoiLuongGiam": 35,
@@ -5559,13 +5671,6 @@
       "KyHienTai": 8,
       "KhoiLuongGiam": 35,
       "PhanTramGiam": 81.4
-    },
-    {
-      "Danhba": "22063307474",
-      "KyTruoc": 35,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 35,
-      "PhanTramGiam": 100
     },
     {
       "Danhba": "22043313811",
@@ -5624,14 +5729,14 @@
       "PhanTramGiam": 97.1
     },
     {
-      "Danhba": "22063328660",
+      "Danhba": "22073330599",
       "KyTruoc": 34,
       "KyHienTai": 0,
       "KhoiLuongGiam": 34,
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22073330599",
+      "Danhba": "22063328660",
       "KyTruoc": 34,
       "KyHienTai": 0,
       "KhoiLuongGiam": 34,
@@ -5720,6 +5825,13 @@
       "KyHienTai": 1,
       "KhoiLuongGiam": 32,
       "PhanTramGiam": 97
+    },
+    {
+      "Danhba": "15173428492",
+      "KyTruoc": 41,
+      "KyHienTai": 9,
+      "KhoiLuongGiam": 32,
+      "PhanTramGiam": 78
     },
     {
       "Danhba": "15141938544",
@@ -5876,18 +5988,18 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22043301433",
-      "KyTruoc": 39,
-      "KyHienTai": 8,
-      "KhoiLuongGiam": 31,
-      "PhanTramGiam": 79.5
-    },
-    {
       "Danhba": "22033332301",
       "KyTruoc": 31,
       "KyHienTai": 0,
       "KhoiLuongGiam": 31,
       "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22043301433",
+      "KyTruoc": 39,
+      "KyHienTai": 8,
+      "KhoiLuongGiam": 31,
+      "PhanTramGiam": 79.5
     },
     {
       "Danhba": "22033331321",
@@ -5904,18 +6016,18 @@
       "PhanTramGiam": 88.6
     },
     {
-      "Danhba": "15161929948",
-      "KyTruoc": 30,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 30,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22033278932",
       "KyTruoc": 38,
       "KyHienTai": 8,
       "KhoiLuongGiam": 30,
       "PhanTramGiam": 78.9
+    },
+    {
+      "Danhba": "15161929948",
+      "KyTruoc": 30,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 30,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22053329629",
@@ -5974,18 +6086,18 @@
       "PhanTramGiam": 96.8
     },
     {
-      "Danhba": "22103410854",
-      "KyTruoc": 39,
-      "KyHienTai": 9,
-      "KhoiLuongGiam": 30,
-      "PhanTramGiam": 76.9
-    },
-    {
       "Danhba": "22103408661",
       "KyTruoc": 30,
       "KyHienTai": 0,
       "KhoiLuongGiam": 30,
       "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22103410854",
+      "KyTruoc": 39,
+      "KyHienTai": 9,
+      "KhoiLuongGiam": 30,
+      "PhanTramGiam": 76.9
     },
     {
       "Danhba": "22063328581",
@@ -6023,18 +6135,18 @@
       "PhanTramGiam": 87.9
     },
     {
-      "Danhba": "22063328755",
-      "KyTruoc": 37,
-      "KyHienTai": 8,
-      "KhoiLuongGiam": 29,
-      "PhanTramGiam": 78.4
-    },
-    {
       "Danhba": "22063328694",
       "KyTruoc": 38,
       "KyHienTai": 9,
       "KhoiLuongGiam": 29,
       "PhanTramGiam": 76.3
+    },
+    {
+      "Danhba": "22063328755",
+      "KyTruoc": 37,
+      "KyHienTai": 8,
+      "KhoiLuongGiam": 29,
+      "PhanTramGiam": 78.4
     },
     {
       "Danhba": "22103398668",
@@ -6184,6 +6296,13 @@
       "PhanTramGiam": 90.3
     },
     {
+      "Danhba": "22103390767",
+      "KyTruoc": 31,
+      "KyHienTai": 3,
+      "KhoiLuongGiam": 28,
+      "PhanTramGiam": 90.3
+    },
+    {
       "Danhba": "22073241576",
       "KyTruoc": 28,
       "KyHienTai": 0,
@@ -6219,11 +6338,18 @@
       "PhanTramGiam": 87.5
     },
     {
-      "Danhba": "22103390767",
+      "Danhba": "22073330442",
+      "KyTruoc": 29,
+      "KyHienTai": 2,
+      "KhoiLuongGiam": 27,
+      "PhanTramGiam": 93.1
+    },
+    {
+      "Danhba": "22073335183",
       "KyTruoc": 31,
-      "KyHienTai": 3,
-      "KhoiLuongGiam": 28,
-      "PhanTramGiam": 90.3
+      "KyHienTai": 4,
+      "KhoiLuongGiam": 27,
+      "PhanTramGiam": 87.1
     },
     {
       "Danhba": "22073340616",
@@ -6238,20 +6364,6 @@
       "KyHienTai": 8,
       "KhoiLuongGiam": 27,
       "PhanTramGiam": 77.1
-    },
-    {
-      "Danhba": "22073330442",
-      "KyTruoc": 29,
-      "KyHienTai": 2,
-      "KhoiLuongGiam": 27,
-      "PhanTramGiam": 93.1
-    },
-    {
-      "Danhba": "22073335183",
-      "KyTruoc": 31,
-      "KyHienTai": 4,
-      "KhoiLuongGiam": 27,
-      "PhanTramGiam": 87.1
     },
     {
       "Danhba": "22073238901",
@@ -6338,6 +6450,13 @@
       "PhanTramGiam": 100
     },
     {
+      "Danhba": "22013212997",
+      "KyTruoc": 27,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 27,
+      "PhanTramGiam": 100
+    },
+    {
       "Danhba": "15151892440",
       "KyTruoc": 27,
       "KyHienTai": 0,
@@ -6364,13 +6483,6 @@
       "KyHienTai": 4,
       "KhoiLuongGiam": 27,
       "PhanTramGiam": 87.1
-    },
-    {
-      "Danhba": "22013212997",
-      "KyTruoc": 27,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 27,
-      "PhanTramGiam": 100
     },
     {
       "Danhba": "22033274128",
@@ -6443,18 +6555,18 @@
       "PhanTramGiam": 78.8
     },
     {
-      "Danhba": "22063324470",
-      "KyTruoc": 31,
-      "KyHienTai": 5,
-      "KhoiLuongGiam": 26,
-      "PhanTramGiam": 83.9
-    },
-    {
       "Danhba": "22063325568",
       "KyTruoc": 30,
       "KyHienTai": 4,
       "KhoiLuongGiam": 26,
       "PhanTramGiam": 86.7
+    },
+    {
+      "Danhba": "22063324470",
+      "KyTruoc": 31,
+      "KyHienTai": 5,
+      "KhoiLuongGiam": 26,
+      "PhanTramGiam": 83.9
     },
     {
       "Danhba": "22073340732",
@@ -6506,18 +6618,18 @@
       "PhanTramGiam": 89.3
     },
     {
-      "Danhba": "22063320568",
-      "KyTruoc": 25,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 25,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22063323992",
       "KyTruoc": 31,
       "KyHienTai": 6,
       "KhoiLuongGiam": 25,
       "PhanTramGiam": 80.6
+    },
+    {
+      "Danhba": "22063320568",
+      "KyTruoc": 25,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 25,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22073330202",
@@ -6562,6 +6674,13 @@
       "PhanTramGiam": 75.8
     },
     {
+      "Danhba": "22043311998",
+      "KyTruoc": 28,
+      "KyHienTai": 3,
+      "KhoiLuongGiam": 25,
+      "PhanTramGiam": 89.3
+    },
+    {
       "Danhba": "22053397375",
       "KyTruoc": 31,
       "KyHienTai": 6,
@@ -6574,13 +6693,6 @@
       "KyHienTai": 0,
       "KhoiLuongGiam": 25,
       "PhanTramGiam": 100
-    },
-    {
-      "Danhba": "22043311998",
-      "KyTruoc": 28,
-      "KyHienTai": 3,
-      "KhoiLuongGiam": 25,
-      "PhanTramGiam": 89.3
     },
     {
       "Danhba": "22043273006",
@@ -6681,13 +6793,6 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22063321205",
-      "KyTruoc": 26,
-      "KyHienTai": 2,
-      "KhoiLuongGiam": 24,
-      "PhanTramGiam": 92.3
-    },
-    {
       "Danhba": "22063328498",
       "KyTruoc": 27,
       "KyHienTai": 3,
@@ -6700,6 +6805,13 @@
       "KyHienTai": 4,
       "KhoiLuongGiam": 24,
       "PhanTramGiam": 85.7
+    },
+    {
+      "Danhba": "22063321205",
+      "KyTruoc": 26,
+      "KyHienTai": 2,
+      "KhoiLuongGiam": 24,
+      "PhanTramGiam": 92.3
     },
     {
       "Danhba": "22093381056",
@@ -6716,13 +6828,6 @@
       "PhanTramGiam": 77.4
     },
     {
-      "Danhba": "22083366808",
-      "KyTruoc": 28,
-      "KyHienTai": 5,
-      "KhoiLuongGiam": 23,
-      "PhanTramGiam": 82.1
-    },
-    {
       "Danhba": "22093381304",
       "KyTruoc": 23,
       "KyHienTai": 0,
@@ -6730,11 +6835,11 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22063328464",
-      "KyTruoc": 30,
-      "KyHienTai": 7,
+      "Danhba": "22083366808",
+      "KyTruoc": 28,
+      "KyHienTai": 5,
       "KhoiLuongGiam": 23,
-      "PhanTramGiam": 76.7
+      "PhanTramGiam": 82.1
     },
     {
       "Danhba": "22063322931",
@@ -6749,6 +6854,13 @@
       "KyHienTai": 0,
       "KhoiLuongGiam": 23,
       "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22063328464",
+      "KyTruoc": 30,
+      "KyHienTai": 7,
+      "KhoiLuongGiam": 23,
+      "PhanTramGiam": 76.7
     },
     {
       "Danhba": "22103400902",
@@ -6863,6 +6975,13 @@
       "PhanTramGiam": 85.2
     },
     {
+      "Danhba": "22033279436",
+      "KyTruoc": 28,
+      "KyHienTai": 5,
+      "KhoiLuongGiam": 23,
+      "PhanTramGiam": 82.1
+    },
+    {
       "Danhba": "22043298577",
       "KyTruoc": 23,
       "KyHienTai": 0,
@@ -6884,18 +7003,18 @@
       "PhanTramGiam": 100
     },
     {
+      "Danhba": "22013215135",
+      "KyTruoc": 24,
+      "KyHienTai": 1,
+      "KhoiLuongGiam": 23,
+      "PhanTramGiam": 95.8
+    },
+    {
       "Danhba": "22033276025",
       "KyTruoc": 23,
       "KyHienTai": 0,
       "KhoiLuongGiam": 23,
       "PhanTramGiam": 100
-    },
-    {
-      "Danhba": "22033279436",
-      "KyTruoc": 28,
-      "KyHienTai": 5,
-      "KhoiLuongGiam": 23,
-      "PhanTramGiam": 82.1
     },
     {
       "Danhba": "22033277599",
@@ -6919,13 +7038,6 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22013215135",
-      "KyTruoc": 24,
-      "KyHienTai": 1,
-      "KhoiLuongGiam": 23,
-      "PhanTramGiam": 95.8
-    },
-    {
       "Danhba": "15161927335",
       "KyTruoc": 22,
       "KyHienTai": 0,
@@ -6938,6 +7050,13 @@
       "KyHienTai": 6,
       "KhoiLuongGiam": 22,
       "PhanTramGiam": 78.6
+    },
+    {
+      "Danhba": "15173421603",
+      "KyTruoc": 22,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 22,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22033275931",
@@ -6968,14 +7087,14 @@
       "PhanTramGiam": 88
     },
     {
-      "Danhba": "22033254167",
+      "Danhba": "22023240916",
       "KyTruoc": 22,
       "KyHienTai": 0,
       "KhoiLuongGiam": 22,
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22023240916",
+      "Danhba": "22033254167",
       "KyTruoc": 22,
       "KyHienTai": 0,
       "KhoiLuongGiam": 22,
@@ -6994,13 +7113,6 @@
       "KyHienTai": 0,
       "KhoiLuongGiam": 22,
       "PhanTramGiam": 100
-    },
-    {
-      "Danhba": "22063310031",
-      "KyTruoc": 23,
-      "KyHienTai": 1,
-      "KhoiLuongGiam": 22,
-      "PhanTramGiam": 95.7
     },
     {
       "Danhba": "22043313377",
@@ -7094,6 +7206,13 @@
       "PhanTramGiam": 100
     },
     {
+      "Danhba": "22113419122",
+      "KyTruoc": 22,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 22,
+      "PhanTramGiam": 100
+    },
+    {
       "Danhba": "22103413646",
       "KyTruoc": 28,
       "KyHienTai": 6,
@@ -7101,11 +7220,11 @@
       "PhanTramGiam": 78.6
     },
     {
-      "Danhba": "22113419122",
-      "KyTruoc": 22,
-      "KyHienTai": 0,
+      "Danhba": "22063310031",
+      "KyTruoc": 23,
+      "KyHienTai": 1,
       "KhoiLuongGiam": 22,
-      "PhanTramGiam": 100
+      "PhanTramGiam": 95.7
     },
     {
       "Danhba": "22093375446",
@@ -7129,11 +7248,11 @@
       "PhanTramGiam": 87.5
     },
     {
-      "Danhba": "22073331127",
-      "KyTruoc": 22,
-      "KyHienTai": 1,
+      "Danhba": "22073230248",
+      "KyTruoc": 25,
+      "KyHienTai": 4,
       "KhoiLuongGiam": 21,
-      "PhanTramGiam": 95.5
+      "PhanTramGiam": 84
     },
     {
       "Danhba": "22073232885",
@@ -7143,11 +7262,11 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22073230248",
-      "KyTruoc": 25,
-      "KyHienTai": 4,
+      "Danhba": "22073331127",
+      "KyTruoc": 22,
+      "KyHienTai": 1,
       "KhoiLuongGiam": 21,
-      "PhanTramGiam": 84
+      "PhanTramGiam": 95.5
     },
     {
       "Danhba": "15122885438",
@@ -7192,7 +7311,21 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "15102745057",
+      "Danhba": "15102741683",
+      "KyTruoc": 21,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 21,
+      "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "15102720326",
+      "KyTruoc": 21,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 21,
+      "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "15102720069",
       "KyTruoc": 21,
       "KyHienTai": 0,
       "KhoiLuongGiam": 21,
@@ -7213,21 +7346,7 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "15102741683",
-      "KyTruoc": 21,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 21,
-      "PhanTramGiam": 100
-    },
-    {
-      "Danhba": "15102720326",
-      "KyTruoc": 21,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 21,
-      "PhanTramGiam": 100
-    },
-    {
-      "Danhba": "15102720069",
+      "Danhba": "15102745057",
       "KyTruoc": 21,
       "KyHienTai": 0,
       "KhoiLuongGiam": 21,
@@ -7269,18 +7388,18 @@
       "PhanTramGiam": 87.5
     },
     {
-      "Danhba": "22043300390",
-      "KyTruoc": 26,
-      "KyHienTai": 5,
-      "KhoiLuongGiam": 21,
-      "PhanTramGiam": 80.8
-    },
-    {
       "Danhba": "22043278568",
       "KyTruoc": 25,
       "KyHienTai": 4,
       "KhoiLuongGiam": 21,
       "PhanTramGiam": 84
+    },
+    {
+      "Danhba": "22043300390",
+      "KyTruoc": 26,
+      "KyHienTai": 5,
+      "KhoiLuongGiam": 21,
+      "PhanTramGiam": 80.8
     },
     {
       "Danhba": "22043311791",
@@ -7311,6 +7430,13 @@
       "PhanTramGiam": 100
     },
     {
+      "Danhba": "15173422137",
+      "KyTruoc": 20,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 20,
+      "PhanTramGiam": 100
+    },
+    {
       "Danhba": "15173437652",
       "KyTruoc": 20,
       "KyHienTai": 0,
@@ -7323,13 +7449,6 @@
       "KyHienTai": 1,
       "KhoiLuongGiam": 20,
       "PhanTramGiam": 95.2
-    },
-    {
-      "Danhba": "15173422137",
-      "KyTruoc": 20,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 20,
-      "PhanTramGiam": 100
     },
     {
       "Danhba": "15141949023",
@@ -7353,14 +7472,14 @@
       "PhanTramGiam": 87
     },
     {
-      "Danhba": "22013220687",
+      "Danhba": "22033250278",
       "KyTruoc": 20,
       "KyHienTai": 0,
       "KhoiLuongGiam": 20,
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22033250278",
+      "Danhba": "22013220687",
       "KyTruoc": 20,
       "KyHienTai": 0,
       "KhoiLuongGiam": 20,
@@ -7500,6 +7619,13 @@
       "PhanTramGiam": 90.9
     },
     {
+      "Danhba": "22073240660",
+      "KyTruoc": 20,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 20,
+      "PhanTramGiam": 100
+    },
+    {
       "Danhba": "22073238380",
       "KyTruoc": 20,
       "KyHienTai": 0,
@@ -7514,11 +7640,11 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22073240660",
-      "KyTruoc": 20,
-      "KyHienTai": 0,
+      "Danhba": "22063321881",
+      "KyTruoc": 22,
+      "KyHienTai": 2,
       "KhoiLuongGiam": 20,
-      "PhanTramGiam": 100
+      "PhanTramGiam": 90.9
     },
     {
       "Danhba": "22063321118",
@@ -7526,13 +7652,6 @@
       "KyHienTai": 5,
       "KhoiLuongGiam": 20,
       "PhanTramGiam": 80
-    },
-    {
-      "Danhba": "22063321881",
-      "KyTruoc": 22,
-      "KyHienTai": 2,
-      "KhoiLuongGiam": 20,
-      "PhanTramGiam": 90.9
     },
     {
       "Danhba": "22063325769",
@@ -7717,18 +7836,18 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22043312699",
-      "KyTruoc": 19,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 19,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22043313681",
       "KyTruoc": 25,
       "KyHienTai": 6,
       "KhoiLuongGiam": 19,
       "PhanTramGiam": 76
+    },
+    {
+      "Danhba": "22043312699",
+      "KyTruoc": 19,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 19,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22053321332",
@@ -7752,18 +7871,18 @@
       "PhanTramGiam": 79.2
     },
     {
-      "Danhba": "22063302200",
-      "KyTruoc": 19,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 19,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22063302520",
       "KyTruoc": 21,
       "KyHienTai": 2,
       "KhoiLuongGiam": 19,
       "PhanTramGiam": 90.5
+    },
+    {
+      "Danhba": "22063302200",
+      "KyTruoc": 19,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 19,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22043300974",
@@ -7787,18 +7906,18 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22033277034",
-      "KyTruoc": 23,
-      "KyHienTai": 4,
-      "KhoiLuongGiam": 19,
-      "PhanTramGiam": 82.6
-    },
-    {
       "Danhba": "22033278421",
       "KyTruoc": 21,
       "KyHienTai": 2,
       "KhoiLuongGiam": 19,
       "PhanTramGiam": 90.5
+    },
+    {
+      "Danhba": "22033277034",
+      "KyTruoc": 23,
+      "KyHienTai": 4,
+      "KhoiLuongGiam": 19,
+      "PhanTramGiam": 82.6
     },
     {
       "Danhba": "15141950062",
@@ -7871,18 +7990,18 @@
       "PhanTramGiam": 81.8
     },
     {
-      "Danhba": "22023252262",
-      "KyTruoc": 19,
-      "KyHienTai": 1,
-      "KhoiLuongGiam": 18,
-      "PhanTramGiam": 94.7
-    },
-    {
       "Danhba": "22033252966",
       "KyTruoc": 18,
       "KyHienTai": 0,
       "KhoiLuongGiam": 18,
       "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22023252262",
+      "KyTruoc": 19,
+      "KyHienTai": 1,
+      "KhoiLuongGiam": 18,
+      "PhanTramGiam": 94.7
     },
     {
       "Danhba": "22023248669",
@@ -7906,14 +8025,14 @@
       "PhanTramGiam": 94.7
     },
     {
-      "Danhba": "22043312153",
+      "Danhba": "22043313198",
       "KyTruoc": 18,
       "KyHienTai": 0,
       "KhoiLuongGiam": 18,
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22043313198",
+      "Danhba": "22043312153",
       "KyTruoc": 18,
       "KyHienTai": 0,
       "KhoiLuongGiam": 18,
@@ -7983,14 +8102,14 @@
       "PhanTramGiam": 85.7
     },
     {
-      "Danhba": "15102721573",
+      "Danhba": "15102721348",
       "KyTruoc": 18,
       "KyHienTai": 0,
       "KhoiLuongGiam": 18,
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "15102721348",
+      "Danhba": "15102721573",
       "KyTruoc": 18,
       "KyHienTai": 0,
       "KhoiLuongGiam": 18,
@@ -8074,18 +8193,18 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22103395020",
-      "KyTruoc": 18,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 18,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22093220401",
       "KyTruoc": 20,
       "KyHienTai": 2,
       "KhoiLuongGiam": 18,
       "PhanTramGiam": 90
+    },
+    {
+      "Danhba": "22103395020",
+      "KyTruoc": 18,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 18,
+      "PhanTramGiam": 100
     },
     {
       "Danhba": "22113416343",
@@ -8102,6 +8221,13 @@
       "PhanTramGiam": 100
     },
     {
+      "Danhba": "22113411290",
+      "KyTruoc": 20,
+      "KyHienTai": 3,
+      "KhoiLuongGiam": 17,
+      "PhanTramGiam": 85
+    },
+    {
       "Danhba": "22113420146",
       "KyTruoc": 19,
       "KyHienTai": 2,
@@ -8116,7 +8242,7 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22113411290",
+      "Danhba": "22103413076",
       "KyTruoc": 20,
       "KyHienTai": 3,
       "KhoiLuongGiam": 17,
@@ -8130,21 +8256,21 @@
       "PhanTramGiam": 94.4
     },
     {
-      "Danhba": "22103413076",
-      "KyTruoc": 20,
-      "KyHienTai": 3,
-      "KhoiLuongGiam": 17,
-      "PhanTramGiam": 85
-    },
-    {
-      "Danhba": "22093221195",
+      "Danhba": "22093213308",
       "KyTruoc": 17,
       "KyHienTai": 0,
       "KhoiLuongGiam": 17,
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22093213308",
+      "Danhba": "22083365745",
+      "KyTruoc": 19,
+      "KyHienTai": 2,
+      "KhoiLuongGiam": 17,
+      "PhanTramGiam": 89.5
+    },
+    {
+      "Danhba": "22093221195",
       "KyTruoc": 17,
       "KyHienTai": 0,
       "KhoiLuongGiam": 17,
@@ -8172,13 +8298,6 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22083365745",
-      "KyTruoc": 19,
-      "KyHienTai": 2,
-      "KhoiLuongGiam": 17,
-      "PhanTramGiam": 89.5
-    },
-    {
       "Danhba": "22083364388",
       "KyTruoc": 18,
       "KyHienTai": 1,
@@ -8187,6 +8306,13 @@
     },
     {
       "Danhba": "22063315520",
+      "KyTruoc": 19,
+      "KyHienTai": 2,
+      "KhoiLuongGiam": 17,
+      "PhanTramGiam": 89.5
+    },
+    {
+      "Danhba": "22063326335",
       "KyTruoc": 19,
       "KyHienTai": 2,
       "KhoiLuongGiam": 17,
@@ -8205,13 +8331,6 @@
       "KyHienTai": 5,
       "KhoiLuongGiam": 17,
       "PhanTramGiam": 77.3
-    },
-    {
-      "Danhba": "22063326335",
-      "KyTruoc": 19,
-      "KyHienTai": 2,
-      "KhoiLuongGiam": 17,
-      "PhanTramGiam": 89.5
     },
     {
       "Danhba": "15141936266",
@@ -8424,13 +8543,6 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "15173434981",
-      "KyTruoc": 16,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 16,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "15161929897",
       "KyTruoc": 16,
       "KyHienTai": 0,
@@ -8438,7 +8550,7 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22013218445",
+      "Danhba": "15173434981",
       "KyTruoc": 16,
       "KyHienTai": 0,
       "KhoiLuongGiam": 16,
@@ -8473,13 +8585,6 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22033278747",
-      "KyTruoc": 21,
-      "KyHienTai": 5,
-      "KhoiLuongGiam": 16,
-      "PhanTramGiam": 76.2
-    },
-    {
       "Danhba": "22033268197",
       "KyTruoc": 16,
       "KyHienTai": 0,
@@ -8487,7 +8592,21 @@
       "PhanTramGiam": 100
     },
     {
+      "Danhba": "22033278747",
+      "KyTruoc": 21,
+      "KyHienTai": 5,
+      "KhoiLuongGiam": 16,
+      "PhanTramGiam": 76.2
+    },
+    {
       "Danhba": "22023238944",
+      "KyTruoc": 16,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 16,
+      "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22013218445",
       "KyTruoc": 16,
       "KyHienTai": 0,
       "KhoiLuongGiam": 16,
@@ -8515,20 +8634,6 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22043312068",
-      "KyTruoc": 19,
-      "KyHienTai": 3,
-      "KhoiLuongGiam": 16,
-      "PhanTramGiam": 84.2
-    },
-    {
-      "Danhba": "22043310228",
-      "KyTruoc": 16,
-      "KyHienTai": 0,
-      "KhoiLuongGiam": 16,
-      "PhanTramGiam": 100
-    },
-    {
       "Danhba": "22043308319",
       "KyTruoc": 20,
       "KyHienTai": 4,
@@ -8543,6 +8648,13 @@
       "PhanTramGiam": 94.1
     },
     {
+      "Danhba": "22043310228",
+      "KyTruoc": 16,
+      "KyHienTai": 0,
+      "KhoiLuongGiam": 16,
+      "PhanTramGiam": 100
+    },
+    {
       "Danhba": "22053321308",
       "KyTruoc": 16,
       "KyHienTai": 0,
@@ -8555,6 +8667,13 @@
       "KyHienTai": 0,
       "KhoiLuongGiam": 16,
       "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22043312068",
+      "KyTruoc": 19,
+      "KyHienTai": 3,
+      "KhoiLuongGiam": 16,
+      "PhanTramGiam": 84.2
     },
     {
       "Danhba": "15052163646",
@@ -8690,11 +8809,11 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22083366264",
-      "KyTruoc": 18,
-      "KyHienTai": 2,
+      "Danhba": "22083362487",
+      "KyTruoc": 19,
+      "KyHienTai": 3,
       "KhoiLuongGiam": 16,
-      "PhanTramGiam": 88.9
+      "PhanTramGiam": 84.2
     },
     {
       "Danhba": "22083359347",
@@ -8704,25 +8823,11 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22083362487",
-      "KyTruoc": 19,
-      "KyHienTai": 3,
-      "KhoiLuongGiam": 16,
-      "PhanTramGiam": 84.2
-    },
-    {
       "Danhba": "22083350298",
       "KyTruoc": 18,
       "KyHienTai": 2,
       "KhoiLuongGiam": 16,
       "PhanTramGiam": 88.9
-    },
-    {
-      "Danhba": "22073342063",
-      "KyTruoc": 17,
-      "KyHienTai": 1,
-      "KhoiLuongGiam": 16,
-      "PhanTramGiam": 94.1
     },
     {
       "Danhba": "22073341742",
@@ -8732,11 +8837,25 @@
       "PhanTramGiam": 100
     },
     {
+      "Danhba": "22073342063",
+      "KyTruoc": 17,
+      "KyHienTai": 1,
+      "KhoiLuongGiam": 16,
+      "PhanTramGiam": 94.1
+    },
+    {
       "Danhba": "22073340905",
       "KyTruoc": 16,
       "KyHienTai": 0,
       "KhoiLuongGiam": 16,
       "PhanTramGiam": 100
+    },
+    {
+      "Danhba": "22083366264",
+      "KyTruoc": 18,
+      "KyHienTai": 2,
+      "KhoiLuongGiam": 16,
+      "PhanTramGiam": 88.9
     },
     {
       "Danhba": "22083368776",
@@ -8746,18 +8865,18 @@
       "PhanTramGiam": 100
     },
     {
-      "Danhba": "22103397755",
-      "KyTruoc": 21,
-      "KyHienTai": 5,
-      "KhoiLuongGiam": 16,
-      "PhanTramGiam": 76.2
-    },
-    {
       "Danhba": "22103410116",
       "KyTruoc": 18,
       "KyHienTai": 2,
       "KhoiLuongGiam": 16,
       "PhanTramGiam": 88.9
+    },
+    {
+      "Danhba": "22103397755",
+      "KyTruoc": 21,
+      "KyHienTai": 5,
+      "KhoiLuongGiam": 16,
+      "PhanTramGiam": 76.2
     }
   ],
   "nguong": {
@@ -8767,9 +8886,9 @@
     "ketCoM3": ">15m³"
   },
   "tienDo": {
-    "tongDH": 249232,
-    "daDoc": 219986,
-    "chuaDoc": 29246,
-    "pct": 88.27
+    "tongDH": 249238,
+    "daDoc": 223784,
+    "chuaDoc": 25454,
+    "pct": 89.79
   }
 }
